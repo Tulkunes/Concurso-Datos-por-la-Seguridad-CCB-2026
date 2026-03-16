@@ -1,0 +1,23 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15,Unnamed: 16,Unnamed: 17
+,,DICCIONARIO DE DATOS PROPUESTO,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,CAMPO SEN NO TIENE OSIS,
+,,,,,,,,,,,,,,,,AMBOS SEN Y OSIS TIENEN CAMPO,
+,,,,,,,,,,,,,,,,CAMPO OSIS NO TIENE SEN,
+,,,,,,,,,,,,,,,,AMBOS LO TIENEN PERO CON NOMBRES DISTINTOS,
+Id. tabla,Nombre de la tabla ,Descripción de la tabla,ID de la variable,Nombre de la variable (o columna),Descipción de la variable (o columna),Llave Primaria (MARQUE X SI APLICA),LLAVE FORÁNEA,,Campo obligatorio (MARQUE X SI APLICA),Tipo de dato,Longitud (Maxima permitida),"Dominios (Categorías, valores permitidos)",Regla de validación (en lenguaje natural),OTRO TIPO DE CHEQUEOS,IDENTIFICACIÓN Y USO DE LA VARIABLE,,
+,,,,,,,Llave foránea (MARQUE X SI APLICA),Tabla de referencia o con la que se relaciona,,,,,,,"TIPO DE VARIABLE (Identificación, recolectada o acopiada y nueva)","USO DE LA VARIABLE (Públicación, control y consistencia, Otra OE)",ORIGEN DE LA VARIABLE (Cuando se acopia)
+x OPCIONAL,,,x OPCIONAL,,,,,OK,,,,,,OPCIONAL,,,
+"""=NOMBRE TABLA",,,"""=NOMBRE VARIABLE",ANDA requiere codigo de la variable,ANDA requiere Lo que significa la varible o etiqueta,,,"Para los que no tiene modelo entidad relación no aplica, solo aplica para modelos relacionales",,,,,"Se puede incluir la tabla de referencia en algunos casos dentro de la regla de validación, cuando hay listas desplegables y no tiene modelo entidad relación",,,,
+,,,Se utilizan como un numerador en caso de que el nombre de la variable no sea tan claro,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+1. Identificación del archivo de datos: cómo estan construidas las tablas,,,,2. Reglas de validación: descripción de los componentes de cada una de las variables ,,,,,,,,,,,,,
+"Nombre del Archivo
+(Campo Obligatorio)","Descripción del Archivo
+(Campo Obligatorio)","Nombre de la variable o columna
+(Campo Obligatorio)","Descripción de la variable
+(Campo Obligatorio)",Llave Primaria,Llave Foránea,"¿La variable es obligatoria?
+(Campo Obligatorio)","Tipo de dato
+(Campo Obligatorio)",Longitud de la variable,"Regla de validación (en lenguaje natural)
+(obligatoria si hay validaciones para la variable)",Observaciones,,,,,,,
+,,,,[Indicar si la variable hace parte de la llave primaria] [SI/NO],"[Si la variable hace parte de una llave foránea, indique el archivo y la variable de referencia]",[SI/NO],"[Numérico, Cadena, Carácter, Entero, otro]",[Según el tipo de dato indicar la longitud de la variable],[Enumere  claramente cada regla que se debe aplicar a la Variable],[Establecer observaciones acerca de la especificación del registro],,,,,,,

@@ -1,0 +1,331 @@
+VARIABLE,PREGUNTA,Atributo
+NUMERO,NUMERO,
+F8,F8. ¿Qué cargo desempeña en esta empresa? ,
+F1,F1. El nombre de esta empresa es: ,
+F2,F2. Esta empresa es una: ,
+F3,F3.  La ciudad o municipio del domicilio principal de la empresa es: ,
+REGION,REGION,
+F4,F4. El sector económico al que pertenece esta empresa es,
+F5,F5. El tamaño de esta empresa es: ,
+F6,F6. El correo electrónico de la empresa es: ,
+F7,F7. El teléfono celular de la empresa es: ,
+P7_1,P7. ¿Actualmente cuáles de estos mercados atiende su empresa o negocio? ,
+P7_2,,
+P7_3,,
+P7_4,,
+P7_1_A,"P7.1 Del 100% de la producción y/o servicios de su empresa o negocio, ¿qué porcentaje destina para atender los siguientes mercados? ",Mercado de Bogotá
+P7_1_B,,Mercado de Cundinamarca
+P7_1_C,,"Mercado Nacional (sin Bogotá, ni Cundinamarca)"
+P7_1_D,,Mercado Internacional
+P8_A_1,P8. ¿Cuáles son los TRES FACTORES MÁS IMPORTANTES que facilitan vender sus productos/servicios en su mercado principal?  ,Mercado de Bogotá
+P8_A_2,,
+P8_A_3,,
+P8_A_4,,
+P8_A_5,,
+P8_A_6,,
+P8_A_7,,
+P8_A_8,,
+P8_A_9,,
+P8_B_1,,Mercado de Cundinamarca
+P8_B_2,,
+P8_B_3,,
+P8_B_4,,
+P8_B_5,,
+P8_B_6,,
+P8_B_7,,
+P8_B_8,,
+P8_B_9,,
+P8_C_1,,"Mercado Nacional (sin Bogotá, ni Cundinamarca)"
+P8_C_2,,
+P8_C_3,,
+P8_C_4,,
+P8_C_5,,
+P8_C_6,,
+P8_C_7,,
+P8_C_8,,
+P8_C_9,,
+P8_D_1,,Mercado Internacional
+P8_D_2,,
+P8_D_3,,
+P8_D_4,,
+P8_D_5,,
+P8_D_6,,
+P8_D_7,,
+P8_D_8,,
+P8_D_9,,
+P9_1,P9. ¿Cuáles son las TRES PRINCIPALES RAZONES para que su empresa no venda al resto de Colombia? ,
+P9_2,,
+P9_3,,
+P9_4,,
+P9_5,,
+P9_6,,
+P9_7,,
+P9_8,,
+P10_1,P10. ¿Cuáles son las TRES PRINCIPALES RAZONES para que su empresa no exporte?,
+P10_2,,
+P10_3,,
+P10_4,,
+P10_5,,
+P10_6,,
+P10_7,,
+P10_8,,
+P10_9,,
+P10_10,,
+P11_1,P11. ¿Cuáles son los TRES PRINCIPALES FACTORES que facilitan vender sus productos/servicios en el mercado internacional? ,
+P11_2,,
+P11_3,,
+P11_4,,
+P11_5,,
+P11_6,,
+P11_7,,
+P11_8,,
+P11_9,,
+P11_10,,
+P11_11,,
+P11_12,,
+P11__1,P11.1. ¿Esta empresa tiene operación en otros países diferentes a Colombia? ,
+P11__2,P11.2. ¿La casa matriz de esta empresa se ubica en otro país? ,
+P11__3,P11.3. ¿La casa matriz de esta empresa se ubica en Colombia? ,
+P12,P12. ¿Cuál es el porcentaje de participación del capital extranjero en esta empresa o negocio? ,
+P15_1,P15. Por favor indíqueme las TRES PRINCIPALES acciones que implementará en su empresa o negocio de manera prioritaria en este año (2024) para fortalecer su posicionamiento y participación en el mercado: ,
+P15_2,,
+P15_3,,
+P15_4,,
+P15_5,,
+P15_6,,
+P15_7,,
+P15_8,,
+P15_9,,
+P15_10,,
+P15_11,,
+P15_12,,
+P15_90,,
+P17,P17. ¿Cómo califica el impacto del contexto internacional en el desempeño de su empresa o negocio en este año 2024?: ,
+P19,P19. ¿Cómo cree que será la situación económica de su empresa en el 2025. ,
+P20_1,"P20. Generalmente, ¿Cómo financia el funcionamiento de esta empresa o negocio? ",
+P20_2,,
+P20_3,,
+P20_4,,
+P20_5,,
+P20_6,,
+P20_7,,
+P21,P21. ¿En el último año solicitó crédito para su empresa? ,
+P22_1,P22. ¿Cuáles son las TRES PRINCIPALES razones por las que NO solicitó crédito para su empresa o negocio en el último año?  ,
+P22_2,,
+P22_3,,
+P22_4,,
+P22_5,,
+P22_6,,
+P22_7,,
+P22_8,,
+P22_9,,
+P23,P23. ¿Le aprobaron el crédito? ,
+P24_1,P24. ¿Cuál fue el destino de los recursos que le prestaron? ,
+P24_2,,
+P24_3,,
+P24_4,,
+P24_5,,
+P24_6,,
+P24_7,,
+P24_8,,
+P24_9,,
+P24_10,,
+P25,P25. ¿Ha incumplido el pago de las cuotas de los créditos en los últimos 6 meses? ,
+P26_A,"P26. En una escala de 1 a 5, donde 1 es ""Muy difícil"" y 5 ""Muy fácil"", ¿Qué tan fácil fue satisfacer los requerimientos de personal en las siguientes áreas durante el 2024? ",
+P26_B,,
+P26_C,,
+P26_D,,
+P26_E,,
+P27_1,P27. ¿En cuáles de los siguientes temas requiere capacitar o formar al personal con mayor prioridad? ,
+P27_2,,
+P27_3,,
+P27_4,,
+P27_5,,
+P27_6,,
+P27_7,,
+P27_8,,
+P27_9,,
+P28,"P28. Durante el primer semestre del 2024, ¿realizó innovaciones en su empresa, como nuevos procesos tecnológicos, administrativos, nuevos productos o servicios, nuevos mercados? ",
+P29,P29. ¿Con que fin realizó la innovación? ,
+P30_A,"P30. En una escala de 1 a 5, donde 1 es totalmente en desacuerdo y 5 es totalmente de acuerdo ¿Qué tan de acuerdo está con las siguientes frases? ",1. En la empresa se tiene un proceso establecido que le permite recoger y evaluar las innovaciones 
+P30_B,,2. La empresa obtiene recurrentemente financiación de otras entidades para el desarrollo de proyectos de innovación (ARTICULACIÓN)
+P30_C,,"3.En la empresa se realizan ejercicios periódicos de planeación de la innovación (con planes de acción, objetivos, indicadores, responsables, presupuestos y mecanismos de control estricto) (ESTRATEGIA)"
+P30_D,,"4.La empresa posee una estructura para la innovación definida, cuyas funciones son claras y conocidas por toda la organización (ORGANIZACIÓN)"
+P30_E,,5.En la empresa se han establecido procedimientos para documentar el conocimiento de los cargos críticos y personas valiosas (APRENDIZAJE)
+P31_1,P31. ¿Cuáles han sido los principales obstáculos para innovar? ,
+P31_2,,
+P31_3,,
+P31_4,,
+P31_5,,
+P31_6,,
+P31_7,,
+P31_OTRO,,
+P31_OTRO_COD,,
+P32,"P32. En general, ¿Cómo califica el entorno para la inversión? ",
+P33_A,"P33. En una escala de 1 a 5, donde 1 es ""Muy negativo"" y 5 ""Muy positivo"", ¿Cómo califica cada uno de los siguientes aspectos del entorno para los negocios de la ciudad o su municipio? ",1. La capacidad de compra de los consumidores
+P33_B,,2. El crecimiento económico y estabilidad macroeconómica
+P33_C,,"3. La infraestructura urbana y disponibilidad logística para el transporte de mercancías, manejo de la carga, entre otros. "
+P33_D,,"4. La conectividad, telecomunicaciones, redes e internet"
+P33_E,,5. Las facilidades en los trámites para la creación y funcionamiento de las empresas
+P33_F,,6.  El recurso humano capacitado disponible
+P33_G,,7. La estabilidad jurídica para las empresas
+P33_H,,"8. Las condiciones de seguridad para las empresas (delitos, contravenciones, etc)"
+P33_I,,9. La oferta de programas públicos y privados para fortalecer las empresas y la economía popular
+P33_J,,10. La regulación y costos del mercado laboral 
+P33_K,,11. El acceso y conexión a servicios públicos 
+P33_L,,12. La oferta y acceso a productos financieros 
+P33_M,,13. Las facilidades de acceso al mercado externo 
+P33_N,,14. las condiciones tributarias para las empresas 
+P33_O,,15. Los costos y disponibilidad para el abastecimiento de insumos
+P33_P,,16. La disponibilidad de recursos tecnológicos para los negocios
+P33_Q,,"17. Existencia de Zonas francas (Son áreas geográficas delimitadas dentro del territorio nacional, en donde se desarrollan actividades industriales de bienes y de servicios, o actividades comerciales, bajo una normatividad especial en materia tributaria, aduanera y de comercio exterior)"
+P33_R,,18. El talento humano bilingüe
+P33_S,,19. La oferta de transporte público y privado para la movilidad de las personas 
+P33_T,,20. La calidad de vida de los habitantes
+P33_U,,21. La capacidad de innovación de las empresas
+P33_V,,22. La estabilidad política
+P33_W,, 23. El tiempo de desplazamiento y movilidad de los ciudadanos
+P33_X,,24. Los riesgos ambientales y climáticos
+P33_Y,,25. El nivel general del salario de los trabajadores
+P37_1,"P37. ¿De las siguientes alternativas que le voy a leer, dígame cuáles cree que debe realizar el Gobierno Nacional para impulsar la actividad empresarial y la economía popular? ",
+P37_2,,
+P37_3,,
+P37_4,,
+P37_5,,
+P37_6,,
+P37_7,,
+P37_8,,
+P37_9,,
+P37_10,,
+P37_11,,
+P37_12,,
+P37_13,,
+P37_OTRO,,
+P37_OTRO_COD,,
+P38_1,"P38. ¿De las alternativas que le voy a leer, dígame cuáles cree que debe realizar el Gobierno Distrital / Municipal para impulsar la actividad empresarial y la economía popular?: ",
+P38_2,,
+P38_3,,
+P38_4,,
+P38_5,,
+P38_6,,
+P38_7,,
+P38_8,,
+P38_9,,
+P38_10,,
+P38_11,,
+P38_12,,
+P38_13,,
+P38_OTRO,,
+P38_OTRO_COD,,
+P39_A,"P39. De los siguientes servicios de la Cámara de Comercio de Bogotá, califique de 1 a 5 donde 1 es ""nada importante"" y 5 ""muy importante"", ¿Qué tan importante son los siguientes servicios para promover la actividad empresarial y la economía popular? ",1. Generar iniciativas para conectar a los empresarios / economía popular con las personas que buscan oportunidades laborales
+P39_B,,2. Apoyar grandes proyectos de infraestructura en la ciudad
+P39_C,,3. Generar espacio de conexión entre el capital extranjero con emprendimientos locales y de la economía popular
+P39_D,,4. Promover alianzas estratégicas de inversión entre empresas locales e internacionales y la economía popular
+P39_E,,5. Promover ruedas de negocios con inversionistas nacionales y extranjeros y de la economía popular
+P39_F,,6. Trabajar en iniciativas de mejora del entorno de negocios para la actividad productiva y la economía popular
+P39_G,,"7. Generar información y conocimiento sobre el entorno económico, empresarial y la economía popular"
+P40_A,"P40. En una escala de 1 a 5, donde 1 es ""Muy negativo"" y 5 ""Muy positivo"", ¿Cómo califica usted cada uno de los siguientes aspectos de los trámites de funcionamiento de su empresa o negocio en la ciudad o su municipio? ",1.Posibilidad de hacer los trámites de manera virtual
+P40_B,,2.Acceso a información clara y precisa para trámites de funcionamiento
+P40_C,,3.Costos de trámites para el funcionamiento de las empresas
+P40_D,,4. Número de procedimientos para la realización de los trámites
+P40_E,,5. Tiempo para la realización de los trámites
+P40_F,,6. Experiencia con el servicio en la realización de los trámites
+P70,"P70. Que le gustaría que Bogotá / municipio desarrollara más para consolidarse como referente en materia de ciencia, tecnología e innovación. ",
+P70_OTRO,,
+P70_OTRO_COD,,
+P71_A,"P71. De acuerdo con el nivel de importancia, organice de 1 a 5 de cada uno de los siguientes elementos para desarrollar aún más la ciencia y la tecnología en la ciudad/municipio. ",Oferta de educación secundaria en temas de ciencia y tecnología.
+P71_B,,Oferta de educación superior en temas de ciencia y tecnología.
+P71_C,,Mayor articulación entre colegios y universidades para el desarrollo de proyectos de ciencia y tecnología
+P71_D,,Mayor articulación entre empresas y universidades para el desarrollo de ciencia y tecnología
+P71_E,,Financiamiento de proyectos científicos y/o tecnológicos.
+P41_1,P41. ¿Cuáles de los siguientes instrumentos o políticas en materia de lucha contra la corrupción conoce?: ,
+P41_2,,
+P41_3,,
+P41_4,,
+P42,P42. ¿Cuál es la prioridad que da esta empresa o negocio a la prevención de los riesgos asociados a corrupción? ,
+P43,P43. ¿Esta empresa o negocio cuenta con herramientas para prevenir el riesgo de corrupción? ,
+P44_1,P44. ¿Cuáles son las principales razones por las cuales no cuenta con herramientas que permitan luchar contra la corrupción? ,
+P44_2,,
+P44_3,,
+P44_4,,
+P45_1,P45. ¿Cuáles son las estrategias que su empresa ha implementado para prevenir el riesgo de corrupción? ,
+P45_2,,
+P45_3,,
+P45_4,,
+P45_5,,
+P45_6,,
+P45_7,,
+P45_8,,
+P45_9,,
+P46,P46. ¿Conoce usted el delito de lavado de activos? ,
+P47,P47. ¿Esta empresa o negocio cuenta con herramientas para prevenir el riesgo de lavado de activos? ,
+P47A,P47A. ¿Qué herramientas utilizan? ,
+P47A_COD_1,,
+P47A_COD_2,,
+P47A_COD_3,,
+P47A_COD_4,,
+P47A_COD_5,,
+P47A_COD_6,,
+P48,"P48. En el sector al cual pertenece su empresa o negocio, ¿Usted cree que las posibles operaciones del lavado de activos … ?",
+P49,P49. ¿En esta empresa o negocio se han implementado programas de capacitación para los empleados en materia de control de lavado de activos? ,
+P50,P50. ¿Cuál es la prioridad que da esta empresa o negocio a la prevención de los riesgos asociados al lavado de activos? ,
+P51_A,P51. ¿Conoce usted el rol de las siguientes autoridades con respecto al contrabando? ,1. Fiscalía General de la Nación
+P51_B,,2.Dirección de Impuestos y Aduanas Nacionales – DIAN
+P51_C,,3. Policía Fiscal y Aduanera (POLFA)
+P52,"P52. Si usted tuviera que poner en conocimiento un hecho de contrabando en su sector, ¿A cuál de las siguientes entidades acudiría?: ",
+P53,P53. ¿Qué nivel de riesgo representa el contrabando para el crecimiento de su sector económico? ,
+P54_1,P54.¿Cómo se ha visto afectada esta empresa o negocio con el contrabando? ,
+P54_2,,
+P54_3,,
+P54_4,,
+P55_1,P55. ¿Cuáles de los siguientes instrumentos o políticas en materia de lucha contra el contrabando conoce? ,
+P55_2,,
+P55_3,,
+P55_4,,
+P56,"P56. En el marco de su actividad empresarial, ¿Usted considera que Bogotá / su municipio es: ",
+P56_1,"P56.1.  En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. ¿Qué tan seguro es Bogotá / su Municipio para hacer negocios? ",
+P57,P57. ¿Usted cree que la inseguridad de Bogotá / su municipio durante el año 2024 con respecto al año 2023? ,
+P58,P58. En el año 2024. ¿Su empresa o negocio fue víctima de algún delito? ,
+P59_A,P59.¿De qué delito fue víctima la empresa o negocio? ,1. Hurto
+P59_B,,2. Delitos informáticos 
+P59_C,,3. Fraude
+P59_D,,4. Extorsión
+P59_E,,5. Estafa
+P59_F,,6. Hurto de automóviles o maquinaria
+P59_G,,7. Ataque a la infraestructura
+P59_H,,8. Vandalismo
+P59_I,,9. Secuestro
+P60,P60. ¿Denunció el delito ante las autoridades?  ,
+P61,P61. ¿A través de qué medio denunció?  ,
+P61_OTRA,,
+P61_OTRA_COD,,
+P61A_1,P61A. ¿Qué medidas de prevención del delito se toman en su empresa o negocio? ,
+P61A_2,,
+P61A_3,,
+P61A_4,,
+P61A_5,,
+P61A_6,,
+P61A_7,,
+P61A_8,,
+P61A_9,,
+P61A_OTRO,,
+P61A_OTRO_COD,,
+P61B_1,P61B. ¿Cuáles considera que son los costos más importantes tangibles e intangibles de la inseguridad para las empresas o negocios? ,
+P61B_2,,
+P61B_3,,
+P61B_4,,
+P61B_5,,
+P61B_6,,
+P61B_7,,
+P61B_8,,
+P61B_9,,
+P61B_OTRO,,
+P61B_OTRO_COD,,
+P62,P62. Usted se identifica como,
+P63,P63.  ¿Cuántos años cumplidos tiene? ,
+P64,P64. ¿Cuál es el máximo nivel educativo alcanzado? ,
+P98,¿Autoriza el tratamiento de sus datos personales? ,
+P98_1,Nombre,
+P98_2,Teléfono,
+FACTOR_REGION,FACTOR_REGION,
+FACTOR_TOTAL,FACTOR_TOTAL,

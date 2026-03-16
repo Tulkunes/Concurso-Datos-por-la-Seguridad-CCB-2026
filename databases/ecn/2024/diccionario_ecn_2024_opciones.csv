@@ -1,0 +1,476 @@
+VARIABLE,DESCRIPCIÓN,CÓDIGO
+NUMERO,,
+F8,"Dueño, propietario, socio, accionista",1.0
+,Representante legal,2.0
+,"Directivo (Administrador, Gerente, Director, Presidente, Vicepresidente, Subgerente)",3.0
+,"Empleado del nivel estratégico o táctico y con alto nivel con conocimiento de la empresa (Asesor, Coordinador o Jefe financiero o administrativo, Secretario general, Contador).",4.0
+,Ninguno de los mencionados anteriormente.,90.0
+F1,,
+F2,,
+F3,Bogotá,1.0
+,Arbeláez,2.0
+,Cabrera,3.0
+,Cajicá,4.0
+,Cáqueza,5.0
+,Carmen de Carupa,6.0
+,Chía,7.0
+,Chipaque,8.0
+,Choachí,9.0
+,Chocontá,10.0
+,Cogua,11.0
+,Cota,12.0
+,Cucunubá,13.0
+,Fómeque,14.0
+,Fosca,15.0
+,Fúquene,16.0
+,Fusagasugá,17.0
+,Gachalá,18.0
+,Gachancipá,19.0
+,Gachetá,20.0
+,Gama,21.0
+,Granada,22.0
+,Guachetá,23.0
+,Guasca,24.0
+,Guatavita,25.0
+,Guayabetal,26.0
+,Gutiérrez,27.0
+,Junín,28.0
+,La Calera,29.0
+,Lenguazaque,30.0
+,Machetá,31.0
+,Manta,32.0
+,Medina,33.0
+,Nemocón,34.0
+,Pandi,35.0
+,Pasca,36.0
+,Quetáme,37.0
+,San Bernardo,38.0
+,Sesquilé,39.0
+,Sibaté,40.0
+,Silvania,41.0
+,Simijaca,42.0
+,Sopó,44.0
+,Suesca,45.0
+,Susa,46.0
+,Sutatausa,47.0
+,Tabio,48.0
+,Tausa,49.0
+,Tenjo,50.0
+,Tibacuy,51.0
+,Tibirita,52.0
+,Tocancipá,53.0
+,Ubalá,54.0
+,Ubaque,55.0
+,Ubaté,56.0
+,Une,57.0
+,Venecia,58.0
+,Villapinzón,59.0
+,Zipaquirá,60.0
+REGION,BOGOTA,1.0
+,CUNDINAMARCA,2.0
+F4,Manufacturero,1.0
+,Comercio,2.0
+,Servicios,3.0
+F5,Microempresa,1.0
+,Pequeña,2.0
+,Mediana,3.0
+,Grande,4.0
+F6,,
+F7,,
+P7_1 a P7_4,Mercado de Bogotá,1.0
+,Mercado de Cundinamarca,2.0
+,"Mercado Nacional (sin Bogotá, ni Cundinamarca)",3.0
+,Mercado Internacional,4.0
+P7_1_A,,
+P7_1_B,,
+P7_1_C,,
+P7_1_D,,
+P8_A_1 a P8_D_9,Calidad de los productos/servicios,1.0
+,Me conocen en el mercado,2.0
+,Los productos/servicios tienen demanda,3.0
+,Capacidad para atender la demanda,4.0
+,Diferenciación del producto/servicio,5.0
+,Precios competitivos,6.0
+,Facilidad de pago para los clientes,7.0
+,Cuento con apoyo del gobierno u otras entidades privadas,8.0
+,Cuento con apoyo de la Cámara de Comercio de Bogotá (CCB),9.0
+P9_1 a P9_8,El mercado de Bogotá es suficiente,1.0
+,No he tenido pedidos de otras regiones,2.0
+,Los precios no son competitivos,3.0
+,Hay limitados canales de comercialización,4.0
+,Desconozco el mercado de esas regiones,5.0
+,Los costos de transporte son muy altos,6.0
+,Los trámites son complejos y/o numerosos,7.0
+,Alto costo de los insumos,8.0
+P10_1 a P10_10,Mercado interno es suficiente,1.0
+,Productos/servicios no cuentan con los estándares del mercado internacional,2.0
+,Desconoce los trámites,3.0
+,No le interesa exportar,4.0
+,Falta de financiación,5.0
+,No he tenido pedidos de otros países,6.0
+,Alto costo de los insumos,7.0
+,Alto costo de logística y transporte nacional,8.0
+,Alto costo de logística y transporte internacional,9.0
+,Barreras con el idioma extranjero,10.0
+P11_1 a P11_12,Calidad de productos/servicios,1.0
+,Diseño y presentación,2.0
+,Diferenciación del producto/servicio,3.0
+,Certificación de calidad,4.0
+,Precios competitivos,5.0
+,Capacidad para atender la demanda,6.0
+,Facilidad para obtener permisos y licencias,7.0
+,Acceso a canales de comercialización,8.0
+,Conocimiento del mercado,9.0
+,Bajos costos de materia prima,10.0
+,Mano de obra experimentada,11.0
+,Dominio de idiomas extranjeros,12.0
+P11__1 a P11__3,Si,1.0
+,No,2.0
+P12,,
+P15_1 a P90,Reducir los costos,1.0
+,Ampliar la cobertura del mercado,2.0
+,Mejorar la calidad del producto/servicio,3.0
+,Reinvertir utilidades,4.0
+,Desarrollar nuevos productos/servicios,5.0
+,Invertir en mercadeo y publicidad,6.0
+,Reducir precios de los productos/servicios,7.0
+,Gestionar alianzas estratégicas,8.0
+,Usar plataformas digitales,9.0
+,Implementar políticas y acciones de responsabilidad ambiental,10.0
+,Modernizar planta y equipos,11.0
+,Expandir la operación actual,12.0
+,No implementará ninguna acción ,90.0
+P17,Muy negativo,1.0
+,Negativo,2.0
+,Neutro,3.0
+,Positivo,4.0
+,Muy positivo,5.0
+P19,Mejorará,1.0
+,Será igual,2.0
+,Empeorará,3.0
+P20_1 a P20_7,Con recursos propios de la empresa,1.0
+,Con recursos del o los dueños  y/o familiares,2.0
+,Crédito en el sector financiero,3.0
+,Crédito con particulares y/o amigos,4.0
+,Reinvirtiendo las utilidades,5.0
+,Crédito «Gota a Gota» (crédito de usura),6.0
+,Con la venta de participaciones de la empresa,7.0
+P21,Si,1.0
+,No,2.0
+P22_1 a P22_9,No ha sido necesario,1.0
+,Exceso de trámites,2.0
+,Altas tasas de interés,3.0
+,No sabe cómo solicitarlo,4.0
+,Insuficiente capacidad de endeudamiento,5.0
+,No tiene historia crediticia,6.0
+,Plazos cortos para pagar,7.0
+,No le gusta solicitar créditos,8.0
+,Mi negocio no es lo suficientemente robusto,9.0
+P23,Si,1.0
+,No,2.0
+P24_1 a P24_10,Pagar nómina,1.0
+,Capacitar al personal,2.0
+,Realizar inversiones,3.0
+,Pagar o refinanciar deudas,4.0
+,Innovar y desarrollar productos / servicios,5.0
+,Compra de insumo / materia prima,6.0
+,Capital de trabajo,7.0
+,Compra de bienes de capital,8.0
+,Cubrir gastos de operación,9.0
+,Inventarios,10.0
+P25,Si,1.0
+,No,2.0
+P26_A a P26_E,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+,No aplica,99.0
+P27_1 a P27_9,Trabajo en equipo,1.0
+,Compromiso y eficiencia,2.0
+,Relaciones interpersonales,3.0
+,Manejo de tecnologías de la información,4.0
+,Dominio de un segundo idioma (inglés),5.0
+,Herramientas específicas del cargo,6.0
+,"Finanzas, mercadeo y/o contabilidad",7.0
+,En temas de Innovación,9.0
+,La empresa no hace/ni contrata capacitaciones (No leer),8.0
+P28,SI,1.0
+,NO,2.0
+P29,Mantenerse en el mercado,1.0
+,Aumentar las ventas,2.0
+,Ingresar a un nuevo mercado,3.0
+,Desarrollar nuevos productos/servicios,4.0
+,Mejorar la calidad,5.0
+,Aumentar el bienestar de los empleados,6.0
+,Reducir la contaminación ambiental,7.0
+,Optimizar los procesos productivos,8.0
+,Aumentar la productividad,9.0
+,Reducir costos,10.0
+P30_A a P30_E,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P31_1 a P31_OTRO,Falta de recursos propios,1.0
+,Dificultades para acceder a información tecnológica,2.0
+,Carencia de personal capacitado,3.0
+,No considera necesario innovar ,4.0
+,Las dificultades de la situación económica,5.0
+,"Ninguno, no he tenido obstáculos para innovar",90.0
+,Falta de tiempo,10.0
+P32,Pésimo,1.0
+,Malo,2.0
+,Regular,3.0
+,Bueno,4.0
+,Excelente,5.0
+P33_A a P33_Y,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P37_1 A P38_OTRO,Promover la llegada de inversionistas extranjeros,1.0
+,"Promover la llegada de proyectos de ciencia, tecnología e innovación",2.0
+,Simplificar los trámites para facilitar la creación y operación de las empresas,3.0
+,Apoyar la formación del recurso humano,4.0
+,Garantizar el funcionamiento de las empresas,5.0
+,Fortalecer el sistema de salud,6.0
+,Facilitar el acceso al financiamiento,7.0
+,Mejorar la seguridad,8.0
+,Dar estímulos a la innovación y el emprendimiento,9.0
+,Mantener las ayudas o estímulos para las empresas,10.0
+,Crear nuevas ayudas para mitigar el impacto de la crisis internacional,11.0
+,"Promover nuevas herramientas financieras (fintech, etc.)",12.0
+,Disminuir el costo de seguridad social,20.0
+,Políticas claras de inversión,21.0
+,Infraestructura ciudadana,22.0
+,Cambio de gobierno,23.0
+,Implementar mayor empleo,24.0
+,Bajar el precio de los impuestos,25.0
+,Quitar el 4xmil,26.0
+,Disminuir los intereses de los créditos,27.0
+,Bajar el precio del combustible,28.0
+,Velar por el medio ambiente,29.0
+,Acabar con la persecución de la policía a los establecimientos comerciales,30.0
+,Mejora de los servicios públicos,31.0
+,Brindar información trasparente,32.0
+,Regular la actividad no formal,33.0
+,Control de migrantes,34.0
+,Disminuir el IVA,35.0
+,Cambiar el esquema de educación,36.0
+,Mejorar la movilidad del trasporte,37.0
+,No sabe,92.0
+,No responde,93.0
+,Ninguno,90.0
+P39_A a P39_G,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P40_A a P40_F,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P70 a P70_OTRO,"Educación secundaria con énfasis en ciencia, tecnología e innovación",1.0
+,Mayor Innovación empresarial,2.0
+,Mayor profundización en tecnología,3.0
+,Mayores emprendimientos de alto impacto y de base y tecnológica,4.0
+,Mayor innovación en sector público,5.0
+,Contar con un Campo de Ciencia y Tecnología e Innovación,6.0
+,Mayor investigación,7.0
+,Mayor capacitación a jóvenes y empresas en innovación,8.0
+,Mayor financiación para la innovación empresarial,9.0
+,Mayor conexión y entre empresarios y universidades para el desarrollo de soluciones innovadoras.,10.0
+,Mayor seguridad,20.0
+,Ninguno,90.0
+,No responde,93.0
+,No sabe,92.0
+P71_A a P71_E,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P41_1 a P41_4,Ley 2195 de lucha contra la corrupción,1.0
+,Ley 1474 del 2011 Estatuto Anticorrupción,2.0
+,Ley 1778 de 2016 Anti soborno,3.0
+,Ninguno ,90.0
+P42,Alta,1.0
+,Media,2.0
+,Baja,3.0
+,No sabe ,92.0
+P43,SI,1.0
+,NO,2.0
+P44_1 a P44_4,Desconocimiento de la temática,1.0
+,Falta de promoción y socialización por parte de las autoridades,2.0
+,Falta de un presupuesto asignado para esto,3.0
+,No es un tema que le competa a la empresa,4.0
+P45_1 a P45_9,"Formación y capacitación al personal, contratistas y proveedores y demás partes interesadas",1.0
+,Programas de cumplimiento,2.0
+,Códigos de ética y buen gobierno,3.0
+,Política de prevención del fraude y soborno,4.0
+,Canales de denuncia internos o línea ética,5.0
+,Sistemas de monitoreo y alertas de casos sospechosos.,6.0
+,Identificación de matrices de riesgo,7.0
+,"Política, lineamientos de transparencia e integridad",8.0
+,NINGUNO ,90.0
+P46 a P47,SI,1.0
+,NO,2.0
+P47A,SARLAFT,1.0
+,SIPLAFT,2.0
+,SAGRILAFT,3.0
+,TASA DE TRIBUTACIÓN DEPURADA,4.0
+,LA LISTA CLINTON,5.0
+,CENTRAL DE RIESGOS,6.0
+,HABEAS DATA,7.0
+,EMPRESA DE TRABAJO TEMPORAL/CONSULTORIAS,8.0
+,DIAN,9.0
+,MULTIBURÓ,10.0
+,PROGRAMA DE TRANSPARENCIA Y ÉTICA EMPRESARIAL (PTEE),11.0
+,AUDITORIA EXTERNA,12.0
+,FACTURACION/FACTURACIÓN ELECTRONICA,13.0
+,CAPACITACIONES,14.0
+,SOFTWARE LEGAL DE FACTURACIÓN,15.0
+,DECLARACION DE RENTA,16.0
+,CÓDIGO DE ÉTICA,17.0
+,CÁMARAS DE SUPERVISIÓN,18.0
+,AUDITORIA INTERNA,19.0
+,POLÍTICAS EMPRESARIALES,20.0
+,SEGUROS,21.0
+,CONTRATOS,22.0
+,REVISION DE ESTADOS FINANCIEROS,23.0
+,CONTADOR,24.0
+,ABOGADOS,25.0
+,PAGO DE IMPUESTOS,26.0
+,ANÁLISIS DE INVERSIONISTAS/DISTRIBUIDORES/PROVEEDORES,27.0
+,ANÁLISIS DE CLIENTES,28.0
+,DOCUMENTOS NOTARIADOS,29.0
+,DILIGENCIAMIENTO DE FORMULARIOS,30.0
+,DOCUMENTACIÓN EN REGLA,31.0
+,REVISOR FISCAL,32.0
+,EMPRESAS CON RUT,33.0
+,SISTEMAS DE CONTABILIDAD,34.0
+,SEGUIMIENTO A INVENTARIOS,35.0
+,TRABAJAR CON EMPRESAS CONOCIDAS,37.0
+,CIRCULAR EXTERNA SUPERINTENDENCIA DE SOCIEDADES,38.0
+,PLATAFORMA DE LA POLICIA NACIONAL,39.0
+,CARTA DE RESPONSABILIDAD,40.0
+,VERIFICACION DE ORIGEN DE RECURSOS,41.0
+,REVISION DE ANTECEDENTES,42.0
+,MANEJO EXCLUSIVO DE CUENTA BANCARIA,43.0
+,NEGOCIOS SOLAMENTE NACIONALES,44.0
+,ASESORIA JURIDICA,45.0
+,CERTIFICACION ISO,46.0
+,CERTIFICADOS FINANCIEROS,47.0
+,ASYTF,48.0
+,NORMAS BACS,49.0
+,TRABAJAR SIN INTERMEDIARIOS,50.0
+,SE TRABAJA CON CAPITAL PROPIO,51.0
+,CONSULTA EN BASES DE DATOS,52.0
+,PERFILES DE EMPLEADOS ESTABLECIDOS,53.0
+,SOLUCITUD DE REFERENCIAS,54.0
+,FORMATO DE CIRCULAR 170,55.0
+,MANEJO EXCLUSIVO POR EL PROPIETARIO,56.0
+,FINANCIACIÓN UNICAMENTE CON BANCOS,57.0
+,VERIFICACION DEL VALOR DEL NEGOCIO,58.0
+,COLOMBIA COMPRA EFICIENTE,59.0
+,MEDIOS DIGITALES,60.0
+,NINGUNA,90.0
+,NO RECUERDA,91.0
+,NO SABE,92.0
+,NO RESPONDE,93.0
+P48,No existen,1.0
+,Han disminuido,2.0
+,Siguen igual,3.0
+,Han aumentado,4.0
+,No sabe ,92.0
+P49,SI,1.0
+,NO,2.0
+P50,Alta,1.0
+,Media,2.0
+,Baja,3.0
+,No sabe ,92.0
+P51_A a P51_C,Si   Conoce,1.0
+,No Conoce,2.0
+P52,DIAN,1.0
+,Fiscalía General de la Nación,2.0
+,Policía Fiscal y Aduanera (POLFA),3.0
+,Gremios y/o Cámaras de Comercio,4.0
+P53,Alto,1.0
+,Medio,2.0
+,Bajo,3.0
+,No sabe ,92.0
+P54_1 a P54_4,Por competencia vía reducción de precios,1.0
+,Por pérdida en los márgenes de rentabilidad,2.0
+,Por disminución en el volumen de las ventas,3.0
+,No se ha visto afectada ,4.0
+P55_1 a P55_4,Centro Integrado de Lucha Contra el Contrabando de la DIAN,1.0
+,Ley Anti contrabando 1762 de 2015,2.0
+,"Comisión Interinstitucional de Lucha contra el Contrabando, el Lavado de Activos y la Evasión Fiscal",3.0
+,Ninguno ,90.0
+P56,Segura,1.0
+,Insegura,2.0
+,Parcialmente segura,3.0
+P56_1,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+,NS/NR,92.0
+P57,Disminuyó,1.0
+,Siguió igual,2.0
+,Aumentó,3.0
+P58 a P60,SI,1.0
+,NO,2.0
+P61 a P61_OTRA,Aplicación «»A Denunciar«» de la Policía Nacional,1.0
+,Denuncia Fácil«» de la Fiscalía,2.0
+,Línea 122 de la Fiscalía,3.0
+,Estación de Policía,4.0
+,"Canales presenciales como Centros de Atención de la Fiscalía -CAF,  Puntos de Atención de la Fiscalía -PAF, Unidades de Reacción Inmediata-URI.",5.0
+,Casa de Justicia (Comisaría de Familia),6.0
+,Línea 123,10.0
+,Directamente con el banco,11.0
+,GAULA,12.0
+,No sabe,92.0
+P61A_1 a P61A_OTRO,Instalación de alarmas,1.0
+,Instalación de cámaras de videovigilancia,2.0
+,Letreros disuasivos («»por su seguridad y la nuestra usted está siendo grabado«» o «»monitoreo 24 horas por un circuito cerrado de televisión),3.0
+,Contratación de seguridad privada,4.0
+,Puertas o ventanas reforzadas para la seguridad,5.0
+,Articulación con las autoridades (participación en frentes de seguridad),6.0
+,Capacitaciones al personal sobre estrategias de prevención,7.0
+,Llaves de seguridad,10.0
+,Ciber seguridad,11.0
+,Ajuste de horario de entrada y salida,12.0
+,Frente de seguridad con vecinos,13.0
+,Con un perro bravo,14.0
+,No permitir personas extrañas en la puerta,15.0
+,Seguridad propia,16.0
+,Microfonos,17.0
+,Inventarios,18.0
+,Ninguno,90.0
+,No responde,93.0
+P61B_1 a P61B_OTRO,Pérdida de clientes,1.0
+,Pérdidas de productos e insumos de trabajo,2.0
+,Daños al establecimiento,3.0
+,Impacto a la salud física y mental de sus colaboradores,4.0
+,Desincentivo a la inversión,5.0
+,Daño reputacional,6.0
+,Pago seguridad privada,7.0
+,La inseguridad no le genera costos a los negocios,8.0
+,Gastos Operativos,10.0
+,No sabe,92.0
+,No responde,93.0
+P62,Hombre,1.0
+,Mujer,2.0
+,Otro,3.0
+,No responde,93.0
+P63,,
+P64,Ninguno,1.0
+,Primaria,2.0
+,Bachillerato,3.0
+,Técnico/Tecnólogo,4.0
+,Profesional,5.0
+,Posgrado,6.0
+FACTOR_REGION,,
+FACTOR_TOTAL,,

@@ -1,0 +1,706 @@
+Id_Encuesta,Id_Pregunta,Id_Pregunta.1,Id_Opcion,Opcion
+Encuesta de victimizacion y cultura ciudadana,ID,index,,
+Encuesta de victimizacion y cultura ciudadana,START,start,,
+Encuesta de victimizacion y cultura ciudadana,END,end,,
+Encuesta de victimizacion y cultura ciudadana,MUNICIPIO,Seleccione el municipio donde va a aplicar la encuesta,11001.0,Bogotá
+Encuesta de victimizacion y cultura ciudadana,,,25126.0,Cajicá
+Encuesta de victimizacion y cultura ciudadana,,,25151.0,Cáqueza
+Encuesta de victimizacion y cultura ciudadana,,,25175.0,Chía
+Encuesta de victimizacion y cultura ciudadana,,,25183.0,Chocontá
+Encuesta de victimizacion y cultura ciudadana,,,25214.0,Cota
+Encuesta de victimizacion y cultura ciudadana,,,25279.0,Fómeque
+Encuesta de victimizacion y cultura ciudadana,,,25290.0,Fusagasugá
+Encuesta de victimizacion y cultura ciudadana,,,25322.0,Guasca
+Encuesta de victimizacion y cultura ciudadana,,,25377.0,La Calera
+Encuesta de victimizacion y cultura ciudadana,,,25740.0,Sibaté
+Encuesta de victimizacion y cultura ciudadana,,,25743.0,Silvania
+Encuesta de victimizacion y cultura ciudadana,,,25758.0,Sopó
+Encuesta de victimizacion y cultura ciudadana,,,25799.0,Tenjo
+Encuesta de victimizacion y cultura ciudadana,,,25817.0,Tocancipá
+Encuesta de victimizacion y cultura ciudadana,,,25843.0,Ubaté
+Encuesta de victimizacion y cultura ciudadana,,,25899.0,Zipaquirá
+Encuesta de victimizacion y cultura ciudadana,LOCALIDAD,Localidad,1.0,Usaquén
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Chapinero
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Santa Fe
+Encuesta de victimizacion y cultura ciudadana,,,4.0,San Cristóbal
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Usme
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Tunjuelito 
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Bosa
+Encuesta de victimizacion y cultura ciudadana,,,8.0,Kennedy
+Encuesta de victimizacion y cultura ciudadana,,,9.0,Fontibón
+Encuesta de victimizacion y cultura ciudadana,,,10.0,Engativá
+Encuesta de victimizacion y cultura ciudadana,,,11.0,Suba
+Encuesta de victimizacion y cultura ciudadana,,,12.0,Barrios Unidos
+Encuesta de victimizacion y cultura ciudadana,,,13.0,Teusaquillo
+Encuesta de victimizacion y cultura ciudadana,,,14.0,Los Mártires
+Encuesta de victimizacion y cultura ciudadana,,,15.0,Antonio Nariño
+Encuesta de victimizacion y cultura ciudadana,,,16.0,Puente Aranda 
+Encuesta de victimizacion y cultura ciudadana,,,17.0,La Candelaria
+Encuesta de victimizacion y cultura ciudadana,,,18.0,Rafael Uribe Uribe
+Encuesta de victimizacion y cultura ciudadana,,,19.0,Ciudad Bolívar
+Encuesta de victimizacion y cultura ciudadana,DIRECCION,Dirección,,
+Encuesta de victimizacion y cultura ciudadana,CY,CY,,
+Encuesta de victimizacion y cultura ciudadana,CX,CX,,
+Encuesta de victimizacion y cultura ciudadana,SALUDO,"Buenos días / tardes / noches. Mi nombre es _ y hago parte de GLORIA GALLLEGO SIGMA DOS INTERNACIONAL SAS, una firma de investigación y consultoría que puede consultar en la página web https://www.sigmados.com.co o en el teléfono 315 339 4797. Estamos haciendo un estudio para la Cámara de Comercio de Bogotá, sobre la percepción de las condiciones de seguridad en Bogotá, por lo que me gustaría hacerle unas preguntas. Su cooperación es voluntaria y muy importante para el estudio, su participación representa la de muchos ciudadanos. Sus respuestas serán estrictamente confidenciales y serán usadas solamente con fines estadísticos. Le tomará aproximadamente 20 minutos de su tiempo ¿Podría usted dedicarme unos minutos para responder algunas preguntas? Esta encuesta puede ser presenciada para asegurar la calidad de la actividad.",,
+Encuesta de victimizacion y cultura ciudadana,SEXO,Sexo al nacer,1.0,Hombre
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Mujer
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Otro
+Encuesta de victimizacion y cultura ciudadana,ESTRATO,Según factura de energía eléctrica estrato,1.0,Estrato 1
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Estrato 2
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Estrato 3
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Estrato 4
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Estrato 5
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Estrato 6
+Encuesta de victimizacion y cultura ciudadana,REDAD,Rango de edad,1.0,De 18 a 24 años
+Encuesta de victimizacion y cultura ciudadana,,,2.0,De 25 a 35 años
+Encuesta de victimizacion y cultura ciudadana,,,3.0,De 36 a 45 años
+Encuesta de victimizacion y cultura ciudadana,,,4.0,De 46 a 55 años
+Encuesta de victimizacion y cultura ciudadana,,,5.0,De 56 a 65 años
+Encuesta de victimizacion y cultura ciudadana,,,6.0,De 66 a 75 años
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Mas de 75 años
+Encuesta de victimizacion y cultura ciudadana,EDAD,Edad exacta,,
+Encuesta de victimizacion y cultura ciudadana,P621,P6.2. ¿En qué actividad ocupa la mayor parte del tiempo?  ,1.0,"Trabajando (empleado, independiente, cuenta propia, etc)"
+Encuesta de victimizacion y cultura ciudadana,P622,,2.0,Desempleado
+Encuesta de victimizacion y cultura ciudadana,P623,,3.0,Estudiando
+Encuesta de victimizacion y cultura ciudadana,P624,,4.0,Actividades de ocio y/o recreación
+Encuesta de victimizacion y cultura ciudadana,P625,,5.0,Oficios del Hogar
+Encuesta de victimizacion y cultura ciudadana,P626,,6.0,Buscando trabajo
+Encuesta de victimizacion y cultura ciudadana,P627,,7.0,Incapacitado Permanente para Trabajar
+Encuesta de victimizacion y cultura ciudadana,P628,,96.0,Otro
+Encuesta de victimizacion y cultura ciudadana,P629,,99.0,No sabe
+Encuesta de victimizacion y cultura ciudadana,P6210,,991.0,No responde
+Encuesta de victimizacion y cultura ciudadana,P6211,Cuál otra actividad ?,1.0,Citas medicas 
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Cuidador
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Deportista 
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Descansando
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Discapacidad 
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Orando 
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Pensionado
+Encuesta de victimizacion y cultura ciudadana,,,8.0,Rentistas
+Encuesta de victimizacion y cultura ciudadana,,,9.0,Víctima del conflicto armado 
+Encuesta de victimizacion y cultura ciudadana,,,10.0,Voluntariado 
+Encuesta de victimizacion y cultura ciudadana,P203.2.1,P203.2.1 ¿en que municipio pasa la mayor parte del tiempo? ,25053.0,Arbeláez
+Encuesta de victimizacion y cultura ciudadana,,,11001.0,Bogotá
+Encuesta de victimizacion y cultura ciudadana,,,25120.0,Cabrera
+Encuesta de victimizacion y cultura ciudadana,,,25126.0,Cajicá
+Encuesta de victimizacion y cultura ciudadana,,,25151.0,Cáqueza
+Encuesta de victimizacion y cultura ciudadana,,,25175.0,Chía
+Encuesta de victimizacion y cultura ciudadana,,,25181.0,Choachí
+Encuesta de victimizacion y cultura ciudadana,,,25183.0,Chocontá
+Encuesta de victimizacion y cultura ciudadana,,,25200.0,Cogua
+Encuesta de victimizacion y cultura ciudadana,,,25214.0,Cota
+Encuesta de victimizacion y cultura ciudadana,,,25279.0,Fómeque
+Encuesta de victimizacion y cultura ciudadana,,,25290.0,Fusagasugá
+Encuesta de victimizacion y cultura ciudadana,,,25293.0,Gachalá
+Encuesta de victimizacion y cultura ciudadana,,,25322.0,Guasca
+Encuesta de victimizacion y cultura ciudadana,,,25377.0,La Calera
+Encuesta de victimizacion y cultura ciudadana,,,25438.0,Medina
+Encuesta de victimizacion y cultura ciudadana,,,25740.0,Sibaté
+Encuesta de victimizacion y cultura ciudadana,,,25743.0,Silvania
+Encuesta de victimizacion y cultura ciudadana,,,25754.0,Soacha
+Encuesta de victimizacion y cultura ciudadana,,,25758.0,Sopó
+Encuesta de victimizacion y cultura ciudadana,,,25772.0,Suesca
+Encuesta de victimizacion y cultura ciudadana,,,25785.0,Tabio
+Encuesta de victimizacion y cultura ciudadana,,,25793.0,Tausa
+Encuesta de victimizacion y cultura ciudadana,,,25799.0,Tenjo
+Encuesta de victimizacion y cultura ciudadana,,,25817.0,Tocancipá
+Encuesta de victimizacion y cultura ciudadana,,,25839.0,Ubalá
+Encuesta de victimizacion y cultura ciudadana,,,25841.0,Ubaque
+Encuesta de victimizacion y cultura ciudadana,,,25843.0,Ubaté
+Encuesta de victimizacion y cultura ciudadana,,,25845.0,Une
+Encuesta de victimizacion y cultura ciudadana,,,25873.0,Villapinzón
+Encuesta de victimizacion y cultura ciudadana,,,25899.0,Zipaquirá
+Encuesta de victimizacion y cultura ciudadana,P203.2.2,P203.2.2 ¿Cuál es localidad en la que usted pasa la mayor parte del tiempo? ,1.0,Usaquén
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Chapinero
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Santa Fe
+Encuesta de victimizacion y cultura ciudadana,,,4.0,San Cristóbal
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Usme
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Tunjuelito 
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Bosa
+Encuesta de victimizacion y cultura ciudadana,,,8.0,Kennedy
+Encuesta de victimizacion y cultura ciudadana,,,9.0,Fontibón
+Encuesta de victimizacion y cultura ciudadana,,,10.0,Engativá
+Encuesta de victimizacion y cultura ciudadana,,,11.0,Suba
+Encuesta de victimizacion y cultura ciudadana,,,12.0,Barrios Unidos
+Encuesta de victimizacion y cultura ciudadana,,,13.0,Teusaquillo
+Encuesta de victimizacion y cultura ciudadana,,,14.0,Los Mártires
+Encuesta de victimizacion y cultura ciudadana,,,15.0,Antonio Nariño
+Encuesta de victimizacion y cultura ciudadana,,,16.0,Puente Aranda 
+Encuesta de victimizacion y cultura ciudadana,,,17.0,La Candelaria
+Encuesta de victimizacion y cultura ciudadana,,,18.0,Rafael Uribe Uribe
+Encuesta de victimizacion y cultura ciudadana,,,19.0,Ciudad Bolívar
+Encuesta de victimizacion y cultura ciudadana,,,20.0,Fuera de Bogotá
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe
+Encuesta de victimizacion y cultura ciudadana,P102,P102. El barrio en el que usted habita es…. ,1.0,Seguro/a
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Inseguro/a
+Encuesta de victimizacion y cultura ciudadana,P103,P103. Usted considera que Bogotá es………….,1.0,Seguro/a
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Inseguro/a
+Encuesta de victimizacion y cultura ciudadana,P106,"P106. Con respecto a Bogotá, en comparación con el año anterior ¿Usted cree que la inseguridad en lo corrido de este año 2024 …:  ",1.0,Ha disminuido
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Sigue igual
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Ha aumentado
+Encuesta de victimizacion y cultura ciudadana,P109,P109. Respecto a Bogotá ¿Cuál es el sitio del espacio público que usted considera más inseguro?  ,1.0,Calles
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Paraderos
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Parques
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Potreros
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Puentes peatonales
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Puentes vehiculares
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Semáforos
+Encuesta de victimizacion y cultura ciudadana,,,14.0,Ciclo vías
+Encuesta de victimizacion y cultura ciudadana,,,15.0,Ciclo rutas
+Encuesta de victimizacion y cultura ciudadana,P1101,"P 110. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. ¿Qué tan inseguros son cada uno de los siguientes espacios? Calles",1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1102,Paraderos,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1103,Parques,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1104,Potreros,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1105,Puentes peatonales,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1106,Puentes vehiculares,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1107,Semáforos,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1108,Ciclo vías,1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1109,Ciclo rutas,1.0,
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,
+Encuesta de victimizacion y cultura ciudadana,P111,"P111. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. ¿Usted considera que el TransMilenio es….? ",1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,P1121,"P112 ¿En cuanto a los siguientes aspectos, ¿Cuáles son las tres principales razones por la que considera a TransMilenio inseguro o muy inseguro?  /1. Estaciones, portales, paraderos o buses muy llenos",1.0,"Estaciones, portales, paraderos o buses muy llenos"
+Encuesta de victimizacion y cultura ciudadana,P1122,,2.0,Presencia de habitantes de calle
+Encuesta de victimizacion y cultura ciudadana,P1123,,3.0,"Presencia de vendedores ambulantes, cantantes, personas pidiendo dinero, etc."
+Encuesta de victimizacion y cultura ciudadana,P1124,,4.0,Actividades ilegales alrededor de las estaciones
+Encuesta de victimizacion y cultura ciudadana,P1125,,5.0,Espacios abandonados o deteriorados cerca a las estaciones.
+Encuesta de victimizacion y cultura ciudadana,P1126,,6.0,Colados
+Encuesta de victimizacion y cultura ciudadana,P1127,,7.0,"Peleas, riñas o intolerancias al interior de la estación y los buses"
+Encuesta de victimizacion y cultura ciudadana,P1128,,8.0,"Protestas, bloqueos, vandalismo"
+Encuesta de victimizacion y cultura ciudadana,P1129,,9.0,Falta de presencia policial o de personal de seguridad
+Encuesta de victimizacion y cultura ciudadana,P11210,,10.0,"Estaciones deterioradas (dañadas, vandalizadas, con poca iluminación o sin puertas)"
+Encuesta de victimizacion y cultura ciudadana,P11211,,11.0,"Hurtos (atraco, cosquilleo, raponazo)"
+Encuesta de victimizacion y cultura ciudadana,P11212,,12.0,"Acoso sexual, manoseos , piropos, miradas o actos obscenos"
+Encuesta de victimizacion y cultura ciudadana,P113,P113 ¿Con qué frecuencia usa Transmilenio?,1.0,Todos los días
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Algunos días de la semana
+Encuesta de victimizacion y cultura ciudadana,,,3.0,De vez en cuando en el mes
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Alguna vez en el último semestre
+Encuesta de victimizacion y cultura ciudadana,P1171,"P117. De las siguientes modalidades delictivas, ¿Cuáles son las tres que más le preocupa?",1.0,"Hurto a personas (Atraco, cosquilleo, raponazo, fraude, engaño, paseo millonario, etc)"
+Encuesta de victimizacion y cultura ciudadana,P1172,,2.0,Hurto a residencias
+Encuesta de victimizacion y cultura ciudadana,P1173,,3.0,Homicidio
+Encuesta de victimizacion y cultura ciudadana,P1174,,4.0,Lesiones personales 
+Encuesta de victimizacion y cultura ciudadana,P1175,,5.0,Hurto de vehículos (o alguna de sus partes)
+Encuesta de victimizacion y cultura ciudadana,P1176,,7.0,Venta de drogas
+Encuesta de victimizacion y cultura ciudadana,P1177,,8.0,Violencia intrafamiliar
+Encuesta de victimizacion y cultura ciudadana,P1178,,12.0,Secuestro
+Encuesta de victimizacion y cultura ciudadana,P1179,,17.0,Violencia sexual
+Encuesta de victimizacion y cultura ciudadana,P11710,,18.0,Delitos electrónicos (Ciber crimen)
+Encuesta de victimizacion y cultura ciudadana,P11711,,11.0,Bloqueos (Obstrucción a vías públicas que afecten el orden público) 
+Encuesta de victimizacion y cultura ciudadana,P11712,,19.0,Extorsión
+Encuesta de victimizacion y cultura ciudadana,P11722,,20.0,Hurto a establecimientos comerciales
+Encuesta de victimizacion y cultura ciudadana,P11713,,21.0,Vandalismo
+Encuesta de victimizacion y cultura ciudadana,P11714,,22.0,Terrorismo
+Encuesta de victimizacion y cultura ciudadana,P11715,,23.0,Trata de personas
+Encuesta de victimizacion y cultura ciudadana,P11716,,24.0,"Violencias contra la mujer (física, psicológica o económica)"
+Encuesta de victimizacion y cultura ciudadana,P11717,,25.0,Desaparición forzada
+Encuesta de victimizacion y cultura ciudadana,P11718,,26.0,Desplazamiento forzado intraurbano
+Encuesta de victimizacion y cultura ciudadana,P11719,,27.0,Amenazas
+Encuesta de victimizacion y cultura ciudadana,P11720,,28.0,Feminicidio (asesinato de mujeres)
+Encuesta de victimizacion y cultura ciudadana,P11721,,29.0,Abigeato
+Encuesta de victimizacion y cultura ciudadana,P121,P121. En el 2024¿Usted fue  testigo de un delito sin ser víctima? ,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P1211,P121.1.1 Cuantas veces fue testigo sin ser víctima en lo que va corrido del 2024  ,,
+Encuesta de victimizacion y cultura ciudadana,P446,"P446. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. ¿Usted considera que, en términos de seguridad ciudadana, violencia y convivencia, Bogotá es seguro para hacer negocios?",1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4461,"P446.1 Por qué razón considera que, en términos de seguridad ciudadana, violencia y convivencia, Bogotá  no es seguro para los negocios: ",1.0,"Por la inestabilidad social (vandalismo, asonadas)"
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Por la protesta social
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Por la falta de confianza en las instituciones
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Por la corrupción
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Por el abuso de autoridad
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Por la escasez de policía
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Por la extorsión
+Encuesta de victimizacion y cultura ciudadana,P1281,P128. Con relación a la seguridad de Bogotá ¿Cuáles diría usted que son las tres principales fuentes de información que le permite formar una opinión sobre los temas de seguridad en el municipio?  ,1.0,Experiencia personal
+Encuesta de victimizacion y cultura ciudadana,P1282,,2.0,Experiencias de familiares
+Encuesta de victimizacion y cultura ciudadana,P1283,,3.0,Comentarios de la gente (voz a voz).
+Encuesta de victimizacion y cultura ciudadana,P1284,,4.0,"Redes sociales (Twitter, Facebook, grupos de Whatsapp)."
+Encuesta de victimizacion y cultura ciudadana,P1285,,5.0,Noticieros de Televisión.
+Encuesta de victimizacion y cultura ciudadana,P1286,,6.0,Revistas (impresas o digitales).
+Encuesta de victimizacion y cultura ciudadana,P1287,,7.0,Radio.
+Encuesta de victimizacion y cultura ciudadana,P1288,,8.0,Periódicos (impresos o digitales).
+Encuesta de victimizacion y cultura ciudadana,P1289,,9.0,"Páginas oficiales en internet (Alcaldía, Fiscalía, Policía, Medicina Legal)."
+Encuesta de victimizacion y cultura ciudadana,P203,"P203. En el 2024, ¿Usted fue víctima de algún delito? ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2141,"P214.1 En este año 2024, ¿Usted denunció alguno de estos delitos? ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P20311,P203.1.1 Cuantas veces fue víctima en lo que va corrido del 2024 ,,
+Encuesta de victimizacion y cultura ciudadana,P203231,P203.2.3. ¿En qué  municipios fue víctima de algún delito?,11001.0,Bogotá
+Encuesta de victimizacion y cultura ciudadana,P203232,,25053.0,Arbeláez
+Encuesta de victimizacion y cultura ciudadana,P203233,,25120.0,Cabrera
+Encuesta de victimizacion y cultura ciudadana,P203234,,25126.0,Cajicá
+Encuesta de victimizacion y cultura ciudadana,P203235,,25151.0,Cáqueza
+Encuesta de victimizacion y cultura ciudadana,P203236,,25154.0,Carmen de Carupa
+Encuesta de victimizacion y cultura ciudadana,P203237,,25175.0,Chía
+Encuesta de victimizacion y cultura ciudadana,P203238,,25178.0,Chipaque
+Encuesta de victimizacion y cultura ciudadana,P203239,,25181.0,Choachí
+Encuesta de victimizacion y cultura ciudadana,P2032310,,25183.0,Chocontá
+Encuesta de victimizacion y cultura ciudadana,P2032311,,25200.0,Cogua
+Encuesta de victimizacion y cultura ciudadana,P2032312,,25214.0,Cota
+Encuesta de victimizacion y cultura ciudadana,P2032313,,25224.0,Cucunubá
+Encuesta de victimizacion y cultura ciudadana,P2032314,,25279.0,Fómeque
+Encuesta de victimizacion y cultura ciudadana,P2032315,,25281.0,Fosca
+Encuesta de victimizacion y cultura ciudadana,P2032316,,25288.0,Fúquene
+Encuesta de victimizacion y cultura ciudadana,P2032317,,25290.0,Fusagasugá
+Encuesta de victimizacion y cultura ciudadana,P2032318,,25293.0,Gachalá
+Encuesta de victimizacion y cultura ciudadana,P2032319,,25295.0,Gachancipá
+Encuesta de victimizacion y cultura ciudadana,P2032320,,25297.0,Gachetá
+Encuesta de victimizacion y cultura ciudadana,P2032321,,25299.0,Gama
+Encuesta de victimizacion y cultura ciudadana,P2032322,,25312.0,Granada
+Encuesta de victimizacion y cultura ciudadana,P2032323,,25317.0,Guachetá
+Encuesta de victimizacion y cultura ciudadana,P2032324,,25322.0,Guasca
+Encuesta de victimizacion y cultura ciudadana,P2032325,,25326.0,Guatavita
+Encuesta de victimizacion y cultura ciudadana,P2032326,,25335.0,Guayabetal
+Encuesta de victimizacion y cultura ciudadana,P2032327,,25339.0,Gutiérrez
+Encuesta de victimizacion y cultura ciudadana,P2032328,,25372.0,Junín
+Encuesta de victimizacion y cultura ciudadana,P2032329,,25377.0,La Calera
+Encuesta de victimizacion y cultura ciudadana,P2032330,,25407.0,Lenguazaque
+Encuesta de victimizacion y cultura ciudadana,P2032331,,25426.0,Machetá
+Encuesta de victimizacion y cultura ciudadana,P2032332,,25436.0,Manta
+Encuesta de victimizacion y cultura ciudadana,P2032333,,25438.0,Medina
+Encuesta de victimizacion y cultura ciudadana,P2032334,,25486.0,Nemocón
+Encuesta de victimizacion y cultura ciudadana,P2032335,,25524.0,Pandi
+Encuesta de victimizacion y cultura ciudadana,P2032336,,25535.0,Pasca
+Encuesta de victimizacion y cultura ciudadana,P2032337,,25594.0,Quetame
+Encuesta de victimizacion y cultura ciudadana,P2032338,,25649.0,San Bernardo
+Encuesta de victimizacion y cultura ciudadana,P2032339,,25736.0,Sesquilé
+Encuesta de victimizacion y cultura ciudadana,P2032340,,25740.0,Sibaté
+Encuesta de victimizacion y cultura ciudadana,P2032341,,25743.0,Silvania
+Encuesta de victimizacion y cultura ciudadana,P2032342,,25745.0,Simijaca
+Encuesta de victimizacion y cultura ciudadana,P2032343,,25754.0,Soacha
+Encuesta de victimizacion y cultura ciudadana,P2032344,,25758.0,Sopó
+Encuesta de victimizacion y cultura ciudadana,P2032345,,25772.0,Suesca
+Encuesta de victimizacion y cultura ciudadana,P2032346,,25779.0,Susa
+Encuesta de victimizacion y cultura ciudadana,P2032347,,25781.0,Sutatausa
+Encuesta de victimizacion y cultura ciudadana,P2032348,,25785.0,Tabio
+Encuesta de victimizacion y cultura ciudadana,P2032349,,25793.0,Tausa
+Encuesta de victimizacion y cultura ciudadana,P2032350,,25799.0,Tenjo
+Encuesta de victimizacion y cultura ciudadana,P2032351,,25805.0,Tibacuy
+Encuesta de victimizacion y cultura ciudadana,P2032352,,25807.0,Tibirita
+Encuesta de victimizacion y cultura ciudadana,P2032353,,25817.0,Tocancipá
+Encuesta de victimizacion y cultura ciudadana,P2032354,,25839.0,Ubalá
+Encuesta de victimizacion y cultura ciudadana,P2032355,,25841.0,Ubaque
+Encuesta de victimizacion y cultura ciudadana,P2032356,,25843.0,Ubaté
+Encuesta de victimizacion y cultura ciudadana,P2032357,,25845.0,Une
+Encuesta de victimizacion y cultura ciudadana,P2032358,,25506.0,Venecia
+Encuesta de victimizacion y cultura ciudadana,P2032359,,25873.0,Villapinzón
+Encuesta de victimizacion y cultura ciudadana,P2032360,,25899.0,Zipaquirá
+Encuesta de victimizacion y cultura ciudadana,P203241,P203.2.4. ¿En qué localidades de Bogotá fue víctima de algún delito?,1.0,Usaquén
+Encuesta de victimizacion y cultura ciudadana,P203242,,2.0,Chapinero
+Encuesta de victimizacion y cultura ciudadana,P203243,,3.0,Santa Fe
+Encuesta de victimizacion y cultura ciudadana,P203244,,4.0,San Cristóbal
+Encuesta de victimizacion y cultura ciudadana,P203245,,5.0,Usme
+Encuesta de victimizacion y cultura ciudadana,P203246,,6.0,Tunjuelito 
+Encuesta de victimizacion y cultura ciudadana,P203247,,7.0,Bosa
+Encuesta de victimizacion y cultura ciudadana,P203248,,8.0,Kennedy
+Encuesta de victimizacion y cultura ciudadana,P203249,,9.0,Fontibón
+Encuesta de victimizacion y cultura ciudadana,P2032410,,10.0,Engativá
+Encuesta de victimizacion y cultura ciudadana,P2032411,,11.0,Suba
+Encuesta de victimizacion y cultura ciudadana,P2032412,,12.0,Barrios Unidos
+Encuesta de victimizacion y cultura ciudadana,P2032413,,13.0,Teusaquillo
+Encuesta de victimizacion y cultura ciudadana,P2032414,,14.0,Los Mártires
+Encuesta de victimizacion y cultura ciudadana,P2032415,,15.0,Antonio Nariño
+Encuesta de victimizacion y cultura ciudadana,P2032416,,16.0,Puente Aranda 
+Encuesta de victimizacion y cultura ciudadana,P2032417,,17.0,La Candelaria
+Encuesta de victimizacion y cultura ciudadana,P2032418,,18.0,Rafael Uribe Uribe
+Encuesta de victimizacion y cultura ciudadana,P2032419,,19.0,Ciudad Bolívar
+Encuesta de victimizacion y cultura ciudadana,P2041,P204 De la siguiente lista indíqueme de qué delito o delitos fue víctima ,1.0,"Hurto a personas (Atraco, cosquilleo, raponazo, fraude, engaño, paseo millonario, etc)"
+Encuesta de victimizacion y cultura ciudadana,P2042,,2.0,Hurto a residencias
+Encuesta de victimizacion y cultura ciudadana,P2043,,3.0,Lesiones personales
+Encuesta de victimizacion y cultura ciudadana,P2044,,4.0,Hurto de vehículos (o alguna de sus partes)
+Encuesta de victimizacion y cultura ciudadana,P2046,,6.0,Violencia intrafamiliar
+Encuesta de victimizacion y cultura ciudadana,P20413,,13.0,Vandalismo
+Encuesta de victimizacion y cultura ciudadana,P20419,,19.0,Violencia sexual
+Encuesta de victimizacion y cultura ciudadana,P2048,,8.0,Robo de bicicleta
+Encuesta de victimizacion y cultura ciudadana,P20420,,20.0,Delitos Cibernéticos
+Encuesta de victimizacion y cultura ciudadana,P20421,,21.0,Secuestro
+Encuesta de victimizacion y cultura ciudadana,P20422,,22.0,Extorsión
+Encuesta de victimizacion y cultura ciudadana,P20423,,23.0,Hurto a establecimientos comerciales
+Encuesta de victimizacion y cultura ciudadana,P20424,,24.0,Terrorismo
+Encuesta de victimizacion y cultura ciudadana,P20425,,25.0,Trata de personas
+Encuesta de victimizacion y cultura ciudadana,P20426,,26.0,"Violencia contra la mujer (física, psicológica o económica)"
+Encuesta de victimizacion y cultura ciudadana,P20427,,27.0,Desaparición forzada
+Encuesta de victimizacion y cultura ciudadana,P20428,,28.0,Desplazamiento forzado intraurbano
+Encuesta de victimizacion y cultura ciudadana,P20429,,29.0,Amenazas
+Encuesta de victimizacion y cultura ciudadana,P20430,,30.0,Abigeato
+Encuesta de victimizacion y cultura ciudadana,P20431,,31.0,Otro delito
+Encuesta de victimizacion y cultura ciudadana,P20432,Cuál? ,1.0,Abuso de autoridad soborno
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Acoso laboral 
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Acoso sexual 
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Agresiones verbales 
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Billete falso 
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Estafa
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Falsificación de documento
+Encuesta de victimizacion y cultura ciudadana,,,8.0,Fleteo
+Encuesta de victimizacion y cultura ciudadana,,,9.0,Fraude
+Encuesta de victimizacion y cultura ciudadana,,,10.0,Indigente se entro a la casa
+Encuesta de victimizacion y cultura ciudadana,,,11.0,Ladrones disfrazados de policías 
+Encuesta de victimizacion y cultura ciudadana,,,12.0,Llamar a personas para pedir dinero
+Encuesta de victimizacion y cultura ciudadana,,,13.0,Maltrato intrafamiliar 
+Encuesta de victimizacion y cultura ciudadana,,,14.0,Manoseo
+Encuesta de victimizacion y cultura ciudadana,,,15.0,Modalidad engaño
+Encuesta de victimizacion y cultura ciudadana,,,16.0,Pagar por NEQUI y no consignan nada 
+Encuesta de victimizacion y cultura ciudadana,,,17.0,Por teléfono 
+Encuesta de victimizacion y cultura ciudadana,,,18.0,"Préstamos por línea, amenazas "
+Encuesta de victimizacion y cultura ciudadana,,,19.0,Robo contador de agua
+Encuesta de victimizacion y cultura ciudadana,,,20.0,Robo de cable en la calle
+Encuesta de victimizacion y cultura ciudadana,,,21.0,Rotura de vidrios del negocio 
+Encuesta de victimizacion y cultura ciudadana,,,22.0,Soborno por parte de la policía
+Encuesta de victimizacion y cultura ciudadana,,,23.0,Suplantación de identidad
+Encuesta de victimizacion y cultura ciudadana,,,24.0,Una anciana me golpeo para pedirme la silla de bus
+Encuesta de victimizacion y cultura ciudadana,,,25.0,Violencia económica 
+Encuesta de victimizacion y cultura ciudadana,P2141,"P214. Ante esta situación usted …: ¿Denunció el hecho delictivo? 1. Hurto a personas (Atraco, cosquilleo, raponazo, fraude, engaño, paseo millonario, etc)",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2142,2.Hurto a residencias,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2146/ se cambia a P2143,3.Lesiones personales,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2144,4.Hurto de vehículos (o alguna de sus partes),1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2146,6.Violencia intrafamiliar,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21413,13. Vandalismo,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21417,19. Violencia sexual,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2148,8.Robo de bicicleta,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21420,20.Delitos Cibernéticos,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21421,21. Secuestro,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21422,22. Extorsión,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21423,23. Hurto a establecimientos comerciales,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21424,24.Terrorismo,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21425,25. Trata de personas,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21426,"26. Violencia contra la mujer (física, psicológica o económica)",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21427,27. Desaparición forzada,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21428,28. Desplazamiento forzado intraurbano,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21429,29. Amenazas,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21430,30. Abigeato,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P21431,Otro delito ,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2042211,P204.22.1. El medio utilizado en la extorsión fue,1.0,Directo
+Encuesta de victimizacion y cultura ciudadana,P2042212,,2.0,Telefónico
+Encuesta de victimizacion y cultura ciudadana,P2042213,,3.0,Por redes sociales
+Encuesta de victimizacion y cultura ciudadana,P2042214,,4.0,Por cartas
+Encuesta de victimizacion y cultura ciudadana,P2042215,,5.0,Otra / Cuál
+Encuesta de victimizacion y cultura ciudadana,P2042221,"P204.22.2. Con respecto a la extorsión, usted:  ",1.0,Denunció ante las autoridades
+Encuesta de victimizacion y cultura ciudadana,P2042222,,2.0,Accedió a la extorsión y pagó
+Encuesta de victimizacion y cultura ciudadana,P2042223,,3.0,No hizo nada y continuaron intimidándolo
+Encuesta de victimizacion y cultura ciudadana,P2042224,,4.0,No hizo nada y no volvieron a comunicarse
+Encuesta de victimizacion y cultura ciudadana,P204111,"P204.1.1 ¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",1.0,Fleteo
+Encuesta de victimizacion y cultura ciudadana,P204112,,2.0,Paseo millonario
+Encuesta de victimizacion y cultura ciudadana,P204113,,3.0,Raponazo
+Encuesta de victimizacion y cultura ciudadana,P204114,,4.0,Engaño-Estafa
+Encuesta de victimizacion y cultura ciudadana,P204115,,5.0,No sabe 
+Encuesta de victimizacion y cultura ciudadana,P204116,,6.0,Sin darse cuenta
+Encuesta de victimizacion y cultura ciudadana,P204117,,7.0,Atraco
+Encuesta de victimizacion y cultura ciudadana,P204118,,8.0,Otro ¿Cuál?
+Encuesta de victimizacion y cultura ciudadana,P204119,Cuál ?,1.0,Amenazas
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Billetes falsos 
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Cosquilleo
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Delitos cibernéticos
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Hurto
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Lesiones personales 
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Suplantación de identidad
+Encuesta de victimizacion y cultura ciudadana,P2081,P208. ¿Qué le hurtaron?  ,1.0,Billetera
+Encuesta de victimizacion y cultura ciudadana,P2082,,2.0,Celular
+Encuesta de victimizacion y cultura ciudadana,P2083,,3.0,Dinero
+Encuesta de victimizacion y cultura ciudadana,P2084,,4.0,Documentos
+Encuesta de victimizacion y cultura ciudadana,P2085,,5.0,Tablet-Computador
+Encuesta de victimizacion y cultura ciudadana,P2086,,6.0,Bicicleta
+Encuesta de victimizacion y cultura ciudadana,P2087,,7.0,Otro 
+Encuesta de victimizacion y cultura ciudadana,P207,P207. ¿Qué elemento (s) utilizó el agresor? ,1.0,"Arma blanca (cuchillo, navaja)"
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Arma de fuego
+Encuesta de victimizacion y cultura ciudadana,,,3.0,"Elementos contundentes (palos, piedras, sogas)"
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Fuerza
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe
+Encuesta de victimizacion y cultura ciudadana,,,98.0,Ninguna
+Encuesta de victimizacion y cultura ciudadana,,,96.0,Otra
+Encuesta de victimizacion y cultura ciudadana,P204121,"P204.1.2. ¿En cuanto a los Delitos Cibernéticos del que fue víctima, bajo qué modalidad se cometió? ",1.0,"Recepción de mensajes de texto (SMS), simulando ser parte de una entidad para hurtar información privada."
+Encuesta de victimizacion y cultura ciudadana,P204122,,2.0,Recepción de correos electrónicos para robar información confidencial
+Encuesta de victimizacion y cultura ciudadana,P204123,,3.0,"Recepción de softwares maliciosos que llega a través de links en redes sociales, SMS, y correos electrónicos para espiar información confidencial"
+Encuesta de victimizacion y cultura ciudadana,P204124,,4.0,Secuestro de datos
+Encuesta de victimizacion y cultura ciudadana,P230,"P230. En el 2024, ¿algún miembro de su hogar (excluyéndose a usted mismo) fue víctima de algún delito? HOGAR Es la persona o grupo de personas, parientes o no, que ocupan la totalidad o parte de una vivienda; atienden necesidades básicas, con cargo a un presupuesto común y generalmente comparten las comidas. DANE. ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe
+Encuesta de victimizacion y cultura ciudadana,P233,"P233.En el  2024, ¿Usted afrontó alguna situación que afectó su convivencia? (Como riñas, reuniones ruidosas de noche, arrojar basura a un sitio público, entre otros)  ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P2341,P234. ¿Qué situación o situaciones que afectan la convivencia afrontó este año?  1. Arrojar basuras en sitio público,1.0,Arrojar basuras en sitio público
+Encuesta de victimizacion y cultura ciudadana,P2342,,2.0,Reuniones ruidosas
+Encuesta de victimizacion y cultura ciudadana,P2344,,4.0,Problemas relacionados con los vecinos
+Encuesta de victimizacion y cultura ciudadana,P2345,,5.0,Violencia intrafamiliar
+Encuesta de victimizacion y cultura ciudadana,P2346,,6.0,Incumplimiento al pago de arriendo
+Encuesta de victimizacion y cultura ciudadana,P23411,,11.0,Consumo de drogas en el espacio público
+Encuesta de victimizacion y cultura ciudadana,P23414,,14.0,Riñas
+Encuesta de victimizacion y cultura ciudadana,P23417,,17.0,Consumo de licor en el espacio público
+Encuesta de victimizacion y cultura ciudadana,P23418,,18.0,Irrespeto por la autoridad
+Encuesta de victimizacion y cultura ciudadana,P23419,,19.0,Abuso de la autoridad
+Encuesta de victimizacion y cultura ciudadana,P23420,,20.0,No recoger heces de las mascotas
+Encuesta de victimizacion y cultura ciudadana,P23421,,21.0,Necesidades fisiológicas en el espacio público (Ocupación indebida del espacio público)
+Encuesta de victimizacion y cultura ciudadana,P23422,,22.0,Agresiones verbales
+Encuesta de victimizacion y cultura ciudadana,P23423,,23.0,Infracciones urbanísticas
+Encuesta de victimizacion y cultura ciudadana,P23424,,24.0,Discriminación a causa de pertenencia étnica
+Encuesta de victimizacion y cultura ciudadana,P23425,,25.0,Discriminación a causa de orientación sexual
+Encuesta de victimizacion y cultura ciudadana,P23426,,26.0,Discriminación a causa de apariencia física
+Encuesta de victimizacion y cultura ciudadana,P23427,,27.0,Discriminación a causa de credo religioso
+Encuesta de victimizacion y cultura ciudadana,P23428,,28.0,"Piropos, silbidos, comentarios sexuales, miradas obscenas"
+Encuesta de victimizacion y cultura ciudadana,P23429,,29.0,"Manoseos, pellizcos, palmadas"
+Encuesta de victimizacion y cultura ciudadana,P23430,,30.0,Invasión del espacio público
+Encuesta de victimizacion y cultura ciudadana,P1021,"P102.1 En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. El barrio en el que usted habita es…. ",1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P1031,"P103.1 En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. Usted considera que Bogotá es…. ",1.0,Muy inseguro
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy seguro
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P449,P449. ¿Cómo calificaría su relacionamiento con las entidades de la Administración Distrital  ?,1.0,Malo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Regular
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Bueno
+Encuesta de victimizacion y cultura ciudadana,P305,"P305. En este año 2024, ¿Usted ha llamado al número de atención de emergencia 123?  ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P3051,"P305.1. ¿Su llamada al 123, estuvo relacionada con denunciar algún hecho/delito de seguridad o convivencia?",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P308,"P308. En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada? ",1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy Buena
+Encuesta de victimizacion y cultura ciudadana,P4501,"P450. En una escala 1 a 5, donde 1 es Totalmente de acuerdo  y 5 Totalmente en desacuerdo, ¿Cómo califica el desempeño de la justicia en las siguientes acciones? 1) Los jueces liberan a personas que deberían estar recluidas en una cárcel o centro penitenciario.",1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4502,2) Las penas que imponen los jueces son muy cortas,1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4503,3) Las penas que imponen los jueces son muy largas.,1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4504,4) En muchos casos la justicia no llega a condenar a las personas culpables.,1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4505,5) Los tiempos en que la justicia llega a decisiones finales son largos.,1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4506,6) Quienes pagan penas dentro de cárceles o centros penitenciarios pueden resocializarse.,1.0,Totalmente en desacuerdo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Totalmente de acuerdo
+Encuesta de victimizacion y cultura ciudadana,,,99.0,No sabe/No opina
+Encuesta de victimizacion y cultura ciudadana,P4511,P451. En los últimos 12 meses ¿Ha participado en alguno de los siguientes espacios comunitarios para discutir temas de Seguridad y Convivencia? ,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4512,2. Frentes Locales de Seguridad,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4513,3. Juntas Zonales de Seguridad,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4514,4. Sesiones de la Junta Administradora local donde traten temas de seguridad,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4515,5. Reuniones con vecinos con participación de funcionarios de alcaldía local o distrital,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4516,6. Otro,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4517,Cuál ?,1.0,En el colegio
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Reuniones con vecinos para tratar temas de seguridad en la zona
+Encuesta de victimizacion y cultura ciudadana,,,3.0,Iglesia
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Redes de cuidado
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Grupos de WhatsApp 
+Encuesta de victimizacion y cultura ciudadana,,,6.0,Reuniones con vecinos con participación de funcionarios de alcaldía local o distrital
+Encuesta de victimizacion y cultura ciudadana,,,7.0,Cruz Roja 
+Encuesta de victimizacion y cultura ciudadana,,,8.0,"En reuniones del hospital de Bosa , orientan talleres de cuidado para pacientes crónicos y también orientan sobre el tema de seguridad personal para evitar robos "
+Encuesta de victimizacion y cultura ciudadana,,,9.0,Comités de convivencia
+Encuesta de victimizacion y cultura ciudadana,,,10.0,Ninguna
+Encuesta de victimizacion y cultura ciudadana,,,11.0,Fundaciones 
+Encuesta de victimizacion y cultura ciudadana,,,12.0,Con la policía
+Encuesta de victimizacion y cultura ciudadana,,,13.0,Reuniones directas en la empresa
+Encuesta de victimizacion y cultura ciudadana,,,14.0,Vigías del medio ambiente
+Encuesta de victimizacion y cultura ciudadana,,,15.0,Casa cultural 
+Encuesta de victimizacion y cultura ciudadana,,,16.0,Mesa local de arte
+Encuesta de victimizacion y cultura ciudadana,,,17.0,Mesa distrito cannábica
+Encuesta de victimizacion y cultura ciudadana,,,18.0,"Préstamos por línea, amenazas "
+Encuesta de victimizacion y cultura ciudadana,,,19.0,Robo contador de agua
+Encuesta de victimizacion y cultura ciudadana,,,20.0,Robo de cable en la calle
+Encuesta de victimizacion y cultura ciudadana,,,21.0,Rotura de vidrios del negocio 
+Encuesta de victimizacion y cultura ciudadana,,,22.0,Soborno por parte de la policía
+Encuesta de victimizacion y cultura ciudadana,,,23.0,Suplantación de identidad
+Encuesta de victimizacion y cultura ciudadana,,,24.0,Una anciana me golpeo para pedirme la silla de bus
+Encuesta de victimizacion y cultura ciudadana,,,25.0,Violencia económica 
+Encuesta de victimizacion y cultura ciudadana,,,26.0,Con vecinos
+Encuesta de victimizacion y cultura ciudadana,,,27.0,De salud
+Encuesta de victimizacion y cultura ciudadana,,,28.0,En el trabajo
+Encuesta de victimizacion y cultura ciudadana,,,29.0,Entidades municipales
+Encuesta de victimizacion y cultura ciudadana,,,30.0,Frentes Locales de Seguridad
+Encuesta de victimizacion y cultura ciudadana,,,31.0,Grupo de Whats App y redes sociales
+Encuesta de victimizacion y cultura ciudadana,,,32.0,Red de seguridad privada
+Encuesta de victimizacion y cultura ciudadana,,,33.0,Reunión con comerciantes
+Encuesta de victimizacion y cultura ciudadana,,,34.0,Reuniones y capacitaciones de seguridad
+Encuesta de victimizacion y cultura ciudadana,,,35.0,Sesiones de la Junta Administradora local donde traten temas de seguridad
+Encuesta de victimizacion y cultura ciudadana,P4521,P452. ¿En cuáles de las siguientes situaciones justificaría el usar la violencia? 1. Cuando es la única manera de alcanzar un objetivo,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4522,2. Cuando es la única forma de ayudarle a un familiar o amigo,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4523,3. Cuando se lucha contra una ley o régimen injusto,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4524,4. Por provecho económico,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4525,5. Cuando la creencia religiosa lo permite o exige,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4526,6. Para responder ante una ofensa,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4527,7. Cuando se tiene certeza de que no habrá un castigo,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4528,8. Cuando otras personas lo hacen y les ha ido bien.,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4529,9. Cuando es lo acostumbrado,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P45210,10. Para defender las propiedades o bienes propios,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P45211,11. Para pagar un favor.,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4011,P401. 1. ¿Cómo califica el servicio prestado por la Policía? ,1.0,Pésimo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Excelente
+Encuesta de victimizacion y cultura ciudadana,P405,P405. ¿Usted sabe a cuál cuadrante pertenece su hogar?  ,1.0,Si sabe
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No sabe
+Encuesta de victimizacion y cultura ciudadana,P4071,"P407. En este 2024, en el cuadrante donde usted vive… 1.Ha visto al policía del cuadrante",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4072,2.Ha interactuado con el policía de su cuadrante,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P4073,3. Usted conoce el número de celular de la Policía del cuadrante,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P407.1,P407.1 ¿Con qué frecuencia ve usted al policía del cuadrante?  ,1.0,Todos los días
+Encuesta de victimizacion y cultura ciudadana,,,2.0,Algunos días de la semana
+Encuesta de victimizacion y cultura ciudadana,,,3.0,De vez en cuando en el mes
+Encuesta de victimizacion y cultura ciudadana,,,4.0,Alguna vez en el último semestre
+Encuesta de victimizacion y cultura ciudadana,P4121,P412. En la siguiente escala califique las siguientes habilidades del policía de su cuadrante en su última interacción:  1.Saludo amable,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P4122,2.Contacto visual,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P4123,3.Comunicación no verbal,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P4124,4.Amabilidad en el trato,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P4125,5.Entendimiento de la necesidad,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P4126,6. Disposición para ayudarlo,1.0,Muy mala
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy buena
+Encuesta de victimizacion y cultura ciudadana,P417,"P417. En este 2024, ¿Usted acudió a la Policía?  ",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P421,"P421. En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",1.0,Pésimo
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Excelente
+Encuesta de victimizacion y cultura ciudadana,P444,P444. ¿Usted conoce el Código Nacional de Policía y Convivencia? ,1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P444.1,"P444.1. En una escala de 1 a 5 donde 1 Muy mal y 5 es Muy Bien, cómo calificaría su conocimiento sobre el Código Nacional de Policía y Convivencia  ",1.0,Muy mal
+Encuesta de victimizacion y cultura ciudadana,,,2.0,
+Encuesta de victimizacion y cultura ciudadana,,,3.0,
+Encuesta de victimizacion y cultura ciudadana,,,4.0,
+Encuesta de victimizacion y cultura ciudadana,,,5.0,Muy bien
+Encuesta de victimizacion y cultura ciudadana,P500,"P500. ¿Usted tiene un negocio, empresa o establecimiento de comercio?",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,P501,"P501. ¿Este negocio, empresa o establecimiento de comercio tiene matricula mercantil?.",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,NOMBRE,Nombre,2.0,No
+Encuesta de victimizacion y cultura ciudadana,TELEFONO,Teléfono,,
+Encuesta de victimizacion y cultura ciudadana,CONSENTIMIENTO,"Las respuestas a esta encuesta serán analizadas de manera anónima. En el caso que usted autorice, la Cámara de Comercio de Bogotá trata su información para confirmar la veracidad de la información registrada, de acuerdo con la política de privacidad que encuentra en www.ccb.org.co/Proteccion-de-datos-personales. Recuerde que en el correo protecciondedatos@ccb.org.co podrá ejercer sus derechos a acceder, conocer, modificar, actualizar, rectificar, suprimir su información o revocar una autorización. Esta conversación puede ser grabada para efectos de revisión de calidad   ¿Autoriza el tratamiento de sus datos personales?",1.0,Si
+Encuesta de victimizacion y cultura ciudadana,,,2.0,No
+Encuesta de victimizacion y cultura ciudadana,ENCUESTADOR,Encuestador,,
+Encuesta de victimizacion y cultura ciudadana,C.C,C.C,,
+Encuesta de victimizacion y cultura ciudadana,SUPERVISOR,Supervisor,,
+Encuesta de victimizacion y cultura ciudadana,C.C,C.C,,
+Encuesta de victimizacion y cultura ciudadana,SUPERVISIÓN,Supervisión,,
+Encuesta de victimizacion y cultura ciudadana,DURACION,Duracion,,
+Encuesta de victimizacion y cultura ciudadana,COD_DANE_SECTOR,COD_DANE_SECTOR,,
+Encuesta de victimizacion y cultura ciudadana,COD_DANE_SECCION,COD_DANE_SECCION,,
+Encuesta de victimizacion y cultura ciudadana,COD_DANE_MANZANA,COD_DANE_MANZANA,,
+Encuesta de victimizacion y cultura ciudadana,FACTOR,Factor de expansion,,

@@ -1,0 +1,9 @@
+VARIABLE;DESCRIPCION
+ID;Identificador único que está compuesto por el año, mes, código de localidad y código de la incidencia.
+ANIO;Año
+MES;Mes
+COD_LOCALIDAD;Código de la localidad
+LOCALIDAD;Nombre de la localidad
+COD_INCIDENTE;Código del tipo de incidente reportado 
+INCIDENTE;Descripción del tipo de incidente reportado 
+CANT_INCIDENTES;Cantidad de incidentes reportados por año, mes, localidad y tipo de incidente

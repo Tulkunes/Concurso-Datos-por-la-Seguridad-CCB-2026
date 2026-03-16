@@ -1,0 +1,818 @@
+Id_Encuesta,Id_Pregunta,Id_Opcion,Opcion
+001GDC_Clima_de_los_Negocios,F1,1,"Presidente, Gerente o Director General "
+,F1,2,"Vicepresidente, Subgerente o Subdirector General "
+,F1,3,"Director o Coordinador de área. (Financiera, Administrativa, Marketing, Comercial. Contador)."
+,F1,1,"Dueño, representante legal, Socio"
+,F1,2,Secretario general de la empresa.
+,F1,3,Ninguna de las anteriores
+,F1,4,Otro.
+,F1.1,1,Si
+,F1.1,2,No
+,F2,1,ARBELÁEZ (CUNDINAMARCA)
+,F2,2,BOGOTÁ D.C.
+,F2,3,CABRERA (CUNDINAMARCA)
+,F2,4,CAJICÁ (CUNDINAMARCA)
+,F2,5,CÁQUEZA (CUNDINAMARCA)
+,F2,6,CARMEN DE CARUPA (CUNDINAMARCA)
+,F2,7,CHÍA (CUNDINAMARCA)
+,F2,8,CHIPAQUE (CUNDINAMARCA)
+,F2,9,CHOACHÍ (CUNDINAMARCA)
+,F2,10,CHOCONTÁ (CUNDINAMARCA)
+,F2,11,COGUA (CUNDINAMARCA)
+,F2,12,COTA (CUNDINAMARCA)
+,F2,13,CUCUNUBÁ (CUNDINAMARCA)
+,F2,14,FÓMEQUE (CUNDINAMARCA)
+,F2,15,FOSCA (CUNDINAMARCA)
+,F2,16,FÚQUENE (CUNDINAMARCA)
+,F2,17,FUSAGASUGÁ (CUNDINAMARCA)
+,F2,18,GACHALÁ (CUNDINAMARCA)
+,F2,19,GACHANCIPÁ (CUNDINAMARCA)
+,F2,20,GACHETÁ (CUNDINAMARCA)
+,F2,21,GAMA (CUNDINAMARCA)
+,F2,22,GRANADA (CUNDINAMARCA)
+,F2,23,GUACHETÁ (CUNDINAMARCA)
+,F2,24,GUASCA (CUNDINAMARCA)
+,F2,25,GUATAVITA (CUNDINAMARCA)
+,F2,26,GUAYABETAL (CUNDINAMARCA)
+,F2,27,GUTIÉRREZ (CUNDINAMARCA)
+,F2,28,JUNÍN (CUNDINAMARCA)
+,F2,29,LA CALERA (CUNDINAMARCA)
+,F2,30,LENGUAZAQUE (CUNDINAMARCA)
+,F2,31,MACHETÁ (CUNDINAMARCA)
+,F2,32,MANTA (CUNDINAMARCA)
+,F2,33,MEDINA (CUNDINAMARCA)
+,F2,34,NEMOCÓN (CUNDINAMARCA)
+,F2,35,PANDI (CUNDINAMARCA)
+,F2,36,PASCA (CUNDINAMARCA)
+,F2,37,QUETAME (CUNDINAMARCA)
+,F2,38,SAN BERNARDO (CUNDINAMARCA)
+,F2,39,SESQUILÉ (CUNDINAMARCA)
+,F2,40,SIBATÉ (CUNDINAMARCA)
+,F2,41,SILVANIA (CUNDINAMARCA)
+,F2,42,SIMIJACA (CUNDINAMARCA)
+,F2,43,SOACHA (CUNDINAMARCA)
+,F2,44,SOPÓ (CUNDINAMARCA)
+,F2,45,SUESCA (CUNDINAMARCA)
+,F2,46,SUSA (CUNDINAMARCA)
+,F2,47,SUTATAUSA (CUNDINAMARCA)
+,F2,48,TABIO (CUNDINAMARCA)
+,F2,49,TAUSA (CUNDINAMARCA)
+,F2,50,TENJO (CUNDINAMARCA)
+,F2,51,TIBACUY (CUNDINAMARCA)
+,F2,52,TIBIRITA (CUNDINAMARCA)
+,F2,53,TOCANCIPÁ (CUNDINAMARCA)
+,F2,54,UBALÁ (CUNDINAMARCA)
+,F2,55,UBAQUE (CUNDINAMARCA)
+,F2,56,UBATÉ (CUNDINAMARCA)
+,F2,57,UNE (CUNDINAMARCA)
+,F2,58,VENECIA (CUNDINAMARCA)
+,F2,59,VILLAPINZÓN (CUNDINAMARCA)
+,F2,60,ZIPAQUIRÁ (CUNDINAMARCA)
+,F3,1,Industria
+,F3,2,Comercio
+,F3,3,Servicios.
+,F4,1,Microempresa
+,F4,2,Pequeña 
+,F4,3,Mediana 
+,F4,4,Grande 
+,P1,1,Hombre
+,P1,2,Mujer
+,P1,3,Intersexual     
+,P2,Abierta,
+,P3,1,Ninguno
+,P3,2,Primaria
+,P3,3,Bachillerato
+,P3,4,Técnico/Tecnólogo
+,P3,5,Profesional
+,P3,6,Posgrado
+,P4,Abierta,
+,P5,Abierta,
+,P6,Abierta,
+,P7,1,Mercado de Bogotá
+,P7,2,Mercado de Cundinamarca
+,P7,3,"Mercado Nacional (sin Bogotá, ni Cundinamarca)"
+,P7,4,Mercado Internacional
+,P7.1,1,Mercado de Bogotá
+,P7.1,2,Mercado de Cundinamarca
+,P7.1,3,"Mercado Nacional (sin Bogotá, ni Cundinamarca)"
+,P7.1,4,Mercado Internacional
+,P8,1,Calidad de los productos/servicios
+,P8,2,Me conocen en el mercado
+,P8,3,Los productos/servicios tienen demanda
+,P8,4,Capacidad para atender la demanda
+,P8,5,Diferenciación del producto/servicio
+,P8,6,Precios competitivos
+,P8,7,Facilidad de pago para los clientes
+,P8,8,Cuento con apoyo del gobierno u otras entidades privadas 
+,P8,9,Cuento con apoyo de la CCB
+,P9,1,El mercado de Bogotá es suficiente
+,P9,2,No he tenido pedidos de otras regiones
+,P9,3,Los precios no son competitivos
+,P9,4,Hay limitados canales de comercialización
+,P9,5,Desconozco el mercado de esas regiones
+,P9,6,Los costos de transporte son muy altos
+,P9,7,Los trámites son complejos y/o numerosos
+,P9,8,Alto costo de los insumos
+,P10,1,Mercado interno es suficiente
+,P10,2,Productos/servicios no cuentan con los estándares del mercado internacional
+,P10,3,Desconoce los trámites
+,P10,4,No le interesa exportar
+,P10,5,Falta de financiación
+,P10,6,No he tenido pedidos de otros países
+,P10,7,Alto costo de los insumos
+,P10,8,Alto costo de logística y transporte nacional
+,P10,9,Alto costo de logística y transporte internacional
+,P10,10,Barreras con el idioma extranjero
+,P11,1,Calidad de productos/servicios
+,P11,2,Diseño y presentación  
+,P11,3,Diferenciación del producto/servicio
+,P11,4,Certificación de calidad
+,P11,5,Precios competitivos 
+,P11,6,Capacidad para atender la demanda 
+,P11,7,Facilidad para obtener permisos y licencias
+,P11,8,Acceso a canales de comercialización
+,P11,9,Conocimiento del mercado
+,P11,10,Bajos costos de materia prima
+,P11,11,Mano de obra experimentada
+,P11,12,Dominio de idiomas extranjeros
+,P12,Abierta,
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P13,1,Mejoró
+,P13,2,Fue igual
+,P13,3,Empeoró
+,P13,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P14,1,Mejorará
+,P14,2,Será igual
+,P14,3,Empeorará
+,P14,4,No aplica
+,P15,1,Reducir los costos
+,P15,2,Ampliar la cobertura del mercado
+,P15,3,Mejorar la calidad del producto/servicio
+,P15,4,Reinvertir utilidades
+,P15,5,Desarrollar nuevos productos/servicios
+,P15,6,Invertir en mercadeo y publicidad
+,P15,7,Reducir precios de los productos/servicios
+,P15,8,Gestionar alianzas estratégicas
+,P15,9,Usar plataformas digitales
+,P15,10,No implementará ninguna acción 
+,P15,11,Modernizar planta y equipos 
+,P16,1,Dificultades globales para el transporte de mercancía
+,P16,2,El aumento de la inflación
+,P16,3,La tasa de cambio (pesos por dólar)
+,P16,4,Los costos de los suministros
+,P16,5,El cambio en las tasas de interés
+,P16,6,La contracción de la demanda
+,P16,7,El aumento del desempleo
+,P16,8,El incremento de los impuestos
+,P16,9,La falta de estabilidad en las normas 
+,P16,10,El aumento de la informalidad
+,P16,11,La seguridad ciudadana
+,P16,12,Los grupos armados y el orden público
+,P16,13,La capacidad de controlar la evolución de la pandemia del COVID 
+,P17,1,Muy negativo
+,P17,2,Negativo
+,P17,3,Neutro
+,P17,4,Positivo
+,P17,5,Muy positivo
+,P17,6,Muy positivo
+,P18,1,La calidad de vida
+,P18,2,El tamaño de mercado
+,P18,3,El mercado laboral
+,P18,4,La innovación 
+,P18,5,Los costos 
+,P18,6,La inflación 
+,P18,7,Los cambios en normas.
+,P18,8,Los impuestos
+,P18,9,La infraestructura
+,P18,10,La seguridad
+,P18,11,La financiación 
+,P18,12,La movilidad
+,P18,13,Los riesgos ambientales y climáticos
+,P19,1,Mejorará
+,P19,2,Será igual
+,P19,3,Empeorará
+,P20,1,Con recursos propios de la empresa
+,P20,2,Con recursos del dueño y/o familiares
+,P20,3,Crédito en el sector financiero
+,P20,4,Crédito con particulares y/o amigos
+,P20,5,Reinvirtiendo las utilidades
+,P20,6,Crédito ´Gota a Gota´ (crédito de usura)
+,P21,1,Si
+,P21,2,No
+,P22,1,No ha sido necesario
+,P22,2,Exceso de trámites
+,P22,3,Altas tasas de interés
+,P22,4,No sabe cómo solicitarlo
+,P22,5,Insuficiente capacidad de endeudamiento
+,P22,6,No tiene historia crediticia
+,P22,7,Plazos cortos para pagar
+,P22,8,No le gusta
+,P22,9,Mi negocio no es lo suficientemente robusto
+,P23,1,Si
+,P23,2,No
+,P24,1,Pagar nómina
+,P24,2,Capacitar al personal
+,P24,3,Realizar inversiones
+,P24,4,Pagar o refinanciar deudas
+,P24,5,Innovar y desarrollar productos / servicios
+,P24,6,Compra de insumo / materia prima
+,P24,7,Capital de trabajo
+,P24,8,Compra de bienes de capital
+,P24,9,Cubrir gastos de operación
+,P24,10,Inventarios
+,P25,1,Si
+,P25,2,No
+,P26,1,Muy difícil
+,P26,2,Dificil
+,P26,3,Ni fácil/Ni difícil
+,P26,4,Facil
+,P26,5,Muy fácil
+,P26,1,Muy difícil
+,P26,2,Dificil
+,P26,3,Ni fácil/Ni difícil
+,P26,4,Facil
+,P26,5,Muy fácil
+,P26,1,Muy difícil
+,P26,2,Dificil
+,P26,3,Ni fácil/Ni difícil
+,P26,4,Facil
+,P26,5,Muy fácil
+,P26,1,Muy difícil
+,P26,2,Dificil
+,P26,3,Ni fácil/Ni difícil
+,P26,4,Facil
+,P26,5,Muy fácil
+,P26,1,Muy difícil
+,P26,2,Dificil
+,P26,3,Ni fácil/Ni difícil
+,P26,4,Facil
+,P26,5,Muy fácil
+,P27,1,Trabajo en equipo
+,P27,2,Compromiso y eficiencia
+,P27,3,Relaciones interpersonales
+,P27,4,Manejo de tecnologías de la información
+,P27,5,Dominio de un segundo idioma (inglés)
+,P27,6,Herramientas específicas del cargo
+,P27,7,"Finanzas, mercadeo y/o contabilidad"
+,P27,8,La empresa no hace/ni contrata capacitaciones 
+,P28,1,Si
+,P28,2,No
+,P29,1,Mantenerse en el mercado
+,P29,2,Aumentar las ventas
+,P29,3,Ingresar a un nuevo mercado
+,P29,4,Desarrollar nuevos productos/servicios
+,P29,5,Mejorar la calidad
+,P29,6,Aumentar el bienestar de los empleados
+,P29,7,Reducir la contaminación ambiental
+,P29,8,Optimizar los procesos productivos
+,P29,9,Aumentar la productividad
+,P29,10,Reducir costos
+,P30,1,TOTALMENTE EN DESACUERDO
+,P30,2,EN DESACUERDO
+,P30,3,NI DE  ACUERDO/ NI EN DESACUERDO.
+,P30,4,DE ACUERDO
+,P30,5,TOTALMENTE DE ACUERDO
+,P30,1,TOTALMENTE EN DESACUERDO
+,P30,2,EN DESACUERDO
+,P30,3,NI DE  ACUERDO/ NI EN DESACUERDO.
+,P30,4,DE ACUERDO
+,P30,5,TOTALMENTE DE ACUERDO
+,P30,1,TOTALMENTE EN DESACUERDO
+,P30,2,EN DESACUERDO
+,P30,3,NI DE  ACUERDO/ NI EN DESACUERDO.
+,P30,4,DE ACUERDO
+,P30,5,TOTALMENTE DE ACUERDO
+,P30,1,TOTALMENTE EN DESACUERDO
+,P30,2,EN DESACUERDO
+,P30,3,NI DE  ACUERDO/ NI EN DESACUERDO.
+,P30,4,DE ACUERDO
+,P30,5,TOTALMENTE DE ACUERDO
+,P30,1,TOTALMENTE EN DESACUERDO
+,P30,2,EN DESACUERDO
+,P30,3,NI DE  ACUERDO/ NI EN DESACUERDO.
+,P30,4,DE ACUERDO
+,P30,5,TOTALMENTE DE ACUERDO
+,P31,1,Falta de recursos propios
+,P31,2,Dificultades para acceder a información tecnológica
+,P31,3,Carencia de personal capacitado
+,P31,4,No considera necesario innovar
+,P31,5,"Ninguno, no he tenido obstáculos para innovar"
+,P31,6,Las dificultades de la situación económica 
+,P32,1,Excelente 
+,P32,2,Bueno 
+,P32,3,Regular 
+,P32,4,Malo 
+,P32,5,Pésimo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P33,1,Muy negativo
+,P33,2,Negativo
+,P33,3,Ni negativo/ Ni positivo
+,P33,4,Positivo
+,P33,5,Muy positivo
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P34,1,Pésimo
+,P34,2,Malo
+,P34,3,"ni malo, ni bueno."
+,P34,4,Bueno
+,P34,5,Excelente
+,P34,6,No aplica
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P35,1,Mejoró
+,P35,2,Fue igual
+,P35,3,Empeoró
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P36,1,Mejorará
+,P36,2,Será igual
+,P36,3,Empeorará
+,P37,1,Promover la llegada de inversionistas extranjeros
+,P37,2,"Promover la llegada proyectos de ciencia, tecnología e innovación"
+,P37,3,Simplificar los trámites para facilitar la creación y operación de las empresas
+,P37,4,Apoyar la formación del recurso humano
+,P37,5,Garantizar el funcionamiento de las empresas
+,P37,6,Fortalecer el sistema de salud 
+,P37,7,Facilitar el acceso al financiamiento
+,P37,8,Mejorar la seguridad
+,P37,9,Dar estímulos a la innovación y el emprendimiento 
+,P37,10,Mantener las ayudas o estímulos para las empresas 
+,P37,11,Crear nuevas ayudas para mitigar el impacto de la crisis internacional
+,P37,12,"Promover nuevas herramientas financieras (fintech, etc.)"
+,P38,1,Promover la llegada de inversionistas extranjeros
+,P38,2,"Promover la llegada proyectos de ciencia, tecnología e innovación"
+,P38,3,Simplificar los trámites para facilitar la creación y operación de las empresas
+,P38,4,Apoyar la formación del recurso humano
+,P38,5,Garantizar el funcionamiento de las empresas
+,P38,6,Fortalecer el sistema de salud 
+,P38,7,Facilitar el acceso al financiamiento
+,P38,8,Mejorar la seguridad
+,P38,9,Dar estímulos a la innovación y el emprendimiento 
+,P38,10,Mantener las ayudas o estímulos para las empresas 
+,P38,11,Crear nuevas ayudas para mitigar el impacto de la crisis internacional
+,P38,12,"Promover nuevas herramientas financieras (fintech, etc.)"
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P39,1,Nada importante
+,P39,2,Poco importante
+,P39,3,Medianamente importante.
+,P39,4,Importante
+,P39,5,Muy importante
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P40,1,MUY NEGATIVO
+,P40,2,NEGATIVO
+,P40,3,NI NEGATIVO /NI POSITIVO
+,P40,4,POSITIVO
+,P40,5,MUY POSITIVO
+,P41,1,Ley 2195 de lucha contra la corrupción
+,P41,2,Ley 1474 del 2011 Estatuto Anticorrupción
+,P41,3,Ley 1778 de 2016 Anti soborno 
+,P41,4,Ninguno
+,P42,1,Alta
+,P42,2,Media
+,P42,3,Baja
+,P42,4,No sabe
+,P43,1,SI
+,P43,2,NO
+,P44,1,Desconocimiento de la temática 
+,P44,2,Falta de promoción y socialización por parte de las autoridades 
+,P44,3,Falta de un presupuesto asignado para esto 
+,P44,4,No es un tema que le competa a la empresa
+,P45,1,Programa de capacitación a empleados      
+,P45,2,Programas de cumplimiento
+,P45,3,Códigos de ética y buen gobierno  
+,P45,4,Política de prevención del fraude y soborno 
+,P45,5,Canales de denuncia internos
+,P45,6,Ninguna.
+,P46,1,SI
+,P46,2,NO
+,P47,1,SI
+,P47,2,NO
+,P47.A,Abierta,
+,P48,1,No existen
+,P48,2,Han disminuido 
+,P48,3,Siguen igual
+,P48,4,Han aumentado
+,P48,5,No sabe
+,P49,1,SI
+,P49,2,NO
+,P50,1,Alta
+,P50,2,Media
+,P50,3,Baja 
+,P50,4,No sabe
+,P51,1,SI CONOCE
+,P51,2,NO  CONOCE
+,P51,1,SI CONOCE
+,P51,2,NO  CONOCE
+,P51,1,SI CONOCE
+,P51,2,NO  CONOCE
+,P52,1,DIAN
+,P52,2,Fiscalía General de la Nación
+,P52,3,Policía Fiscal y Aduanera (POLFA)
+,P52,4,Gremios y/o Cámaras de Comercio
+,P53,1,Alto
+,P53,2,Medio
+,P53,3,Bajo
+,P53,4,No sabe
+,P54,1,Por competencia vía reducción de precios
+,P54,2,Por pérdida en los márgenes de rentabilidad
+,P54,3,Por disminución en el volumen de las ventas
+,P54,4,No se ha visto afectada
+,P55,1,Centro Integrado de Lucha Contra el Contrabando de la DIAN
+,P55,2,Ley Anticontrabando 1762 de 2015
+,P55,3,"Comisión Interinstitucional de Lucha contra el Contrabando, el Lavado de Activos y la Evasión Fiscal"
+,P55,4,Ninguno
+,P56,1,Segura  
+,P56,2,Insegura     
+,P56,3,Parcialmente segura
+,P57,1,Disminuyó
+,P57,2,Siguió igual                           
+,P57,3,Aumentó
+,P58,1,SI
+,P58,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P59,1,SI
+,P59,2,NO
+,P60,1,SI
+,P60,2,NO
+,P61,1,Aplicación a denunciar
+,P61,2,Casa de Justicia (Comisaría de Familia)
+,P61,3,Inspección de policía (Estación de Policía) 
+,P61,4,URI de la Fiscalía
+,P61,5,GAULA

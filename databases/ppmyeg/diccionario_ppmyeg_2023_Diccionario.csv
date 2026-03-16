@@ -1,0 +1,1546 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13
+Nombre de la base de datos: Diccionario de Datos Cuestionario Línea base de la política pública de mujeres y equidad de género,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Nombre del Campo,Capítulo,Número pregunta,Número pregunta,Pregunta,Llave Primaria,Llave Foránea,Tipo de datos,Descripción del Campo,Campo obligatorio,Dominio,Longitud del campo,Regla de validación (en lenguaje natural),Observaciones
+ID_persona,Referencia,,,Llave persona,Sí,No,Alfanumérico,Llave persona,Sí,7,65,,
+ID_hogar,Referencia,,,Llave hogar,Sí,No,Alfanumérico,Llave Hogar,Sí,,41,,
+cod_zona,Referencia,,,Zona,No,No,Selección Mútiple (Única Respuesta),Tipo de zona,Sí,"1.Rural
+2.Urbano",8,,
+fexp,Referencia,,,Factor de expansión,No,No,Numérico (enteros),Factor de expansión,Sí,,16,,
+a1,a,1,1,1. Localidad,No,No,Alfanumérico,División polítco administrativa de Bogotá,Sí,"1.Usaquén
+2.Chapinero
+3. Santa Fe
+4.San Cristobal
+5.Usme
+6.Tunjuelito
+7. Bosa
+8.Kennedy
+9.Fontibón
+10.Engativá
+11.Suba
+12.Barrios Unidos
+13.Teusaquillo
+14.Los Mártires
+15.Antonio Nariño
+16.Puente Aranda
+17. La Candelaria
+18.Rafaél Uribe Uribe
+19.Ciudad Bolívar
+20.Sumapaz",2,,
+a10,a,10,10,10. Estrato energía electrica,No,No,Numérico (enteros),Estrato energía electrica,Sí,"0 a 6
+99 sin información",2,,
+a14,a,14,14,14. Total de personas en el hogar,No,No,Numérico (enteros),Total de personas en el hogar,Sí,Entero positivo,2,,
+a15,a,15,15,15. Total de mujeres de 18 años o más en el hogar,No,No,Numérico (enteros),Total de mujeres de 18 años o más en el hogar,Sí,,1,a15<a14,
+c2,c,2,2,2. ¿Cuántos años cumplidos tiene?,No,No,Numérico (enteros),Años cumplidos,Sí,,3,Mayores de 90 en la categoría 999,
+c3,c,3,3,3. Parentesco con la persona jefa de hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Jefa o jefe
+2.Cónyuge
+3.Hija o hijo, hijastra, hijastro, hija o hijo de crianza
+4.Nuera o yerno
+5.Nieta o nieto
+6.Madre o padre
+7.Suegra o suegro
+8.Hermana o hermano
+9.Cuñada o cuñado
+10.Otra personal familiar
+11.Otra persona no pariente
+12.Empleada o empleado doméstico
+13.Pariente de empleada o empleado doméstico
+14.Pensionista",2,,
+c4,c,4,4,"4. De acuerdo con su cultura, pueblo o rasgos físicos, usted se reconoce como:",No,No,Selección Mútiple (Única Respuesta),Autorreconocimiento grupo étnico,Sí,"1.Indígena
+2.Gitana Rrom
+3.Raizal del archipiélago
+4.Palenquera de San Basilio
+5.Negra, mulata, afrocolombiana o afrodescendiente
+6.Ninguna de las anteriores",1,,
+c5,c,5,5,5. ¿Cuál es su estado civil actual?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.No está casada y vive en pareja hace menos de dos años
+2.No está casada y vive en pareja hace dos años o más
+3.Casada
+4.Separada o divorciada
+5.Viuda
+6.Soltera",1,,
+c6,c,6,6,6. ¿Su pareja o expareja vive en este hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si c6=2 pase a C7,
+c6.1,c,6,6.1,¿En que año se unieron?,No,No,Fecha/Hora,,No,,10,si c6.1<>vacío c6=1,
+c7,c,7,7,"7. Durante el tiempo de la unión,¿su pareja (o expareja) o usted compraron algún bien raíz (casas, locales, fincas, bodegas etc)",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No responde
+4.No sabe",1,Si c7>= 2 o 9 pase a c9,
+c7.1,c,7,7.1,¿Cuántos?,No,No,Numérico (enteros),,Sí,,2,si c71<>vacío c7=1,
+c8,c,8,8,8. ¿En cuántos de esos bienes aparece su nombre en las escrituras?,No,No,Numérico (enteros),,Sí,,2,c8<c7.1,
+c9,c,9,9,9. ¿Dónde vivía usted hace 5 años?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Bogotá D.C.
+2.En otro municipio
+3.En otro país",5,c9=1 pase a c13; c9=3 pase a 12,
+c10,c,10,10,10. ¿En qué departamento vivía?,No,No,Selección Mútiple (Única Respuesta),,Sí,,2,Códigos contenidos en la División Política Administrativa - DIVIPOLA (Hoja: Deptos y municipios),
+c10.1,c,10,10.1,10.1 ¿En que municipio?,No,No,Selección Mútiple (Única Respuesta),,Sí,,5,Códigos contenidos en la División Política Administrativa - DIVIPOLA (Hoja: Deptos y municipios),
+c11,c,11,11,11. Usted en ese momento vivía en:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.La cabecera municipal
+2.Un centro poblado
+3.Zona rural",1,c11<> vacío pase a 13,
+c12,c,12,12,12.   ¿En qué país vivía usted hace 5  años?,No,No,Alfanumérico,,Sí,"Venezuela
+Centro américa y Caribe
+Europa
+Otros países de suramérica
+Estados Unidos
+Otros",26,si c12<>vacío c9=3,Se agruparon los países por continentes y australia quedó como otros
+c13,c,13,13,13. ¿Cuál es el nivel educativo más alto alcanzado por usted?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Ninguno
+2.Preescolar
+3.Básica primaria
+4.Básica secundaria o media
+5.Técnico
+6.Tecnológico
+7.Universitaria  incompleta (sin título)
+8.Universitaria completa (con título)
+9.Posgrado incompleto (sin título)
+10.Posgrado completo (con título)",2,Si c13=1 entonces salte a c14,
+c13.1_2,c,13,13.1_2,13. ¿Cuál es el nivel educativo más alto alcanzado por usted?-Años,No,No,Numérico (enteros),Años completados en el nivel señalado,Sí,,9,Si c13.1_2>0 entonces c13>1,
+c14,c,14,14,"14. ¿Cuál es su orientación sexual (heterosexual, lesbiana o bisexual...)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Heterosexual
+2.Lesbiana
+3.Bisexual
+4.Pansexual
+5.Otro",1,,"Pansexual se agrupó con otros (pocos casos, posible identificación)"
+d1,d,1,1,1. Tipo de vivienda:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Casa
+2.Apartamento
+3.Vivienda tipo cuarto
+4.Otro (contenedor, carpa, cueva, etc.)",1,,
+d2,d,2,2,"2. En total, ¿cuántos grupos de personas (hogares) preparan los alimentos por separado en esta vivienda y atienden necesidades básicas con cargo a un presupuesto común?",No,No,Numérico (enteros),,Sí,1,2,,
+d3a,d,3,3a,3. ¿Con cuáles de los siguientes servicios públicos cuenta la vivienda? a. Energía electrica,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si d3a=1  d3a.1 (estrato)<>vacío,
+d3a.1,d,3,3a.1,Estrato,No,No,Selección Mútiple (Única Respuesta),Estrato que aparece en la factura del recibo de energía eléctrica,Sí,"0.Sin estrato
+1.Bajo - Bajo
+2.Bajo
+3.Medio-Bajo
+4.Medio
+5.Medio-Alto
+6.Alto
+99.No sabe/no responde",2,"Números iguales a 0, 1, 2, 3, 4, 5, 6 o 99","Estrato =0,  Si los recibos vienen sin estrato o el servicio es “pirata” (por lo tanto no hay facturas), o si la vivienda tiene planta eléctrica, paneles de energía solar o energía eólica.
+Estrato =99, Si la persona no conoce (no sabe) el estrato del servicio y no cuenta con un recibo de pago"
+d3b,d,3,3b,3. ¿Con cuáles de los siguientes servicios públicos cuenta la vivienda? b. Recolección de basuras,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+d3c,d,3,3c,3. ¿Con cuáles de los siguientes servicios públicos cuenta la vivienda? c. Acueducto,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+d3d,d,3,3d,3. ¿Con cuáles de los siguientes servicios públicos cuenta la vivienda? d. Alcantarillado,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+d3e,d,3,3e,3. ¿Con cuáles de los siguientes servicios públicos cuenta la vivienda? e. Gas natural,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+e1,e,1,1,1. La vivienda ocupada por este hogar es:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Propia con escritura
+2.Propia sin escritura
+3.En arriendo
+4.Posesión de hecho
+5.Ocupada con permiso del propietario sin pago alguno",1,,
+e2,e,2,2,2. ¿Qué energía o combustible utilizan principalmente para cocinar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Gas natural conectado a red pública
+2.Gas propano o GLP ( en cilindro o pipeta)
+3.Petróleo, gasolina, kerosene, alcohol
+4.Electricidad
+5.Leña, madera
+6.Carbón de leña
+7.Carbón mineral
+8.Material de desecho
+9.No cocinas",1,"si e2=1, 2, 3, 4, 9 salte a e4",
+e3,e,3,3,3. ¿Quién  o quienes se encargan de preparar los alimentos en este hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Solo mujeres
+2.Hombres y mujeres
+3.Solo hombres",1,,
+e4,e,4,4,4. El agua para preparar los alimentos (o beber) la obtienen principalmente de:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Acueducto público
+2.Acueducto veredal
+3.Red de distribución comunitaria
+4.Pozo con bomba
+5.Pozo sin bomba, aljibe, jagüey o barreno
+6.Rio, quebrada, manantial o nacimiento
+7.Pila pública
+8.Aguatero
+9.Carrotanque
+10.Agua embotellada o en bolsa",2,"si e4=1, 2, 3, 10 salte a e6",
+e5,e,5,5,5. ¿Quién  o quienes se encargan de traer el agua hasta la vivienda?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Solo mujeres
+2.Hombres y mujeres
+3.Solo hombres",1,,
+e6,e,6,6,6. ¿Cuántas personas componen este hogar?,No,No,Numérico (enteros),,Sí,,2,,
+e7,e,7,7,"7. Incluyendo sala y comedor, cuantos cuartos tiene esta vivienda? _x000D_
+No cuente la cocina, el baño ni los cuartos usados para garaje o negocio",No,No,Numérico (enteros),,Sí,,1,,
+e8,e,8,8,"8. En este hogar tienen animales de compañía como perros, gatos u otros?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si e8=2 pase a f1,
+e9,e,9,9,9. ¿Qué tipo de animales de compañía?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Perros
+2.Gatos
+3.Otras mascotas",5,si e9=1 entonces e9.1>0 si e9=2 entonces e9.2>0,
+e9.1,e,9,9.1,¿Cuantos perros?,No,No,Numérico (enteros),,Sí,,2,,
+e9.2,e,9,9.2,¿Cuántos gatos,No,No,Numérico (enteros),,Sí,,2,,
+f1,f,1,1,1. ¿Usted es o se reconoce como Víctima del conflicto armado?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No responde
+9.No sabe",1,Si f1= 2 o 9 salte a g1,
+f2,f,2,2,2. ¿Se encuentra insctrita en el Registro Único de Víctimas de la Unidad de Víctimas?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No responde
+9.No sabe",1,Si f2=1; entonces f1=1,
+f3,f,3,3,3. ¿Conoce alguno de los siguientes espacios de discusión sobre proyectos o políticas para víctimas del conflicto armado?:,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Asambleas de víctimas
+2.Mesas nacionales de víctimas
+3.Mesas distritales de víctimas
+4.Otro espacio
+5.Ninguna de las anteriores",7,Si f3=4 entonces f3.o<>vacío,
+f3.o,f,3,3.o,3. ¿Conoce alguno de los siguientes espacios de discusión sobre proyectos o políticas para víctimas del conflicto armado?:,No,No,Alfanumérico,,No,¿Cuál?,68,"Si f3.o <> vacío, entonces f3=4",
+g1a,g,1,1a,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá? a. Consejo Consultivo de Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g1b,g,1,1b,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá?  b. Comisión Intersectorial de Cuidado,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g1c,g,1,1c,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá?  c. Consejos Locales de Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g1d,g,1,1d,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá?  d. Consejos Locales de Seguridad para las Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g1e,g,1,1e,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá? e. Comités Operativos Locales de Mujer y Género,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g1f,g,1,1f,1. ¿Conoce alguno de los siguientes espacios de participación de las mujeres en Bogotá? f. Consejo Territorial de Planeación Distrital,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+g2a,g,2,2a,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? a. Consejo Consultivo de Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1a=1 entonces g2a<>Vacío,
+g2b,g,2,2b,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? b. Comisión Intersectorial de Cuidado,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1b=1 entonces g2b<>Vacío,
+g2c,g,2,2c,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? c. Consejos Locales de Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1c=1 entonces g2c<>Vacío,
+g2d,g,2,2d,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? d. Consejos Locales de Seguridad para las Mujeres,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1d=1 entonces g2d<>Vacío,
+g2e,g,2,2e,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? e. Comités Operativos Locales de Mujer y Género,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1e=1 entonces g2e<>Vacío,
+g2f,g,2,2f,2. ¿Durante los últimos 24 meses ha participado en alguno de los siguientes espacios en Bogotá? f. Consejo Territorial de Planeación Distrital,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si g1f=1 entonces g2f<>Vacío,
+g3,g,3,3,"3. De las siguientes organizaciones, ¿a cuál(es) pertenece?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Organización religiosa, fe o grupo de oración
+2.Organización artística (música, danza, teatro, etc.)
+3.Organización deportiva, social o de recreación
+4.Asociación de padres familia, exalumno(a)s
+5.Organización o movimiento feminista o de mujeres
+6.Cooperativa o asociación de productore(a)s o comerciantes
+7.Organización ambientalista, de atención en salud o de caridad
+8.Grupo o partido político
+9.Organización de propiedad horizontal
+10.Junta de acción comunal, cívica barrial o de seguridad y vigilancia
+11.Asociación profesional, cámara, gremio o sindicato
+12.Grupos urbanos (metaleros, skinheads, emos, entre otros)
+13.Organización étnica (autoridad indígena, grupo de negritudes, comunidades afrodescendientes, Rom)
+14.Grupo de adultos mayores
+15.Organizaciones LGBTI (lesbianas, gays, bisexuales, transgeneristas e intersexuales)
+16.Asociación de acueducto veredal (Solo para rural)
+17.No pertenece a ninguna de las anteriores organizaciones",15,Si g3=17 entonces salte a g5,
+g4,g,4,4,"4. En los ÚLTIMOS 12 MESES, ¿ha participado en reuniones o he tenido contacto con dicha(s) organización(es)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si g4<> vacío entonces g5<>17
+si g4<> vacío entonces salte a g6",
+g5,g,5,5,5. ¿Por qué razón principal no pertenece a alguna organización?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Porque no le genera confianza
+2.A su pareja no le gusta o no me lo permite
+3.A su pareja no le gusta o no me lo permite
+4.No tiene con quien dejar a las personas que están a su cargo
+5.Miedo a que le estigmaticen por su orientación o identidad sexual
+6.Porque no conoce quién la lidera
+7.Porque no conoce organizaciones
+8.Porque es costoso participar
+9.Porque no le interesa o no le ve utilidad
+10.Porque no la han invitado
+11.Le da miedo desplazarse hasta donde realizan las actividades
+12.Otra razón
+13.No sabe, no responde",2,si g5<> vacío entonces g3=17,
+g5.o,g,5,5.o,5. ¿Por qué razón principal no pertenece a alguna organización?,No,No,Alfanumérico,,No,¿Cuál?,148,"Si g5.o <> vacío, entonces g5=12",
+g6,g,6,6,"6. ¿Votó en las elecciones  para alcaldes, concejos municipales y juntas administradoras locales de 2019?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No responde
+9.No recuerda",1,si g6=1 o a 9 salte a h1,
+g7,g,7,7,"7. ¿Por qué no votó en las elecciones para alcaldes, concejo y juntas administradoras locales de 2019?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Tenía menos de 18 años
+2.Le faltó inscribir la cédula
+3.Los políticos son corruptos
+4.Los partidos o movimientos políticos no representan a los ciudadanos
+5.Los candidatos prometen y no cumplen
+6. Falta de credibilidad en el proceso electoral (en las diferentes etapas
+7.Su pareja no se lo permitió
+8.No tenía con quien dejar a las personas que están a su cargo
+9.Por falta de tiempo
+10.Desinterés
+11. Inseguridad (por temor/miedo)
+12. Falta de puestos de votación
+13.Desinformación de como votar (falta de pedagogía electoral)
+14.Le da miedo desplazarse hasta los puestos de votación
+15. Es extranjera y no puede votar
+16.Otra",18,"Si g7 <> vacío, entonces g6 =2",
+g7.o,g,7,7.o,"7. ¿Por qué no votó en las elecciones para alcaldes, concejo y juntas administradoras locales de 2019?",No,No,Alfanumérico,,Sí,¿Cuál?,99,"Si g7.o <> vacío, entonces g7=16",
+h1,h,1,1,1. ¿En qué actividad ocupó usted la mayor parte del tiempo la SEMANA PASADA?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Trabajando
+2.Buscando trabajo
+3.Estudiando
+4.Haciendo oficios del hogar
+5.Está incapacitada de manera permanente para trabajar
+6.Otra actividad",1,Si h1=1 salte a h5; Si h1=5 salte a i1; ,
+h1.o,h,1,1.o,1. ¿En qué actividad ocupó usted la mayor parte del tiempo la SEMANA PASADA?,No,No,Alfanumérico,,No,¿Cuál?,150,"Si h1.o  <> vacío, entonces h1=6",
+h2,h,2,2,"2. Además de lo anterior, ¿realizó la SEMANA PASADA alguna actividad paga por una hora o más?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si h2=1 salte a h5,
+h3,h,3,3,"3. Aunque no trabajó la SEMANA PASADA por una hora o más en forma remunerada, ¿tenía durante esa SEMANA algún trabajo o negocio por el que recibe ingresos",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si h3=1 salte a h5,
+h4,h,4,4,"4. ¿trabajó la SEMANA PASADA en un negocio por una hora o más, sin que le pagaran?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si h4=1 salte a h25,
+h5,h,5,5,5. En este trabajo usted es:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Obrera o empleada de empresa particular
+2.Obrera o empleada del gobierno
+3.Empleada doméstica
+4.Profesional independiente
+5.Trabajadora independiente o por cuenta propia
+6.Patrona o empleadora
+7.Trabajadora de su propia finca o de finca en arriendo o aparcería
+8.Trabajadora familiar sin remuneración
+9.Ayudante sin remuneración (hija o familiar de empleados(as) domésticos(as), mayordomos, amas de llaves, jornaleros(as), etc.)
+10.Trabajadora sin remuneración en empresas o negocios de otros hogares
+11.Jornalera o peona
+12.Otra",2,Si h5=3 salte a h9a; si h5>=4 y h5<=7 pase a h12; si h5>=8 y  h5 <=10 pase a h19a,
+h5.o,h,5,5.o,5. En este trabajo usted es:,No,No,Alfanumérico,,No,¿Cuál?,58,si h5.o<> vacío entonces h5=12,
+h7,h,7,7,"7.  ¿Cuántas personas, incluida usted, tiene la empresa o negocio donde trabaja?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Trabaja sola
+2.2 a 3 personas
+3.4 a 5 personas
+4.6 a 10 personas
+5.11 a 19 personas
+6.20 a 30 personas
+7.31 a 50 personas
+8.51 a 100 personas
+9.101 o más personas",1,Si h7<=3 salte a h9a,
+h8,h,8,8,8. ¿En este trabajo ha tenido ascensos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si h8<> vacío entonces h7>=4;
+si h8=1 entonces salte a h9a",
+h9,h,9,9,9. ¿Por qué razón principal no ha tenido un ascenso?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.No ha habido oportunidades en la empresa
+2.No cuenta con los estudios necesarios para acceder al ascenso
+3.La han discriminado por ser mujer
+4.La han discriminado por su pertenencia étnica
+5.Otro motivo
+6.No sabe",1,"Si h8 = 2, entonces h9 <> vacío",
+h9.o,h,9,9.o,9. ¿Por qué razón principal no ha tenido un ascenso?,No,No,Alfanumérico,,No,¿Cuál?,91,"Si h9.o <> vacío, entonces h9 = 5",
+h9a,h,9,9a,"9A. Antes de descuentos (salud, ARL, pensión, retención), ¿cuánto ganó el MES PASADO en este empleo?",No,No,Numérico (enteros),,Sí,,9,Si h9a=vacío entonces h9a=99,
+h10a,h,10,10a,"10. Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: a. Ha recibido reiteradas expresiones humillantes o discriminatorias por parte de un(a) superior(a), compañero(a) de trabajo o subordinado(a)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h10b,h,10,10b,"10. Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: b. Ha recibido reiteradas amenazas de despido injustificado frente a compañero(a)(s) de trabajo por parte de un(a) superior(a)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h10c,h,10,10c,"10. Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: c. Ha padecido reiteradas exposiciones públicas de hechos que pertenecen a su intimidad en espacios laborales?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h10d,h,10,10d,"10. Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: d. Ha padecido reiteradas exposiciones públicas de hechos que pertenecen a su intimidad en espacios laborales?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"Si h10a, h10b, h10c y h10c=2 pase a h19a",
+h11,h,11,11,11. ¿Cree que esta o estas situaciones se presentaron por el hecho de ser mujer?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.Ns/Nr",1,si h11=1 o 2 o 3 pase a h19a,
+h12,h,12,12,"12. ¿Cuál fue su ganancia neta o los honorarios netos en esa actividad, negocio, profesión o finca, el MES PASADO?",No,No,Numérico (enteros),Ganancia neta: ingreso recibido despupes de descuentos y pagos adicionales de esta misma actividad,Sí,,9,Si h12=vacío entonces h9a=99,
+h13,h,13,13,13. ¿En su trabajo o actividad usted tiene un(a) jefe(a) o superior inmediato?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h13=1 salte a h15,
+h14,h,14,14,"14. Entonces, ¿… se dedicó a un negocio o actividad por su cuenta?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h14=1 salte a h17,
+h15,h,15,15,"15. Además de su fuerza de trabajo, ¿usted es la propietaria o toma en alquiler algún medio (por ejemplo: maquinaria, equipo, materiales, muebles, vehículos, herramientas, mercancía, etc.) para el desarrollo de su actividad?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h15=1 salte a h17,
+h16,h,16,16,"16. ¿Usted es propietaria de los productos que fabrica o comercializa, o de los equipos profesionales o técnicos para la prestación de los servicios?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si h16<>vacío h15=2
+si h16=2 salte a h19a",
+h17,h,17,17,"17. En su actividad o negocio, ¿tiene personas que le ayudan?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h17=2 salte a h19a,
+h18a,h,18,18a,"De las personas que trabajan en su negocio, empresa o actividad,¿cuántas son: a. Trabajadores(as) que reciben un pago?",No,No,Numérico (enteros),,Sí,,3,si h18a<>vacío h17=1,
+h18b,h,18,18b,"De las personas que trabajan en su negocio, empresa o actividad,¿cuántas son: b. Socios(as)?",No,No,Numérico (enteros),,Sí,,2,si h18b<>vacío h17=1,
+h18c,h,18,18c,"De las personas que trabajan en su negocio, empresa o actividad,¿cuántas son: c. Trabajadores(as) o familiares sin remuneración?",No,No,Numérico (enteros),,Sí,,2,si h18c<>vacío h17=1; h18a+h18b+h18c>0,
+h19,h,19,19,19. ¿Cuántos meses lleva trabajando en su negocio o actividad?,No,No,Numérico (enteros),,Sí,,4,,
+h19a,h,19,19a,19A. ¿Trabaja en algo relacionado o acorde con lo que estudió?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h20,h,20,20,20. ¿Cuántas horas a la SEMANA trabaja normalmente en ese trabajo?,No,No,Numérico (enteros),,,,3,si h20>=40 pase a 22,
+h21,h,21,21,21. ¿Cuál es la razón por la que trabaja normalmente menos de 40 horas a la SEMANA?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Es lo único que ha conseguido pero quiere trabajar más horas
+2.Debe cuidar a personas del hogar y no puede trabajar más horas
+3.Es la jornada que se ajusta a sus necesidades
+4.Por razones de estudio
+5.Le da miedo desplazarse hasta su sitio de trabajo
+6.Otra razón",1,Si h21<> vacía entonces h20 <40,
+h21.o,h,21,21.o,21. ¿Cuál es la razón por la que trabaja normalmente menos de 40 horas a la SEMANA?,No,No,Alfanumérico,,No,¿Cuál?,91,"Si h21 = 6, entonces h21.0 <> vacío",
+h22a,h,22,22a,"22.  Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: a. Ha recibido comentarios verbales de tipo sexual que le resultaran incómodos o molestos por parte de jefes(as), compañeros(as), subalternos(as) o clientes?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h22b,h,22,22b,"22.  Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: b. Se ha sentido tocada o manoseada por jefes(as), compañeros(as), subalternos(as) o clientes?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h22c,h,22,22c,"22.  Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: c. Ha recibido invitaciones  incómodas o molestas por parte de jefes(as), compañeros(as), subalternos(as) o clientes?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h22d,h,22,22d,"22.  Durante los ÚLTIMOS 12 MESES, ¿en su trabajo: d. Ha recibido mensajes, fotos o videos de tipo sexual que le resultaran incómodos o molestos por parte de jefes(as), compañeros(as), subalternos(as) o clientes?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h22e,h,22,22e,"22.  Durante los ÚLTIMOS 12 MESES, ¿en su trabajo:  e. Le han ofrecido ascensos, aumentos o cargos mayores a cambio de actos sexuales o invitaciones a salir",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h23,h,23,23,23. De acuerdo al trabajo que realiza ¿considera que sus ingresos:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Son mucho menos de lo que deberían ser?
+2.Son un poco menos de lo que deberían ser?
+3.Son lo que deberían ser?
+4.Son un poco más de lo que deberían ser?
+5.Son mucho más de lo que deberían ser?",1,si h23=3 pase a h25,
+h24,h,24,24,24. ¿Cree que esta situación se debe al hecho de ser mujer?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No sabe
+9.No responde",1,,
+h25,h,25,25,25. ¿Está afiliada como cotizante de alguna entidad de seguridad social en salud?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h26,h,26,26,26. ¿Está... cotizando actualmente a un fondo de pensiones?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h27,h,27,27,"27. ¿… está afiliada por una empresa o individualmente a una Aseguradora de Riesgos Laborales, ARL (por accidentes de trabajo, enfermedad profesional, etc.)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h28,h,28,28,28. En los últimos 24 meses ¿ha realizado diligencias o trámites para montar un negocio y así generar o aumentar sus ingresos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h28=2 entonces salte a h31,
+h29,h,29,29,29. ¿Durante estas diligencias o trámites ha tenido dificultades?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si h29<> vacío entonces h28=1 
+si h29=2 entpnces salte a h31",
+h30,h,30,30,30. ¿Cuáles dificultades ha tenido?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe cómo emprender
+2.No hay oportunidades de emprendimiento en la ciudad
+3.Su familia no la deja emprender
+4.Su pareja no la deja emprender
+5.No hay oportunidades de emprendimiento para las mujeres
+6.La discriminan por su origen étnico
+7.La discriminan por tener hijas o hijos
+8.Le da miedo desplazarse hasta donde tiene que hacer los trámites
+9.Falta de dinero
+10.Otro",11,si h30<>vacío h29=1,
+h31,h,31,31,31. ¿Alguna vez ha renunciado a algún trabajo para cuidar a alguna persona de su hogar o para dedicarse a los oficios del hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Nunca ha trabajado",1,Si h31>1 salte a h32,
+h31c,h,31,31c,¿Hace cuantos años?,No,No,Numérico (enteros),,Sí,,4,"Si h31 = 1, entonces h31c <> vacío",
+h32,h,32,32,"32. En los últimos 12 meses, ¿hizo alguna diligencia para conseguir un trabajo o instalar un negocio?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h32=2 entonces salte a h34,
+h33,h,33,33,33. ¿Se ha sentido discriminada en algún proceso de selección por ser mujer?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si h33<> vacío entonces h32=1,
+h34a,h,34,34a,34.Sabía usted que en Colombia: a. ¿Está prohibido pedir prueba de embarazo en los procesos de contratación?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h34b,h,34,34b,34.Sabía usted que en Colombia: b. ¿Está prohibido pedir pruebas de VIH en los procesos de contratación?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+h34c,h,34,34c,34.Sabía usted que en Colombia: c. ¿Está prohibido despedir a una mujer de su trabajo cuando está embarazada?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+i1,i,1,1,"1. ¿Actualmente asiste a alguna institución educativa como colegio, universidad, fundación universitaria?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si i1=2 y c2<35 pase a i3
+si i1=2 y c2>=35 and c2<=57 pase a i6
+si i1=2 y c2>57 pase a j17
+",
+i2,i,2,2,"2. ¿En la institución educativa a la que asiste, usted se ha sentido juzgada, discriminada o rechazada por ser mujer o por su orientación sexual?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si i2>=1 entonces pase a 6,
+i3,i,3,3,"3. ¿Durante el 2021 se matriculó en alguna institución educativa como colegio, universidad, fundación universitaria, pero tuvo que retirarse?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"Si i3 = 2 salte a 5 
+",
+i4,i,4,4,4. ¿Por qué tuvo que retirarse?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Falta de dinero
+2.Necesitaba trabajar
+3.Embarazo
+4.Presión de su familia
+5.Presión de su pareja
+6.Burlas de compañeros(as) profesores o directivas
+7.No existe institución educativa cercana o el establecimiento asignado es muy lejano
+8.Se casó o formó pareja
+9.Por enfermedad suya
+10.No quería estudiar más
+11. Por acoso o violencia sexual
+12.Para encargarse del cuidado de otra persona
+13.Le da miedo desplazarse hasta la institución educativa
+14.Otro",6,"Si i4 <> vacío , entonces i3 = 1
+Si i4 <> vacío , salte a i6
+Si i4 <> 14, salte a i6",
+i4.o,i,4,4.o,4. ¿Por qué tuvo que retirarse?,No,No,Alfanumérico,,No,¿Cuál?,92,"Si i4.0 <> vacio, entonces i4 = 14",
+i5,i,5,5,5. ¿Por qué motivo principal no estudia?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Falta de dinero
+2.Necesita trabajar
+3.Embarazo
+4.Presión de su familia
+5.Considera que ya terminó
+6.Costos educativos elevados
+7.Presión de su pareja
+8.Burlas de compañeros(as) profesores o directivas
+9.No existe institución educativa cercana o el establecimiento asignado es muy lejano
+10.Se casó o formó pareja
+11.Por enfermedad suya
+12.No quería estudiar más
+13.Por acoso o violencia sexual
+14.Para encargarse del cuidado de otra persona
+15.Le da miedo desplazarse hasta la institución educativa
+16.Otro
+17.No cuenta con los documentos de identificación necesarios",2,"Si i5<>vacío entonces i3=2
+Si i5<>i16 salte a i6",
+i5.o,i,5,5.o,5. ¿Por qué motivo principal no estudia?,No,No,Alfanumérico,,No,¿Cuál?,106,"Si i5.0 <> vacio, entonces i5 = 16",
+i6,i,6,6,"6. ¿Durante los últimos 24 meses ha sentido la necesidad de mejorar sus conocimientos, habilidades y destrezas para ampliar sus posibilidades de conseguir empleo, ascender en su empleo o montar un negocio?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si i6=2 y c2<=49 pase a j1
+si i6=2 y c2>=50 pase a j17
+",
+i7,i,7,7,7. ¿Durante los últimos 24 meses asistió a algún curso de formación para el trabajo?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si i7<>vacío entonces i6=1
+Si i7=1 y c2<=49 pase a j1
+si i7=1 y c2>=50 pase a j17
+",
+i8,i,8,8,8. ¿Por qué no asistió?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Falta de dinero
+2.Necesitaba trabajar
+3.Embarazo
+4.Presión de su familia
+5.Presión de su pareja
+6. Burlas de compañeros(as) profesores o directivas
+7.No existe institución cercana o la asignada es muy lejana
+8.Se casó o formó pareja
+9.Por enfermedad
+10.No quería estudiar más
+11.Por acoso o violencia sexual
+12.Para encargarse del cuidado de otra persona
+13.Le da miedo desplazarse hasta la institución educativa
+14. Otro
+15.No tiene tiempo
+16.No sabe donde los ofrecen",12,"Si i7 <>14 salte a j1
+si i7<> vacío entonces i6=2
+si i7<> vacío y c2>=50 pase a j17",
+i8.o,i,8,8.o,8. ¿Por qué no asistió?,No,No,Alfanumérico,,Sí,¿Cuál?,109,"Si i8.o <> vacio, entonces i8 = 14",
+j1,j,1,1,1. De los siguientes elementos ¿Cuál usa principalmente durante su periodo menstrual:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Toalla higiénica desechable?
+2.Toalla higiénica reutilizable?
+3.Disco menstrual?
+4.Tampón?
+5.Copa menstrual?
+6.Ropa interior absorbente?
+7.Telas o trapos?
+8.Ropa vieja o calcetines?
+9.Papel o servilletas?
+10.Otro?
+11.No usó nada",2,"Si j1<=6 salte a j3
+si j1=10 conteste j1o",
+j1o,j,1,1o,1. De los siguientes elementos ¿Cuál usa principalmente durante su periodo menstrual:,No,No,Alfanumérico,,Sí,¿Cuál?,51,"Si j1.o <> vacio, entonces j1 = 10",
+j2,j,2,2,"2. ¿Por qué no usa productos como toallas, tampones copa menstrual, disco menstrual o ropa interior absorbente?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Falta de dinero
+2.No le gusta.
+3.No sabe dónde se consiguen
+4.No se consiguen cerca
+5.No sabe cómo usarlos
+6.Incomodidad o miedo a mancharse
+7.Otro
+8. No requiere (Embarazo, menopausia, histerectomía)",3,Si j2=7 conteste j2.o,
+j2.o,j,2,2.o,"2. ¿Por qué no usa productos como toallas, tampones copa menstrual, disco menstrual o ropa interior absorbente?",No,No,Alfanumérico,,No,¿Cuál?,75,"Si j2.o <> vacio, entonces j2= 7",
+j3,j,3,3,3. ¿Está embarazada actualmente?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si j3=1 salte a j5,
+j4,j,4,4,"4.  Durante los últimos 5 años (de 2016 a la fecha), ¿estuvo embarazada?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si j4=2 salte a j6,
+j5,j,5,5,5. ¿Ha asistido o asistió a control prenatal o control del embarazo en el actual o último embarazo?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si j5<> vacío entonces j3=1,
+j6a,j,6,6a,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: a. Píldoras?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6b,j,6,6b,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: b. Dispositivo intrauterino DIU como T de cobre?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6c,j,6,6c,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas:  c. Dispositivo intrauterino (DIU) hormonal como Mirena o jaydess?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6d,j,6,6d,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: d. Inyección mensual?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6e,j,6,6e,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: e. Inyección trimestral?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6f,j,6,6f,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: f. Implantes subdérmicos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6g,j,6,6g,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: g. Anillo vaginal?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6h,j,6,6h,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: h. Condón para mujeres?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6i,j,6,6i,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: i. Condón para hombres?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6j,j,6,6j,"6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: j. Espuma, jalea, óvulos?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6k,j,6,6k,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: k. Parche transdérmico?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6l,j,6,6l,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: l. Falta de menstruación por lactancia?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6m,j,6,6m,"6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: m. Abstinencia periódica, ritmo, calendario, Billings?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6n,j,6,6n,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: n. Coito interrumpido?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6o,j,6,6o,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: o. Esterilización (Ligadura o vasectomía)?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j6p,j,6,6p,6. ¿Conoce o ha oído hablar de alguno de los siguiente métodos anticonceptivos y prácticas anticonceptivas: p. Otro método,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.Sin información
+9.No responde",1,Si j6a=2 y j6b=2 ... y j6p=2 o j3=1 salte a j9,
+j7a,j,7,7a,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: a. Píldoras?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7b,j,7,7b,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: b. Dispositivo intrauterino DIU como T de cobre?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7c,j,7,7c,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: c. Dispositivo intrauterino (DIU) hormonal como Mirena o jaydess?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7d,j,7,7d,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: d. Inyección mensual?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7e,j,7,7e,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: e. Inyección trimestral?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7f,j,7,7f,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: f. Implantes subdérmicos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7g,j,7,7g,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: g. Anillo vaginal?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7h,j,7,7h,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: h. Condón para mujeres?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7i,j,7,7i,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: i. Condón para hombres?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7j,j,7,7j,"7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: j. Espuma, jalea, óvulos?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7k,j,7,7k,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: k. Parche transdérmico?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7l,j,7,7l,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: l. Falta de menstruación por lactancia?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7m,j,7,7m,"7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: m. Abstinencia periódica, ritmo, calendario, Billings?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7n,j,7,7n,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: n. Coito interrumpido?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7o,j,7,7o,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: o. Esterilización (Ligadura o vasectomía)?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7p,j,7,7p,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: p. Otro método,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"Si j7a=1 o j7b=1 … o j7p=1 salte a j9
+si j7p=1 conteste j7p.0",
+j7p.o,j,7,7p.o,7. ¿Está usando en este momento alguno de los siguientes métodos  anticonceptivos: p. Otro método,No,No,Alfanumérico,,No,¿Cuál?,55,"Si j7p.o <> vacio, entonces j7p = 1",
+j8,j,8,8,8. ¿Cuál es la principal razón por la que no está usando un método anticonceptivo para evitar un embarazo?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.No tiene relaciones sexuales
+2.No tiene relaciones sexuales con hombres
+3.Sexo poco frecuente
+4.Infertilidad suya o de su pareja
+5.Desea más hijos
+6.Usted se opone al uso de estos métodos
+7.Otros se oponen al uso de estos métodos (pareja, religión)
+8.No tiene dinero para comprarlos
+9.Problemas de salud
+10.Miedo a efectos secundarios
+11.No quiere, no le gusta
+12.El servicio de salud le queda lejos, es de mala calidad, no la atendieron, no autorizaron
+13.Le da miedo desplazarse hasta el lugar donde los venden
+14.Menopausia
+15.Histerectomía
+16.Otra, ¿cuál?",2,"Si j7a = 2 y j7b =2… y  j7p = 2, entonces j8 <> vacio
+Si j8=16 conteste j8.o",
+j8.o,j,8,8.o,8. ¿Cuál es la principal razón por la que no está usando un método anticonceptivo para evitar un embarazo?,No,No,Alfanumérico,,No,¿Cuál?,68,Si j8.o<>vacío entonces j7=16,
+j9,j,9,9,9. ¿Está enterada que en Colombia todos los hombres y las mujeres tienen derecho a escoger y adoptar métodos de planificación?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+j10,j,10,10,10. ¿Sabe que la EPS tiene la obligación de entregar el método anticonceptivo que usted elija sin copago o cuota moderadora?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+j11,j,11,11,"11. ¿Está enterada de que el aborto inducido o interrupción voluntaria del embarazo (IVE) para casos específicos, es un derecho fundamental de las mujeres en Colombia, a partir del año 2006?",No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No",1,Si j11=2 salte a j13,
+j12a,j,12,12a,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: a. Cuando el embarazo es por una violación,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12b,j,12,12b,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: b. Cuando el feto tiene malformaciones graves,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12c,j,12,12c,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: c. Para salvar la vida de la mujer,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12d,j,12,12d,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: d. Cuando el embarazo pone en riesgo la salud física de la mujer,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12e,j,12,12e,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: e. Cuando el embarazo pone en riesgo la salud mental de la mujer,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12f,j,12,12f,"12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: f. Cuando el embarazo es por relaciones sexuales con el papá, hermano, tío o abuelo",No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j12g,j,12,12g,12. Voy a leer varios casos que pueden ser motivos para solicitar un aborto inducido o IVE a una institución de salud. ¿Cuáles cree usted que son permitidos: g. Cuando la mujer es menor de 14 años,No,No,Selección Mútiple (Única Respuesta),"Sentencia C-355 del año 2006 que despenaliza esta práctica en tres casos particulares. cuando el embarazo es producto de una violación, cuando el feto tiene malformaciones que hacen inviable su vida y cuando pone en riesgo la salud de la mujer.",Sí,"1.Sí
+2.No
+9.No responde",1,,
+j13,j,13,13,13. ¿Solicitó alguna vez un aborto inducido o Interrupción voluntaria del embarazo IVE en alguna institución de salud después del 2006?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si j13 > 1 salte a j17,
+j14,j,14,14,14. ¿Cuál fue la razón principal por la que usted solicitó ese aborto inducido o IVE?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Riesgo para su vida
+2.Riesgo para su salud física
+3.Riesgo para su salud mental
+4.Fue víctima de una violación
+5.Malformación grave del feto incompatible con la vida extrauterina
+6.Era menor de 14 años
+7.Otra",1,Si j17=7 conteste j14.o,
+j14.o,j,14,14.o,14. ¿Cuál fue la razón principal por la que usted solicitó ese aborto inducido o IVE?,No,No,Alfanumérico,,No,¿Cuál?,68,"Si i14 = 7, entonces i14.o <> vacío",
+j15,j,15,15,15. ¿La institución de salud le realizó ese aborto inducido o IVE que usted solicitó?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si i15 = 1 salte a 17,
+j16,j,16,16,16. ¿Por qué no le realizaron el aborto inducido o la IVE?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.La pareja, familia o amigos la hicieron cambiar de decisión
+2.El equipo de salud la hizo cambiar de decisión
+3.Usted no recibió información completa ni oportuna
+4.El equipo de salud no lo realizó
+5. La IPS se demoró en programar el procedimiento
+6.Sintió temor porque creyó que se podía morir
+7. Usted se arrepintió y prefirió continuar con el embarazo
+8.La autorización por parte de la EPS no se obtuvo o se obtuvo tarde
+9.Decidió hacer el aborto en otro sitio
+10.Le dió miedo desplazarse hasta el lugar donde practican el procedimiento
+11. Otra",5,"Si i16 <> vacío, entonces j15 = 2",
+j17a,j,17,17a,17. ¿Durante los últimos 7 días ha sentido: Preocupación o nerviosismo?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17b,j,17,17b,17. ¿Durante los últimos 7 días ha sentido: Cansancio?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17c,j,17,17c,17. ¿Durante los últimos 7 días ha sentido: Irritabilidad?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17d,j,17,17d,17. ¿Durante los últimos 7 días ha sentido: Soledad?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17e,j,17,17e,17. ¿Durante los últimos 7 días ha sentido: Tristeza?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17f,j,17,17f,17. ¿Durante los últimos 7 días ha sentido: Dolores de cabeza o estomacales?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17g,j,17,17g,17. ¿Durante los últimos 7 días ha sentido: Dificultades para dormir?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17h,j,17,17h,17. ¿Durante los últimos 7 días ha sentido: Los latidos de su corazón acelerados a pesar de no haber realizado ningún esfuerzo físico?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j17i,j,17,17i,17. ¿Durante los últimos 7 días ha sentido: Que le fue imposible tener sentimientos positivos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9. No sabe",1,,
+j18a,j,18,18a,"18.  Sin estar enferma y por prevención, ¿por lo menos una vez al año, consulta:",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2>=25 y c2<=69)  pase a j19a;
+si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2<25 y c2>69)  pase a k1",
+j18b,j,18,18b,"18.  Sin estar enferma y por prevención, ¿por lo menos una vez al año, consulta:",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2>=25 y c2<=69)  pase a j19a;
+si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2<25 y c2>69)  pase a k1",
+j18c,j,18,18c,"18.  Sin estar enferma y por prevención, ¿por lo menos una vez al año, consulta:",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2>=25 y c2<=69)  pase a j19a;
+si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2<25 y c2>69)  pase a k1",
+j18d,j,18,18d,"18.  Sin estar enferma y por prevención, ¿por lo menos una vez al año, consulta:",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2>=25 y c2<=69)  pase a j19a;
+si (j18a=1 o j18b=1 o j18c=1 o j18d=1) y (c2<25 y c2>69)  pase a k1",
+j19,j,19,19,19. ¿Por qué no consulta servicios de salud por prevención?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Falta de dinero
+2.Muchos trámites
+3.No le interesa
+4.Presión de su familia
+5.Presión de su pareja
+6.No sabe en donde solicitar estos servicios
+7.No existe institución cercana o donde le asignan las citas es muy lejos
+8.Falta de tiempo
+9.En la institución asignada la tratan mal
+10. Por acoso o violencia sexual la última vez que asistió a una cita
+11.Tiene que encargarse del cuidado de otra persona
+12.Le da miedo desplazarse hasta el lugar donde la atienden
+13.Otro
+14.No está afiliada
+15.Pandemia",15,"Si j19<> vacío entonces (j18a=2 y j18b=2 y j18c=2 y j18d=2)
+si j19<> vacío y c2<25 salte a k1 o
+si j19<> vacío y c2>69 salte a k1
+Si j19=11 econteste j19.o",
+j19.o,j,19,19.o,19. ¿Por qué no consulta servicios de salud por prevención?,No,No,Alfanumérico,,No,¿Cuál?,252,"si j19 = 13, entonces j19o <> vacío",
+j19a,j,19,19a,19A. ¿Sabe que existe un examen donde se toma una pequeña muestra de tejido del cuello del útero llamado citología?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,"si j19a=2 y c2<40 salte a k1;
+si j19a=2 y c2 >=40 y c2 <=69 salte a j20
+",
+j19b,j,19,19b,"19B. En los últimos 12 meses, ¿se ha realizado una citología?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,"si j19b=1 y c2<40 salte a k1;
+si j19b=1 y c2 >=40 y c2 <=69 salte a j20
+si j19b<> vacío entonces j18b=1
+",
+j19c,j,19,19c,19C. ¿Por qué no se ha realizado la citología?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Falta de dinero
+2.Muchos trámites
+3.No le interesa
+4.Presión de su familia
+5.Presión de su pareja
+6.No sabe en donde solicitar estos servicios
+7.No existe institución cercana o donde le asignan las citas es muy lejos
+8.Falta de tiempo
+9.En la institución asignada la tratan mal
+10.Por acoso o violencia sexual la última vez que asistió a una cita
+11. Tiene que encargarse del cuidado de otra persona
+12.Le da miedo desplazarse hasta el lugar donde la atienden
+13.Descuido o pereza
+14.No está afiliada
+15.No le gusta ir al hospital o centro médico
+16.Le da miedo el examen
+17.Le da pena
+18.Otro
+19.Pandemia",12,"si  j19c <> vacío entonces j19b = 2;
+si j19c<> vacío y c2<40 pase a k1
+Si j19c=18 econteste j19c.o",
+j19c.o,j,19,19c.o,19C. ¿Por qué no se ha realizado la citología?,No,No,Alfanumérico,,Sí,¿Cuál?,159,"Si j19c.o <> vacío, entonces j19c = 18",
+j20,j,20,20,20. ¿Sabe usted que existe un examen de rayos X para detectar el cáncer de seno llamado mamografía?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Sí
+2.No
+9.No responde",1,Si j20=2 salte a k1,
+j21,j,21,21,"21. En los últimos 12 meses, ¿se ha realizado una mamografía?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Sí
+2.No",1,"Si j21=1 salte a k1
+si j21<> vacío entocnes j20=1",
+j22,j,22,22,22. ¿Por qué no se ha realizado la mamografía?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Falta de dinero
+2.Muchos trámites
+3. No le interesa
+4.Presión de su familia
+5.Presión de su pareja
+6.No sabe en donde solicitar estos servicios
+7.No existe institución cercana o donde le asignan las citas es muy lejos
+8.Falta de tiempo
+9.En la institución asignada la tratan mal
+10.Por acoso o violencia sexual la última vez que asistió a una cita
+11.Tiene que encargarse del cuidado de otra persona
+12.Le da miedo desplazarse hasta el lugar donde la atienden
+13.Descuido o pereza
+14.No está afiliada
+15.No le gusta ir al hospital o centro médico
+16.Le da miedo el examen
+17.Le da pena
+18.Otro
+19.No se la han ordenado",10,"si j21 = 2, entonces j22 <> vacío;
+Si j21=18 entonces conteste j22o",
+j22.o,j,22,22.o,22. ¿Por qué no se ha realizado la mamografía?,No,No,Alfanumérico,,No,¿Cuál?,113,"si j22 = 18, entonces j22.o <> vacío",
+k1,k,1,1,"1. ¿Con qué frecuencia asiste a conciertos, teatro, exposiciones u otros eventos culturales?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Más de una vez al mes
+2.Una vez al mes
+3.Una vez cada tres meses
+4.Una vez cada seis meses
+5.Una vez al año
+6.Cada dos o más años
+7.Nunca",1,Si k1<=5 pase a k3,
+k2,k,2,2,"2. ¿Porqué asiste tan poco o nunca asiste a conciertos, teatro, exposiciones u otros eventos culturales?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Es muy costoso
+2.Debe cuidar a su famila
+3.No tiene tiempo
+4.Su pareja no se lo permite
+5.No le gusta
+6. Su familia no se lo permite
+7.No conoce espacios o eventos
+8.Problemas de salud
+9.No tiene con quien ir
+10.Los espacios donde realizan estas actividades están lejos
+11.Le da miedo desplazarse hasta los espacios donde realizan estas actividades
+12.Otro motivo",15,si k2= 12 conteste k2.o,
+k2.o,k,2,2.o,"2. ¿Porqué asiste tan poco o nunca asiste a conciertos, teatro, exposiciones u otros eventos culturales?",No,No,Alfanumérico,,No,¿Cuál?,67,Si k2.o<>vacío entonces k2=12,
+k3,k,3,3,"3. ¿con qué frecuencia  va a eventos deportivos, parques recreativos o parques temáticos ?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Más de una vez al mes
+2.Una vez al mes
+3.Una vez cada tres meses
+4.Una vez cada seis meses
+5.Una vez al año
+6.Cada dos o más años
+7.Nunca",1,Si k2<=5 pase a k5,
+k4,k,4,4,"4. ¿Porqué asiste tan poco o nunca va a eventos deportivos, parques recreativos o parques temáticos ?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1. Es muy costoso
+2.Debe cuidar a su famila
+3.No tiene tiempo
+4.Su pareja no se lo permite
+5.No le gusta
+6.Su familia no se lo permite
+7.No conoce espacios o eventos
+8.Problemas de salud
+9.No tiene con quien ir
+10. Los espacios donde realizan estas actividades están lejos
+11.Le da miedo desplazarse hasta los espacios donde realizan estas actividades
+12.Otro motivo",9,si k4= 12 conteste k4.o,
+k4.o,k,4,4.o,"4. ¿Porqué asiste tan poco o nunca va a eventos deportivos, parques recreativos o parques temáticos ?",No,No,Alfanumérico,,No,¿Cuál?,64,"si k4 = 12, entonces k4.o >< vacío",
+k5,k,5,5,"5. ¿con qué frecuencia practica algún deporte, hace yoga, baila, hace ejercicio físico o va al gimnasio?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Más de una vez a la semana
+2.Una vez a la semana
+3.Una vez cada 15 días
+4.Una vez al mes
+5.Una vez cada tres meses
+6.Una vez cada seis meses
+7.Una vez al año
+8.Cada dos o más años
+9.Nunca",1,Si k5<=4 pase a k7,
+k6,k,6,6,6. ¿Porqué no practica deporte o ejercio fisico o lo hace tan poco?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe cómo hacerlo
+2.Debe cuidar a su famila
+3.No tiene tiempo
+4.Su pareja no se lo permite
+5.No le gusta
+6.Su familia no se lo permite
+7.No conoce espacios para hacerlo
+8.Problemas de salud
+9.No tiene con quien hacerlo
+10.Los espacios en donde practicarlo están lejos
+11.Le da miedo desplazarse hasta los espacios donde realizan estas actividades
+12.Otro motivo",9,si k6= 12 conteste k6.o,
+k6.o,k,6,6.o,6. ¿Porqué no practica deporte o ejercio fisico o lo hace tan poco?,No,No,Alfanumérico,,No,¿Cuál?,103,"si k6 = 12, entonces k6.o >< vacío",
+k7a,k,7,7a,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: a. Hacer deporte al aire libre es seguro para las mujeres",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7b,k,7,7b,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: b. Las mujeres son tan buenas como los hombres en cualquier deporte",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7c,k,7,7c,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: c. Las mujeres pueden ir a eventos deportivos o culturales solas",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7d,k,7,7d,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: d. El deber de un hombre es ganar dinero, el deber de la mujer es cuidar del hogar y la familia.",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7e,k,7,7e,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: e. Las mujeres son mejores para el trabajo doméstico que los hombres",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7f,k,7,7f,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: f. Los hombres son dominantes mientras que las mujeres son más conciliadoras",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+k7g,k,7,7g,"En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: g. Una madre que trabaja puede formar una relación tan cálida y segura con sus hijos como una madre queno trabaja",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,Si c5>=4 salte a 9,
+k8a,k,8,8a,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: a. El cuidado de su salud?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8b,k,8,8b,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: b. Hacer compras grandes del hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8c,k,8,8c,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: c. Hacer compras para necesidades diarias del hogar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8d,k,8,8d,"¿Quién en su hogar tiene la última palabra en las siguientes decisiones: d. Visitar a familia, amigo(a)s, o parientes?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8e,k,8,8e,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: e. Qué comida se debe cocinar cada día?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8f,k,8,8f,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: f. Estudiar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k8g,k,8,8g,¿Quién en su hogar tiene la última palabra en las siguientes decisiones: g. Tener relaciones sexuales?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Usted
+2.Usted y su pareja
+3.Los dos por igual
+4.Sólo su pareja
+5.Usted con otra persona del hogar
+6.Otra persona del hogar",1,,
+k9,k,9,9,9. ¿Con qué frecuencia utiliza internet (en cualquier lugar y desde cualquier dispositivo)?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Todos los días de la semana
+2.Al menos una vez a la semana pero no cada día
+3.Al menos una vez al mes, pero no cada semana
+4.Al menos una vez al año, pero no cada mes
+5.No utiliza internet",1,Si k9<=4 pase a l0,
+k10,k,10,10,10. ¿Porqué no utiliza internet?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe cómo usarlo
+2.Debe cuidar a su famila
+3.No tiene tiempo
+4.Su pareja no se lo permite
+5.No le gusta
+6.Su familia no se lo permite
+7.Falta de dinero
+8.Problemas de conexión en la zona
+9.No tiene un café internet cercano
+10.No cuenta con un dispositivo para conectarse
+11. Otro motivo",9,"Si k10<> vacío entonces k9=5
+Si k10=11 conteste k10.o",
+k10.o,k,10,10.o,10. ¿Porqué no utiliza internet?,No,No,Alfanumérico,,No,¿Cuál?,64,"si k10 = 11, entonces k10.o >< vacío",
+l0,l,0,0,0A. Alguno(a) de sus parejas o novio(a) alguna vez...:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3. No responde",1,Si lo=2 termine la encuesta,
+l00,l,0,00,"0A. Alguno(a) de sus parejas o novio(a) alguna vez...: 0. Responde la encuestadora, ¿se puede garantizar la privacidad o la capacidad de respuesta de la encuestada sin ayuda?",No,No,Selección Mútiple (Única Respuesta),Se realiza esta pregunta para garantizar la veracidad de las respuestas sobre violencia ya que la presencia de otras persoans puede influir en estas.,Sí,"1.Sí
+2.No",1,,
+l0a,l,0,0a,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: a. ¿Se puso celoso(a) o bravo(a) si hablaba con otra persona?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0b,l,0,0b,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: b. ¿La acusó de serle infiel?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0c,l,0,0c,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: c. ¿Insistió en saber dónde estaba usted todo el tiempo?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0d,l,0,0d,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: d. ¿La amenazó con abandonarla o irse con otra persona?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0e,l,0,0e,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: e. ¿La ignoró o no se dirigió a usted?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0f,l,0,0f,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: f. La amenazó con quitarle sus hijos(as),No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+l0f,l,0,0f,0A. Alguno(a) de sus parejas o novio(a) alguna vez...: g. No ha tenido pareja o novio(a),No,No,Selección Mútiple (Única Respuesta),,Sí,3,1,Si l0g=3 pase a l1,
+l0.b,l,0,0.b,0B. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l0.b<>vacío entonces l0a=1 o l0b=1 o…l0f=1,
+l1,l,1,1,1. ¿Alguna persona le ha impedido encontrarse con sus amigas o amigos o tener contacto con su familia?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l1>=2 salte a 5,
+l2,l,2,2,2. ¿Cuántas veces ha sucedido esto en los últimos 2 años:  (Violencia psicológica),No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l2=4 salte a 5,
+l3,l,3,3,3. ¿Quién o quiénes le impidieron encontrarse con amigas o amigos o tener contacto con su familia?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",5,"Si l1 = 1, entonces l3 >< vacío",
+l4,l,4,4,4. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l5,l,5,5,"5. ¿Alguna persona la ha amenazado con un cuchillo, arma de fuego, otra arma  o atacarla con algún agente químico?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l5>=2 salte a 9,
+l6,l,6,6,6. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l6=4 salte a 9,
+l7,l,7,7,"7. ¿Quién o quiénes la han  amenazado con un cuchillo, arma de fuego u otra arma?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona
+10.Ladrón o delincuente",6,Si l7=9 conteste l7o,
+l7.o,l,7,7.o,"7. ¿Quién o quiénes la han  amenazado con un cuchillo, arma de fuego u otra arma?",No,No,Alfanumérico,,No,¿Quien?,47,Si l7o<>vacío l7<=8 o l7=10,
+l8,l,8,8,8. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l9,l,9,9,9. ¿Alguna persona le solicitó imágenes o videos íntimos y luego la amenazó con compartirlos por redes sociales?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+3.No sabe
+9.No responde",1,Si l9>=2 salte a l13,
+l10,l,10,10,10. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l9=4 salte a l13,
+l11,l,11,11,11. ¿Quién o quiénes le solicitaron imágenes o videos íntimos y luego la amenazó con compartirlos por redes sociales?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",3,Si l11=9 conteste l11.o,
+l11.o,l,11,11.o,11. ¿Quién o quiénes le solicitaron imágenes o videos íntimos y luego la amenazó con compartirlos por redes sociales?,No,No,Alfanumérico,,No,¿Quien?,30,Si l11.o<>vacío l7<=8,
+l12,l,12,12,12. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l13,l,13,13,"13. ¿Alguna persona se ha dirigido a usted en términos como: ""usted no sirve para nada"", ""usted nunca hace nada bien"", ""usted es una bruta""?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l13>=2 y (l6<=3 or l10<=3) salte a 17 sino salte a 21,
+l14,l,14,14,14. ¿Cuántas veces ha sucedido esto en los últimos 2 años:  ,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,si l14=4 y (l6<=3 or l10<=3) salte a 17 sino salte a 21,
+l15,l,15,15,15. ¿Quién lo hizo la última vez que ocurrió?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",11,Si l15=9 conteste l15.o,
+l15.o,l,15,15.o,15. ¿Quién lo hizo la última vez que ocurrió?,No,No,Alfanumérico,,No,¿Quien?,45,"Si l15 = 9, entonces l15.o >< vacío",
+l16,l,16,16,16. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?  (Violencia psicológica),No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l16>=1 y l6=4 y l10=4 entonces pase a 21,
+l17,l,17,17,17. ¿Ha presentado una denuncia por alguna de esas amenazas recibidas?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si l17=2 pase a 20,
+l18,l,18,18,18. ¿La última o única denuncia que presentó fue en Bogotá?  (Violencia psicológica),No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l18>=2 pase a 21,
+l19,l,19,19,19. ¿Cuál fue el resultado de esa denuncia? (Violencia psicológica),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Capturaron al agresor(a)
+2.Le prohibieron al agresor(a) volver a entrar a la casa
+3.Le prohibieron al agresor(a) acercarse
+4.El agresor(a) no recibió sanción
+5.El agresor(a) no se presentó a la audiencia o citación
+6.Los citaron a conciliación
+7.Obligaron al agresor(a) a acudir a tratamiento terapéutico
+8.Condenaron al agresor(a)
+9.Usted recibió medidas de protección
+10.Abandonó el proceso de denuncia
+11.Otro
+12. No pasó nada",9,Si l19<>vacío pase a 21,
+l20,l,20,20,20. ¿Por qué no presentó una denuncia?  (Violencia psicológica),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe a dónde ir
+2.Vergüenza o humillación
+3.Es parte de la vida o normal
+4.Siente que merece el abuso
+5.Miedo de divorcio o separación
+6.Depende económicamente de la persona
+7.La amenazó con quitarle sus hijos(as)
+8.Siente que los daños no fueron fuertes
+9.No quiere hacer daño a la persona que la agredió
+10.Cree que puede resolverlo sola
+11.No cree en la justicia o en las instituciones
+12.Ha tenido experiencias negativas al denunciar
+13.Piensa que no va a volver a ocurrir
+14.Todavía quiere a la persona que la agredió
+15.La vigila o no puede salir sola
+16.No le atendieron, estaba cerrado, le dijeron que volviera después, le remitieron a otro sitio
+17.Le da miedo desplazarse hasta los espacios donde realizan estas denuncias
+18.Otro",13,"Si l17 = 2, entonces l20 >< vacío
+si l17=18 conteste l20.o",
+l20.o,l,20,20.o,20. ¿Por qué no presentó una denuncia?  (Violencia psicológica),No,No,Alfanumérico,,No,¿Cuál?,95,"Si l20.o >< vacío, entonces l20 = 18",
+l21,l,21,21,"21. ¿Alguna persona la ha golpeado, abofeteado o pateado o le hizo algo que la haya herido físicamente?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l21>=2 pase a 29,
+l22,l,22,22,22. ¿Cuándo fue la última vez que esto sucedió?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,si l22=4 pase a 29,
+l23,l,23,23,"23. ¿Quién o quiénes la han golpeado, abofeteado o pateado o le hizo algo que la haya herido físicamente?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",5,Si l23 = 9 conteste l23.o,
+l23.o,l,23,23.o,"23. ¿Quién o quiénes la han golpeado, abofeteado o pateado o le hizo algo que la haya herido físicamente?",No,No,Alfanumérico,,No,¿Quien?,46,"Si l23 = 9, entonces l23.o >< vacío",
+l24,l,24,24,24. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l25,l,25,25,25. ¿Ha presentado una denuncia por alguno de estos hechos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,si l25=2 salte a 28,
+l26,l,26,26,26. ¿La última o única denuncia que presentó fue en Bogotá?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l26>=2 salte a 29,
+l27,l,27,27,27. ¿Cuál fue el resultado de esa denuncia?  (Violencia física),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Capturaron al agresor(a)
+2.Le prohibieron al agresor(a) volver a entrar a la casa
+3.Le prohibieron al agresor(a) acercarse
+4.El agresor(a) no recibió sanción
+5.El agresor(a) no se presentó a la audiencia o citación
+6.Los citaron a conciliación
+7.Obligaron al agresor(a) a acudir a tratamiento terapéutico
+8.Condenaron al agresor(a)
+9.Usted recibió medidas de protección
+10.Abandonó el proceso de denuncia
+11.Otro
+12. No pasó nada",8,Si l27<> vacío salte a 29,
+l28,l,28,28,28. ¿Por qué no presentó una denuncia? (Violencia física),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe a dónde ir
+2.Vergüenza o humillación
+3.Es parte de la vida o normal
+4.Siente que merece el abuso
+5.Miedo de divorcio o separación
+6.Depende económicamente de la persona
+7.La amenazó con quitarle sus hijos(as)
+8.Siente que los daños no fueron fuertes
+9.No quiere hacer daño a la persona que la agredió
+10.Cree que puede resolverlo sola
+11.No cree en la justicia o en las instituciones
+12.Ha tenido experiencias negativas al denunciar
+13.Piensa que no va a volver a ocurrir
+14.Todavía quiere a la persona que la agredió
+15.La vigila o no puede salir sola
+16.No le atendieron, estaba cerrado, le dijeron que volviera después, le remitieron a otro sitio
+17.Le da miedo desplazarse hasta los espacios donde realizan estas denuncias
+18.Otro",26,Si l28=18 conteste i28.o,
+l28.o,l,28,28.o,28. ¿Por qué no presentó una denuncia? (Violencia física),No,No,Alfanumérico,,No,¿Cuál?,145,Si l28.o<>vacío entonces l28=18,
+l29,l,29,29,"29. ¿Alguna vez su pareja (actual o anterior) se adueñó o le quitó dinero, le retuvo los documentos o bienes como terrenos, propiedades, etc.?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l29>=2 pase a 32,
+l30,l,30,30,30. ¿Cuándo fue la última vez que esto sucedió?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,si l29=4 pase a 32,
+l31,l,31,31,31. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l32,l,32,32,32. ¿Alguna persona le ha prohibido trabajar?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l32>=2 y l30<=3 salte a l35a sino salte a l36,
+l33,l,33,33,33. ¿Cuándo fue la última vez que esto sucedió?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l33=4 y l30<=3 salte a l35a sino salte a l36,
+l34,l,34,34,34. ¿Quién o quiénes le han prohibido trabajar?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",5,,
+l35,l,35,35,35. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l35a,l,35,35a,35A. ¿Ha presentado una denuncia por alguno de estos hechos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si l35a=2 salte a 35d,
+l35b,l,35,35b,35B. ¿La última o única denuncia que presentó fue en Bogotá?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l35b>=2 salte a 36,
+l35c,l,35,35c,35C. ¿Cuál fue el resultado de esa denuncia? (Violencia económica o patrimonial),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Capturaron al agresor(a)
+2.Le prohibieron al agresor(a) volver a entrar a la casa
+3.Le prohibieron al agresor(a) acercarse
+4.El agresor(a) no recibió sanción
+5.El agresor(a) no se presentó a la audiencia o citación
+6.Los citaron a conciliación
+7.Obligaron al agresor(a) a acudir a tratamiento terapéutico
+8.Condenaron al agresor(a)
+9.Usted recibió medidas de protección
+10.Abandonó el proceso de denuncia
+11.Otro
+12. No pasó nada",7,Si l35c<>vacío pase a 36,
+l35d,l,35,35d,35D. ¿Por qué no presentó una denuncia?(Violencia económica o patrimonial),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe a dónde ir
+2.Vergüenza o humillación
+3.Es parte de la vida o normal
+4.Siente que merece el abuso
+5.Miedo de divorcio o separación
+6.Depende económicamente de la persona
+7.La amenazó con quitarle sus hijos(as)
+8.Siente que los daños no fueron fuertes
+9.No quiere hacer daño a la persona que la agredió
+10.Cree que puede resolverlo sola
+11.No cree en la justicia o en las instituciones
+12.Ha tenido experiencias negativas al denunciar
+13.Piensa que no va a volver a ocurrir
+14.Todavía quiere a la persona que la agredió
+15.La vigila o no puede salir sola
+16.No le atendieron, estaba cerrado, le dijeron que volviera después, le remitieron a otro sitio
+17.Le da miedo desplazarse hasta los espacios donde realizan estas denuncias
+18.Otro
+99.No responde",12,Si l35d=18 conteste l35d.o,
+l35d.o,l,35,35d.o,35D. ¿Por qué no presentó una denuncia?(Violencia económica o patrimonial),No,No,Alfanumérico,,No,¿Cuál?,82,Si l35d.o<>vac+io entocnes l35d=18,
+l36,l,36,36,36. ¿Alguna persona le solicitó imágenes o videos íntimos y luego los compartió por redes sociales?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l36=2 salte a 40,
+l37,l,37,37,37. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l37=4 salte a 40,
+l38,l,38,38,38. ¿Quién o quiénes le solicitaron imágenes o videos íntimos y luego los compartió por redes sociales?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",3,,
+l39,l,39,39,39. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l40,l,40,40,40. ¿Alguna persona la ha forzado físicamente a tener relaciones o actos sexuales que usted no quería?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l40=2 pase a 44,
+l41,l,41,41,41. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l41=4 pase a 44,
+l42,l,42,42,42. ¿Quién o quiénes la han forzado físicamente a tener relaciones o actos sexuales que usted no quería?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Jefe(a)
+9.Otra persona",9,Si l42=9 conteste l42.o,
+l42.o,l,42,42.o,42. ¿Quién o quiénes la han forzado físicamente a tener relaciones o actos sexuales que usted no quería?,No,No,Alfanumérico,,No,¿Quién?,40,Si l42.o <>vacío entonces l42=9,
+l43,l,43,43,43. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l44,l,44,44,"44. ¿Alguna persona la ha presionado a través de amenazas, a tener relaciones o actividades sexuales (sexo oral, masturbación, manoseo)?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,si l44>=2 salte a 48,
+l45,l,45,45,45. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,si l45=4 salte a 48,
+l46,l,46,46,"46. ¿Quién o quiénes la han la ha presionado a través de amenazas, a tener relaciones o actividades sexuales (sexo oral, masturbación, manoseo)?",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Otra persona",3,Si l46=8 conteste l46.o,
+l46.o,l,46,46.o,"46. ¿Quién o quiénes la han la ha presionado a través de amenazas, a tener relaciones o actividades sexuales (sexo oral, masturbación, manoseo)?",No,No,Alfanumérico,,No,¿Quién?,23,Si l46.o<>vacío entonces l46=8,
+l47,l,47,47,47. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l48,l,48,48,48. ¿Alguna persona la ha obligado a realizar un acto sexual que usted consideraba denigrante o humillante?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l47>=2 y (l37 o l41 o l45<=3) salte a l52 de lo cotnrario pase a l51,
+l49,l,49,49,49. ¿Cuántas veces ha sucedido esto en los últimos 2 años:,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l48=4 y (l37 o l41 o l45<=3) salte a l52 de lo cotnrario pase a l56,
+l50,l,50,50,50. ¿Quién o quiénes la han obligado a realizar un acto sexual que usted consideraba denigrante o humillante?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Madre o padre
+2.Madrastra o padrastro
+3.Hija(o), hijastra(o)
+4.Amiga o amigo
+5.Pareja actual
+6.Expareja
+7.Otra persona pariente suya
+8.Otra persona",3,,
+l51,l,51,51,51. ¿Vivía usted en  Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l52,l,52,52,52. ¿Ha presentado una denuncia por alguno de estos hechos?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,Si l52=2 salte a l55,
+l53,l,53,53,53. ¿La última o única denuncia que presentó fue en Bogotá?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l53>=2 salte a l56,
+l54,l,54,54,54. ¿Cuál fue el resultado de esa denuncia?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Capturaron al agresor(a)
+2.Le prohibieron al agresor(a) volver a entrar a la casa
+3.Le prohibieron al agresor(a) acercarse
+4.El agresor(a) no recibió sanción
+5.El agresor(a) no se presentó a la audiencia o citación
+6.Los citaron a conciliación
+7.Obligaron al agresor(a) a acudir a tratamiento terapéutico
+8.Condenaron al agresor(a)
+9.Usted recibió medidas de protección
+10.Abandonó el proceso de denuncia
+11.Otro
+12. No pasó nada",9,,
+l55,l,55,55,55. ¿Por qué no presentó una denuncia? (Violencia Sexual),No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.No sabe a dónde ir
+2.Vergüenza o humillación
+3.Es parte de la vida o normal
+4.Siente que merece el abuso
+5.Miedo de divorcio o separación
+6.Depende económicamente de la persona
+7.La amenazó con quitarle sus hijos(as)
+8.Siente que los daños no fueron fuertes
+9.No quiere hacer daño a la persona que la agredió
+10.Cree que puede resolverlo sola
+11.No cree en la justicia o en las instituciones
+12.Ha tenido experiencias negativas al denunciar
+13.Piensa que no va a volver a ocurrir
+14.Todavía quiere a la persona que la agredió
+15.La vigila o no puede salir sola
+16.No le atendieron, estaba cerrado, le dijeron que volviera después, le remitieron a otro sitio
+17.Le da miedo desplazarse hasta los espacios donde realizan estas denuncias
+18.Otro",19,Si l55=18 conteste l55.o,
+l55.o,l,55,55.o,55. ¿Por qué no presentó una denuncia? (Violencia Sexual),No,No,Alfanumérico,,No,¿Cuál?,97,si l55.o<>vacío entonces l55=18,
+l56a,l,56,56a,56. Ha experimentado alguna de las siguientes situaciones en su vida: a. ¿La han tocado o manoseado sin que usted quisiera?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l56b,l,56,56b,"56. Ha experimentado alguna de las siguientes situaciones en su vida: b. ¿Se ha sentido incómoda, desnudada o morboseada con la mirada?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l56c,l,56,56c,56. Ha experimentado alguna de las siguientes situaciones en su vida: c. Le han hecho chistes o comentarios sobre su apariencia física con contenido sexual que le generó incomodidad,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l56d,l,56,56d,56. Ha experimentado alguna de las siguientes situaciones en su vida: d. ¿Alguien se mostró protector o protectora con usted y luego tuvo comportamientos sexuales que le molestaron o incomodaron?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l56e,l,56,56e,"56. Ha experimentado alguna de las siguientes situaciones en su vida: e. ¿Ha recibido insinuaciones, regalos o invitaciones con fines sexuales de manera insistente que le molesten o le generen incomodidad?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l56f,l,56,56f,56. Ha experimentado alguna de las siguientes situaciones en su vida: f. ¿Ha recibido imágenes o videos no solicitados con contenido sexual?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l56a=2 y l56b=2 y … y l56f=2 salte a 60,
+l57,l,57,57,57. ¿Cuándo fue la última vez que esto sucedió?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Una vez?
+2.Dos o tres veces?
+3.Mas de 3 veces?
+4.Ninguna vez en los últimos 2 años?",1,Si l57=4 salte a 60,
+l58,l,58,58,"58. ¿En dónde sucedió esto la última vez?_x000D_
+",No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Transporte público
+2.Calle
+3.Su casa
+4.Institución educativa
+5.Mercado o almacén
+6.Reunión social
+7.Bar, discoteca o cantina
+8. Internet (redes sociales)
+9.Trabajo
+10.Otro",18,Si l58=10 conteste l58.o,
+l58.o,l,58,58.o,"58. ¿En dónde sucedió esto la última vez?_x000D_
+",No,No,Alfanumérico,,No,¿Cuál?,73,Si l58.o<>vacío l58=10,
+l59,l,59,59,59. ¿Vivía usted en Bogotá la última vez que ocurrió esto?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l60a,l,60,60a,"60. Sabía que en caso de ser víctima de cualquier tipo de violencia de género tiene derecho a: a. ¿Recibir orientación, asesoría jurídica y asistencia técnica legal con carácter gratuito, inmediato y especializado?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l60b,l,60,60b,60. Sabía que en caso de ser víctima de cualquier tipo de violencia de género tiene derecho a: b. ¿Acceder a los mecanismos de protección y atención para usted y sus hijos e hijas?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l60c,l,60,60c,60. Sabía que en caso de ser víctima de cualquier tipo de violencia de género tiene derecho a: c. ¿Recibir exámenes y tratamientos para trauma físico y emocional de manera gratuita?,No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l60d,l,60,60d,"60. Sabía que en caso de ser víctima de cualquier tipo de violencia de género tiene derecho a: d. ¿Decidir si quiere o no ser confrontada con el(la) agresor(a) en cualquiera de los espacios de atención y en los procedimientos administrativos, judiciales o de otro tipo?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,,
+l61,l,61,61,"61. ¿Sabe a dónde puede acudir en caso de sufrir  violencia física, sexual o psicológica?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No
+9.No responde",1,Si l61>=2 salte a 63,
+l62,l,62,62,62.  ¿A cuál o cuáles institución(es) puede acudir?,No,No,Selección Múltiple (Múltiples Respuestas),,Sí,"1.Inspección de Policía
+2.Comisaría de familia
+3.Fiscalía
+4. Juzgado
+5.Institución de salud
+6. Procuraduría
+7.Personería
+8.Casa de la justicia
+9.Defensoría del pueblo
+10.Líneas 155, Púrpura o 123
+11.Secretaría de la mujer
+12.Otro",26,Si l62=12 conteste l62.o,
+l62.o,l,62,62.o,62.  ¿A cuál o cuáles institución(es) puede acudir?,No,No,Alfanumérico,,No,¿Cuál?,61,Si l62.o<>vacío l62=10,
+l63a,l,63,63a,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: a. Cuando los hombres están bravos es mejor no provocarlos",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63b,l,63,63b,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: b. Los hombres de verdad son capaces de controlar a sus parejas",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63c,l,63,63c,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: c. A veces está bien que los hombres golpeen a sus parejas",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63d,l,63,63d,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: d. Se justifica pegarle a la pareja cuando ha sido infiel",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63e,l,63,63e,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: e. Una buena esposa obedece a su esposo siempre",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63f,l,63,63f,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: f. Una mujer puede escoger sus amistades aunque a su pareja no le guste",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63g,l,63,63g,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: g. Las mujeres que siguen con sus parejas después de ser golpeadas es porque les gusta",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63h,l,63,63h,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: h. Es normal que los hombres no dejen salir sola a su pareja",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l63i,l,63,63i,"63. En una escala de 1 a 10, donde 1 es TOTALMENTE EN DESACUERDO y 10 TOTALMENTE DE ACUERDO, ¿Qué tan de acuerdo está con cada una de las siguientes frases: i. Es normal sentir celos cuando se ama a alguien?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1
+2
+3
+4
+5
+6
+7
+8
+9
+10",2,,
+l64,l,64,64,"64. ¿Alguna vez participó en talleres, clases, o capacitaciones relacionadas con violencias contra las mujeres?",No,No,Selección Mútiple (Única Respuesta),,Sí,"1.Sí
+2.No",1,,
+b2,b,2,2,Cuál es el sexo de (NOMBRE)?,No,No,Selección Mútiple (Única Respuesta),Sexo con el cuál se identifica,Sí,"1.Mujer
+2.Hombre
+3.Intersexual",1,,
+b4,b,4,4,4. ¿Con cuál género cree usted que (NOMBRE) se identifica?:,No,No,Selección Mútiple (Única Respuesta),Identidad de género con la cual se identifica,Sí,"1.Masculino
+2.Femenino
+3.Mujer trans
+4.Hombre trans
+5.No binario",1,Si b4 <> 2 o 3 entonces terminar la encuesta,

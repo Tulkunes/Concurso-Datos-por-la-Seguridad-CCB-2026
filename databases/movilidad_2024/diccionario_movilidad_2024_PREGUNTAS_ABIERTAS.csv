@@ -1,0 +1,442 @@
+VARIABLES ABIERTAS,Unnamed: 1,Unnamed: 2
+,,
+F2_10,F2_10,
+1 ´Adulto mayor´,1,Adulto mayor
+2 ´Citas médicas ´,2,Citas médicas 
+3 ´Cuidador´,3,Cuidador
+4 ´Deportista´,4,Deportista
+5 ´Pensionado´,5,Pensionado
+6 ´Servicios militar ´,6,Servicios militar 
+7 ´No responde´,7,No responde
+.,.,
+,,
+,,
+P1_22,P1_22,
+1 ´Casi no sale´,1,Casi no sale
+2 ´Colectivo público´,2,Colectivo público
+3 ´Silla de ruedas´,3,Silla de ruedas
+.,.,
+,,
+,,
+P2_1,P2_1,
+1 ´Colectivo público´,1,Colectivo público
+2 ´Casi no sale´,2,Casi no sale
+.,.,
+,,
+,,
+P9_16,P9_16,
+1 ´Cantidad de extranjeros ´,1,Cantidad de extranjeros 
+2 ´Conductores cómplices de robos ´,2,Conductores cómplices de robos 
+"3 ´Cultura ciudadana 
+´",3,Cultura ciudadana 
+4 ´Demasiados habitantes de calle´,4,Demasiados habitantes de calle
+5 ´Demora en la frecuencia de los buses´,5,Demora en la frecuencia de los buses
+6 ´El desempleo y falta de oportunidades´,6,El desempleo y falta de oportunidades
+7 ´Falta de control de velocidad´,7,Falta de control de velocidad
+8 ´Falta de empatía por la comunidad ´,8,Falta de empatía por la comunidad 
+9 ´Falta de medidas severas para los que afectan el sistema´,9,Falta de medidas severas para los que afectan el sistema
+10 ´Inseguridad´,10,Inseguridad
+11 ´Mal servicio´,11,Mal servicio
+12 ´Mala infraestructura´,12,Mala infraestructura
+13 ´Muchas personas coladas´,13,Muchas personas coladas
+14 ´Ninguna´,14,Ninguna
+15 ´Obtaculos o alteraciones en la via´,15,Obtaculos o alteraciones en la via
+16 ´Personas que piden plata´,16,Personas que piden plata
+17 ´Presencia de ladrones´,17,Presencia de ladrones
+18 ´Todas las anteriores ´,18,Todas las anteriores 
+19 ´Trancones´,19,Trancones
+.,.,
+,,
+,,
+P22_16,P22_16,
+1 ´Deterioro en la infraestructura vial´,1,Deterioro en la infraestructura vial
+2 ´Falta de cultura´,2,Falta de cultura
+3 ´Inprudencia de motociclistas y ciclistas´,3,Inprudencia de motociclistas y ciclistas
+4 ´La mala labor de los agentes de transito´,4,La mala labor de los agentes de transito
+5 ´Las obras´,5,Las obras
+6 ´Los atracos callejeros´,6,Los atracos callejeros
+7 ´Mucho semáforo´,7,Mucho semáforo
+8 ´Todas las anteriores ´,8,Todas las anteriores 
+.,.,
+,,
+,,
+P23_1,P23_1,
+1 ´Busca el parqueadero´,1,Busca el parqueadero
+2 ´No aplica´,2,No aplica
+3 ´No lleva carro si no tiene parqueadero´,3,No lleva carro si no tiene parqueadero
+4 ´Siempre tengo parqueadero´,4,Siempre tengo parqueadero
+5 ´Todas las anteriores´,5,Todas las anteriores
+.,.,
+,,
+,,
+P37_1,P37_1,
+1 ´Estacion de servicio´,1,Estacion de servicio
+2 ´Lavaderos de carros y moto´,2,Lavaderos de carros y moto
+3 ´No aplica´,3,No aplica
+"4 ´No estaciono, me dirijo a otro destino´",4,"No estaciono, me dirijo a otro destino"
+5 ´No lleva la moto´,5,No lleva la moto
+6 ´Siempre encuentro parqueadero´,6,Siempre encuentro parqueadero
+.,.,
+,,
+,,
+P36_16,P36_16,
+1 'Falta de cultura vial y conocimiento de normas ',1 'Falta de cultura vial y conocimiento de normas ',
+2 Falta de empatía de las personas,2 Falta de empatía de las personas,
+3 Falta de medidas para mejorar la movilidad,3 Falta de medidas para mejorar la movilidad,
+4 Falta de vias,4 Falta de vias,
+5 Imprudencia de actores viales,5 Imprudencia de actores viales,
+"6 La alta cantidad de carros, motos, bicicletas y patinetas en la vía","6 La alta cantidad de carros, motos, bicicletas y patinetas en la vía",
+7 La falta de señalización de las obras públicas,7 La falta de señalización de las obras públicas,
+8 Las lluvias y el clima,8 Las lluvias y el clima,
+9 Los atracos callejeros,9 Los atracos callejeros,
+10 Mal estado de las vias,10 Mal estado de las vias,
+11 Semáforos dañados ,11 Semáforos dañados ,
+12 Todas las anteriores ,12 Todas las anteriores ,
+.,.,
+,,
+,,
+P51_16,P51_16,
+1 ´Desconocimiento de normas de tránsito´,1,Desconocimiento de normas de tránsito
+2 ´Exceso de obras´,2,Exceso de obras
+3 ´Falta de castigo al delincuente´,3,Falta de castigo al delincuente
+4 ´Falta de cultura´,4,Falta de cultura
+5 ´Falta de oportunidades ´,5,Falta de oportunidades 
+6 ´La imprudencia de los peatones´,6,La imprudencia de los peatones
+7 ´Mal estado o falta de infraestructura vial´,7,Mal estado o falta de infraestructura vial
+8 ´Por los migrantes´,8,Por los migrantes
+9 ´Se mantiene mucho vicioso´,9,Se mantiene mucho vicioso
+10 ´Todas las anteriores´,10,Todas las anteriores
+.,.,
+,,
+,,
+P52_2,P52_2,
+1 ´En la calle con candado´,1,En la calle con candado
+2 ´La carga a todo momento´,2,La carga a todo momento
+3 ´No aplica´,3,No aplica
+4 ´No la lleva si no tiene donde parquear´,4,No la lleva si no tiene donde parquear
+5 ´Siempre encuentro parqueadero´,5,Siempre encuentro parqueadero
+.,.,
+,,
+,,
+P55,P55,
+1 ´Hay más alternativas de desvio´,1,Hay más alternativas de desvio
+2 ´La usa solo cuando esta despejada´,2,La usa solo cuando esta despejada
+3 ´Mal estado de las ciclo rutas ´,3,Mal estado de las ciclo rutas 
+4 ´No o la uso´,4,No o la uso
+5 ´Para evitar el tráfico´,5,Para evitar el tráfico
+6 ´Para mejorar la movilidad´,6,Para mejorar la movilidad
+7 ´Por civismo ´,7,Por civismo 
+8 ´Por comodidad y facilidad´,8,Por comodidad y facilidad
+9 ´Por que es más rápido´,9,Por que es más rápido
+10 ´Porque es mas rápido y seguro´,10,Porque es mas rápido y seguro
+11 ´Porque estan disponibles en mi recorrido´,11,Porque estan disponibles en mi recorrido
+12 ´Porque estan en buen estado´,12,Porque estan en buen estado
+13 ´Porque fueron hechas para eso y son exclusivas para bicicletas´,13,Porque fueron hechas para eso y son exclusivas para bicicletas
+"14 ´Solo lo usa en el día, en la noche es peligroso´",14,"Solo lo usa en el día, en la noche es peligroso"
+.,.,
+,,
+,,
+P61_2,P61_2,
+1 ´Inseguridad en la cicloruta´,1,Inseguridad en la cicloruta
+2 ´La cicloruta no está bien iluminada´,2,La cicloruta no está bien iluminada
+3 ´Por congestión en la cicloruta´,3,Por congestión en la cicloruta
+4 ´Por qué por dónde transita no hay cicloruta´,4,Por qué por dónde transita no hay cicloruta
+5 ´Por todas las anteriores´,5,Por todas las anteriores
+6 ´Por velocidad´,6,Por velocidad
+.,.,
+,,
+,,
+P70_2,P70_2,
+1 ´Siempre encuentra parqueadero´,1,Siempre encuentra parqueadero
+.,.,
+,,
+,,
+P73,P73,
+1 ´Por las normas´,1,Por las normas
+2 ´Rapidez´,2,Rapidez
+3 ´Seguridad´,3,Seguridad
+4 ´Seguridad y rapidez´,4,Seguridad y rapidez
+.,.,
+,,
+,,
+P79_2,P79_2,
+1 ´Inseguridad ´,1,Inseguridad 
+2 ´Por movilidad´,2,Por movilidad
+3 ´Todas las anteriores´,3,Todas las anteriores
+.,.,
+,,
+,,
+P81_10,P81_10,
+1 ´Pico y placa ´,1,Pico y placa 
+2 ´Por comodidad ´,2,Por comodidad 
+3 ´Por salud´,3,Por salud
+4 ´Por trabajo´,4,Por trabajo
+.,.,
+,,
+,,
+P87_14,P87_14,
+1 ´Condiciones de iluminación de las calles´,1,Condiciones de iluminación de las calles
+2 ´Control de la tarifa del taxi ´,2,Control de la tarifa del taxi 
+3 ´Estado de las vías´,3,Estado de las vías
+4 ´Exceso de velocidad de los actores viales´,4,Exceso de velocidad de los actores viales
+5 ´Inseguridad´,5,Inseguridad
+6 ´Ninguna´,6,Ninguna
+.,.,
+,,
+,,
+P94_10,P94_10,
+1 ´Por trabajo´,1,Por trabajo
+.,.,
+,,
+,,
+P107_10,P107_10,
+1 ´Es más seguro y económico ´,1,Es más seguro y económico 
+2 ´Es puerta a puerta´,2,Es puerta a puerta
+3 ´Mejor servicio ´,3,Mejor servicio 
+4 ´Por comodidad´,4,Por comodidad
+5 ´Por salud´,5,Por salud
+6 ´Por trabajo´,6,Por trabajo
+.,.,
+,,
+,,
+P113_14,P113_14,
+1 ´Calles en mal estado´,1,Calles en mal estado
+2 ´Falta de vías ´,2,Falta de vías 
+3 ´No aplica´,3,No aplica
+4 ´Tránsito por zonas inseguras´,4,Tránsito por zonas inseguras
+.,.,
+,,
+,,
+P122_17,P122_17,
+1 ´Consumo de drogas´,1,Consumo de drogas
+2 ´Demora en el trasporte ´,2,Demora en el trasporte 
+3 ´Desempleo´,3,Desempleo
+4 ´Falta de cámaras ´,4,Falta de cámaras 
+5 ´Imprudencia´,5,Imprudencia
+6 ´Inseguridad ´,6,Inseguridad 
+7 ´Ninguna´,7,Ninguna
+8 ´Peatones en las vías ´,8,Peatones en las vías 
+9 ´Todas las anteriores´,9,Todas las anteriores
+10 ´Uso del celular´,10,Uso del celular
+11 ´Violación del espacio publico´,11,Violación del espacio publico
+.,.,
+,,
+,,
+P134_12,P134_12,
+1 ´Cámaras de seguridad´,1,Cámaras de seguridad
+2 ´Cultura ciudadana´,2,Cultura ciudadana
+3 ´Eficacia en la administración de justicia´,3,Eficacia en la administración de justicia
+4 ´Generar empleo´,4,Generar empleo
+5 ´Mas buses´,5,Mas buses
+6 ´Mayor gestión de la alcaldía de Bogotá´,6,Mayor gestión de la alcaldía de Bogotá
+7 ´Mayor presencia policial´,7,Mayor presencia policial
+8 ´Mayor seguridad´,8,Mayor seguridad
+9 ´Mejor iluminación ´,9,Mejor iluminación 
+10 ´Mejora en la infraestructura´,10,Mejora en la infraestructura
+11 ´Menos corrupción´,11,Menos corrupción
+12 ´Pico y placa para las motos ´,12,Pico y placa para las motos 
+13 ´Quitar los buses viejos´,13,Quitar los buses viejos
+14 ´Quitar Transmilenio´,14,Quitar Transmilenio
+15 ´Reubicar a los vendedores ambulantes´,15,Reubicar a los vendedores ambulantes
+16 ´Terminar rápido las obras en Bogotá´,16,Terminar rápido las obras en Bogotá
+17 ´Todas las anteriores´,17,Todas las anteriores
+.,.,
+,,
+,,
+P139_1 P139_2,P139_1 P139_2,
+1 ´Acacias ´,1,Acacias 
+2 ´Agua de dios´,2,Agua de dios
+3 ´Anapoima´,3,Anapoima
+4 ´Anolaima´,4,Anolaima
+5 ´Apulo´,5,Apulo
+6 ´Arbelaez´,6,Arbelaez
+7 ´Bojaca´,7,Bojaca
+8 ´Boyaca´,8,Boyaca
+9 ´Cachipay´,9,Cachipay
+10 ´Cajica´,10,Cajica
+11 ´Calarca´,11,Calarca
+12 ´Cali´,12,Cali
+13 ´Caqueza´,13,Caqueza
+14 ´Carmen de Apicala´,14,Carmen de Apicala
+15 ´Chia´,15,Chia
+16 ´Chipaque´,16,Chipaque
+17 ´Chiquinquira´,17,Chiquinquira
+18 ´Choachi´,18,Choachi
+19 ´Choconta´,19,Choconta
+20 ´Cogua´,20,Cogua
+21 ´Cota´,21,Cota
+22 ´Cundinamarca´,22,Cundinamarca
+23 ´Curumal´,23,Curumal
+24 ´Duitama´,24,Duitama
+25 ´El Peñon´,25,El Peñon
+26 ´Facatativa´,26,Facatativa
+27 ´Flandes´,27,Flandes
+28 ´Fomeque´,28,Fomeque
+29 ´Fresno´,29,Fresno
+30 ´Funza´,30,Funza
+31 ´Fusagasuga´,31,Fusagasuga
+32 ´Gacheta´,32,Gacheta
+33 ´Gama´,33,Gama
+34 ´Girardot´,34,Girardot
+35 ´Granada´,35,Granada
+36 ´Guaduas´,36,Guaduas
+37 ´Guamal´,37,Guamal
+38 ´Guasca´,38,Guasca
+39 ´Guateque´,39,Guateque
+40 ´Guayabal´,40,Guayabal
+41 ´Guayabetal´,41,Guayabetal
+42 ´Honda´,42,Honda
+43 ´Ibague´,43,Ibague
+44 ´La Calera´,44,La Calera
+45 ´La Dorada´,45,La Dorada
+46 ´La Mesa´,46,La Mesa
+47 ´La Peña´,47,La Peña
+48 ´La Vega´,48,La Vega
+49 ´Macheta´,49,Macheta
+50 ´Madrid´,50,Madrid
+51 ´Mariquita´,51,Mariquita
+52 ´Melgar´,52,Melgar
+53 ´Meta´,53,Meta
+54 ´Mimaima´,54,Mimaima
+55 ´Mosquera´,55,Mosquera
+56 ´Natagaima´,56,Natagaima
+57 ´Nilo´,57,Nilo
+58 ´Ns Nr´,58,Ns Nr
+59 ´Nuevo Colon´,59,Nuevo Colon
+60 ´P139_1´,60,P139_1
+61 ´Pacho´,61,Pacho
+62 ´Palmira´,62,Palmira
+63 ´Pasca´,63,Pasca
+64 ´Pasto´,64,Pasto
+65 ´Pitalito´,65,Pitalito
+66 ´Puerto Lopez´,66,Puerto Lopez
+67 ´Quetame´,67,Quetame
+68 ´Ricaurte´,68,Ricaurte
+69 ´Rosal´,69,Rosal
+70 ´Sabana´,70,Sabana
+71 ´Sacha´,71,Sacha
+72 ´San Antonio de Tequendama´,72,San Antonio de Tequendama
+73 ´Santa Rosa´,73,Santa Rosa
+74 ´Santander´,74,Santander
+75 ´Sasaima´,75,Sasaima
+76 ´Sibate´,76,Sibate
+77 ´Siberia´,77,Siberia
+78 ´Silvania´,78,Silvania
+79 ´Soacha´,79,Soacha
+80 ´Soachoque´,80,Soachoque
+81 ´Soata´,81,Soata
+82 ´Sogamoso´,82,Sogamoso
+83 ´Sopo´,83,Sopo
+84 ´Subachoque´,84,Subachoque
+85 ´Suesca´,85,Suesca
+86 ´Tabio´,86,Tabio
+87 ´Tenjo´,87,Tenjo
+88 ´Tocaima´,88,Tocaima
+89 ´Tocancipa´,89,Tocancipa
+90 ´Tolima´,90,Tolima
+91 ´Tunja´,91,Tunja
+92 ´Ubaque´,92,Ubaque
+93 ´Ubate´,93,Ubate
+94 ´Utica´,94,Utica
+95 ´Venecia´,95,Venecia
+96 ´Vergara´,96,Vergara
+97 ´Villa de Leyva´,97,Villa de Leyva
+98 ´Villa Pinzon´,98,Villa Pinzon
+99 ´Villavicencio´,99,Villavicencio
+100 ´Villeta´,100,Villeta
+101 ´Viota´,101,Viota
+102 ´Zipacon´,102,Zipacon
+103 ´Zipaquira´,103,Zipaquira
+.,.,
+,,
+,,
+P140_2,P140_2,
+1 ´68 con novena ´,1,68 con novena 
+2 ´Autopista sur´,2,Autopista sur
+3 ´Faca´,3,Faca
+4 ´Madrid´,4,Madrid
+5 ´No viaja los fines de semana´,5,No viaja los fines de semana
+6 ´P1402´,6,P1402
+7 ´Portal suba´,7,Portal suba
+8 ´Saida caracas´,8,Saida caracas
+9 ´Séptima´,9,Séptima
+10 ´Terminal de transporte del salitre´,10,Terminal de transporte del salitre
+11 ´Vía a Monserrate´,11,Vía a Monserrate
+12 ´Vía al llano´,12,Vía al llano
+13 ´Vía cota´,13,Vía cota
+.,.,
+,,
+,,
+P147_2,P147_2,
+1 ´Alimentador no para´,1,Alimentador no para
+"2 ´Cambio de lugar de trabajo, estudio o residencia´",2,"Cambio de lugar de trabajo, estudio o residencia"
+3 ´Comodidad´,3,Comodidad
+4 ´Economía´,4,Economía
+5 ´Evitar accidentes´,5,Evitar accidentes
+6 ´Falta de infraestructura´,6,Falta de infraestructura
+7 ´Familia´,7,Familia
+8 ´Hacer ejercicio y economía´,8,Hacer ejercicio y economía
+9 ´Mayor rapidez´,9,Mayor rapidez
+10 ´Por razones de seguridad´,10,Por razones de seguridad
+11 ´Trancones´,11,Trancones
+.,.,
+,,
+,,
+P150_2,P150_2,
+1 ´Comodidad´,1,Comodidad
+2 ´Mayor rapidez´,2,Mayor rapidez
+3 ´Motivos laborales ´,3,Motivos laborales 
+4 ´No pasa ninguna ruta´,4,No pasa ninguna ruta
+5 ´No usar transporte público´,5,No usar transporte público
+6 ´Por el medio ambiente´,6,Por el medio ambiente
+7 ´Por la familia´,7,Por la familia
+8 ´Por movilidad´,8,Por movilidad
+9 ´Por razones de seguridad´,9,Por razones de seguridad
+.,.,
+,,
+,,
+P8032,P8032,
+1 ´Actividades de ocio´,1,Actividades de ocio
+2 ´Adulto mayor´,2,Adulto mayor
+3 ´Cuidador´,3,Cuidador
+4 ´Incapacitado´,4,Incapacitado
+5 ´No responde´,5,No responde
+6 ´Pensionado´,6,Pensionado
+7 ´Servicio militar ´,7,Servicio militar 
+.,.,
+,,
+,,
+REDAD,REDAD,
+1 ´De 18 a 24 años´,1,De 18 a 24 años
+2 ´De 25 a 35 años´,2,De 25 a 35 años
+3 ´De 36 a 45 años´,3,De 36 a 45 años
+4 ´De 46 a 55 años´,4,De 46 a 55 años
+5 ´De 56 a 65 años´,5,De 56 a 65 años
+6 ´De 65 a 75 años´,6,De 65 a 75 años
+7 ´Mas de 75 años´,7,Mas de 75 años
+.,.,
+,,
+,,
+P144_1 P144_2 P144_3 P144_4 P144_5 P144_6 P144_7 ,P144_1 P144_2 P144_3 P144_4 P144_5 P144_6 P144_7 ,
+1 ´Alimentador  Bus que conecta con el Transmilenio  ´,1,Alimentador  Bus que conecta con el Transmilenio  
+2 ´Bus zonal  SITP ´,2,Bus zonal  SITP 
+3 ´Transmicable´,3,Transmicable
+4 ´Bus troncal  Transmilenio ´,4,Bus troncal  Transmilenio 
+5 ´Intermunicipal´,5,Intermunicipal
+6 ´Vehículo particular´,6,Vehículo particular
+7 ´Taxi´,7,Taxi
+8 ´Motocicleta´,8,Motocicleta
+9 ´Mototaxi´,9,Mototaxi
+10 ´Bicicleta con motor´,10,Bicicleta con motor
+11 ´Bicicleta´,11,Bicicleta
+12 ´Bicicleta pública  Que se alquila ´,12,Bicicleta pública  Que se alquila 
+13 ´Bicitaxi´,13,Bicitaxi
+14 ´Patineta eléctrica´,14,Patineta eléctrica
+15 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,15,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+16 ´Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta ´,16,Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta 
+17 ´Carro compartido´,17,Carro compartido
+18 ´Plataformas digitales vehículo particular´,18,Plataformas digitales vehículo particular
+19 ´Plataformas digitales motocicletas´,19,Plataformas digitales motocicletas
+20 ´A pie´,20,A pie
+21 ´Otro,21,Otro
+.,.,

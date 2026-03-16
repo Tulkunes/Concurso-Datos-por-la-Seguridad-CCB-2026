@@ -1,0 +1,1055 @@
+Id_Encuesta,Id_Pregunta,Id_Opcion,Opcion
+001GDC_Clima_de_los_Negocios,tipo_encuesta,1,Presencial
+001GDC_Clima_de_los_Negocios,tipo_encuesta,2,Telefónico
+001GDC_Clima_de_los_Negocios,tipo_encuesta,3,Web
+001GDC_Clima_de_los_Negocios,p_f1_f1,2,Menos de 308 millones 616 mil pesos (MICROEMPRESA)
+001GDC_Clima_de_los_Negocios,p_f1_f1,3,308 millones 617 mil pesos a 3 mil 080 millones de pesos (PEQUEÑA)
+001GDC_Clima_de_los_Negocios,p_f1_f1,4,3 mil 081 millones 616 pesos a 18.480 millones de pesos (MEDIANA)
+001GDC_Clima_de_los_Negocios,p_f1_f1,5,De 18.481 millones de pesos en adelante (GRANDE)
+001GDC_Clima_de_los_Negocios,p_f2_f2,1,Si
+001GDC_Clima_de_los_Negocios,p_f3_f3,1,"Presidente, Gerente o Director General de la Empresa "
+001GDC_Clima_de_los_Negocios,,2,"Vicepresidente, Subgerente o Subdirector General de la Empresa"
+001GDC_Clima_de_los_Negocios,,3,Secretario General de la Empresa
+001GDC_Clima_de_los_Negocios,,4,"Director, Jefe, o Coordinador del área administrativa"
+001GDC_Clima_de_los_Negocios,,5,"Director, Jefe, o Coordinador del área financiera"
+001GDC_Clima_de_los_Negocios,p_f4_f4,1,Femenino
+001GDC_Clima_de_los_Negocios,,2,Masculino
+001GDC_Clima_de_los_Negocios,p_p1_p1,1,Micro empresa (1 a 10 empleados)
+001GDC_Clima_de_los_Negocios,,2,Pequeña empresa (11 a 50 empleados)
+001GDC_Clima_de_los_Negocios,,3,Mediana (51 a 200 empleados)
+001GDC_Clima_de_los_Negocios,,4,Grande (Más de 200 empleados)
+001GDC_Clima_de_los_Negocios,p_p1_b_p1_b,1,Micro
+001GDC_Clima_de_los_Negocios,p_p1_b_p1_b,2,Pequeña
+001GDC_Clima_de_los_Negocios,p_p1_b_p1_b,3,Mediana
+001GDC_Clima_de_los_Negocios,p_p1_b_p1_b,4,Grande
+001GDC_Clima_de_los_Negocios,p_p1_c_p1_c,1,Micro
+001GDC_Clima_de_los_Negocios,p_p1_c_p1_c,2,Pequeña
+001GDC_Clima_de_los_Negocios,p_p1_c_p1_c,3,Mediana
+001GDC_Clima_de_los_Negocios,p_p1_c_p1_c,4,Grande
+001GDC_Clima_de_los_Negocios,p_p1_d_p1_d,1,Micro
+001GDC_Clima_de_los_Negocios,p_p1_d_p1_d,2,Pequeña
+001GDC_Clima_de_los_Negocios,p_p1_d_p1_d,3,Mediana
+001GDC_Clima_de_los_Negocios,p_p1_d_p1_d,4,Grande
+001GDC_Clima_de_los_Negocios,p_p2_p2,1,< 1 año
+001GDC_Clima_de_los_Negocios,,2,De 1 año a < de 3 años
+001GDC_Clima_de_los_Negocios,,3,De 3 años a < de 5 años
+001GDC_Clima_de_los_Negocios,,4,De 5 años a < de 10 años
+001GDC_Clima_de_los_Negocios,,5,De 10 años a < de 15 años
+001GDC_Clima_de_los_Negocios,,6,De 15 años a < de 20 años
+001GDC_Clima_de_los_Negocios,,7,20 años o más
+001GDC_Clima_de_los_Negocios,p_p3_p3_1,0,No
+001GDC_Clima_de_los_Negocios,p_p3_p3_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p3_p3_2,0,No
+001GDC_Clima_de_los_Negocios,p_p3_p3_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p3_p3_3,0,No
+001GDC_Clima_de_los_Negocios,p_p3_p3_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p3_p3_4,0,No
+001GDC_Clima_de_los_Negocios,p_p3_p3_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p4_p4_1,Tiempo,Porcentaje
+001GDC_Clima_de_los_Negocios,p_p4_p4_2,Tiempo,Porcentaje
+001GDC_Clima_de_los_Negocios,p_p4_p4_3,Tiempo,Porcentaje
+001GDC_Clima_de_los_Negocios,p_p4_p4_4,Tiempo,Porcentaje
+001GDC_Clima_de_los_Negocios,p_p5_p5_1,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_2,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_3,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_4,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_5,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_6,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_7,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_8,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_9,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p5_p5_10,0,No
+001GDC_Clima_de_los_Negocios,p_p5_p5_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_1,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_2,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_3,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_4,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_5,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_6,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_7,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_8,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_9,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_10,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p6_p6_11,0,No
+001GDC_Clima_de_los_Negocios,p_p6_p6_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_1,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_2,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_3,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_4,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_5,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_6,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_7,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_8,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_9,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_10,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p7_p7_11,0,No
+001GDC_Clima_de_los_Negocios,p_p7_p7_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_1,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_2,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_3,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_4,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_5,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_6,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_7,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p8_p8_8,0,No
+001GDC_Clima_de_los_Negocios,p_p8_p8_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p9_p9,1,Si
+001GDC_Clima_de_los_Negocios,p_p9_p9,2,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_1,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_2,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_3,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_4,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_5,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_6,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_7,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_8,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_9,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_10,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_11,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p10_p10_12,0,No
+001GDC_Clima_de_los_Negocios,p_p10_p10_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_1,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_2,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_3,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_4,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_5,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_6,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_7,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p11_p11_8,0,No
+001GDC_Clima_de_los_Negocios,p_p11_p11_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_1,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_2,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_3,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_4,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_5,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_6,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_7,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_8,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p12_p12_9,0,No
+001GDC_Clima_de_los_Negocios,p_p12_p12_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,1,Menos de un mes
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,2,Entre uno y dos meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,3,Más de dos meses y hasta 3 meses 
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,4,Más de tres meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p13_p13_1,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,1,Menos de un mes
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,2,Entre uno y dos meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,3,Más de dos meses y hasta 3 meses 
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,4,Más de tres meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p13_p13_2,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,1,Menos de un mes
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,2,Entre uno y dos meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,3,Más de dos meses y hasta 3 meses 
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,4,Más de tres meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p13_p13_3,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,1,Menos de un mes
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,2,Entre uno y dos meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,3,Más de dos meses y hasta 3 meses 
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,4,Más de tres meses
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p13_p13_4,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,1,Ningún tipo de estudio
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,2,Primaria
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,3,Bachillerato
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,4,Técnico/ tecnólogo
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,5,Profesional
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,6,Postgrado
+001GDC_Clima_de_los_Negocios,p_p14_p14_1,998,No sabe
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,1,Ningún tipo de estudio
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,2,Primaria
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,3,Bachillerato
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,4,Técnico/ tecnólogo
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,5,Profesional
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,6,Postgrado
+001GDC_Clima_de_los_Negocios,p_p14_p14_2,998,No sabe
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,1,Ningún tipo de estudio
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,2,Primaria
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,3,Bachillerato
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,4,Técnico/ tecnólogo
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,5,Profesional
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,6,Postgrado
+001GDC_Clima_de_los_Negocios,p_p14_p14_3,998,No sabe
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,1,Ningún tipo de estudio
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,2,Primaria
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,3,Bachillerato
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,4,Técnico/ tecnólogo
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,5,Profesional
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,6,Postgrado
+001GDC_Clima_de_los_Negocios,p_p14_p14_4,998,No sabe
+001GDC_Clima_de_los_Negocios,p_p15_p15_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p15_p15_2,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p15_p15_3,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p15_p15_4,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_a_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_b_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_c_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_d_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_e_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_f_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_g_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p16_1_p16_h_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_a_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_b_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_c_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_d_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_e_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_f_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_g_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p17_1_p17_h_1,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p18_p18_1,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_2,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_3,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_4,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_5,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_6,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_7,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_8,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_9,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_10,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_11,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_12,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p18_p18_13,0,No
+001GDC_Clima_de_los_Negocios,p_p18_p18_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_1,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_2,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_3,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_4,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_5,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_6,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_7,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_8,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_9,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_10,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p19_p19_11,0,No
+001GDC_Clima_de_los_Negocios,p_p19_p19_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p20_p20,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p21_p21,1,Si
+001GDC_Clima_de_los_Negocios,p_p21_p21,2,No
+001GDC_Clima_de_los_Negocios,p_p22_p22,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p22_p22_a,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p22_p22_b,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p22_p22_c,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p22_p22_d,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p22_p22_e,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p23_p23,1,Aumentar las ventas
+001GDC_Clima_de_los_Negocios,p_p23_p23,2,Ingresar a un nuevo mercado
+001GDC_Clima_de_los_Negocios,p_p23_p23,3,Desarrollar nuevos productos/servicios
+001GDC_Clima_de_los_Negocios,p_p23_p23,4,Mejorar la calidad
+001GDC_Clima_de_los_Negocios,p_p23_p23,5,Aumentar el bienestar de los empleados
+001GDC_Clima_de_los_Negocios,p_p23_p23,6,Controlar el impacto ambiental
+001GDC_Clima_de_los_Negocios,p_p23_p23,7,Optimizar los procesos productivos
+001GDC_Clima_de_los_Negocios,p_p23_p23,8,Mejorar productos/servicios
+001GDC_Clima_de_los_Negocios,p_p23_p23,9,Aumentar la productividad
+001GDC_Clima_de_los_Negocios,p_p23_p23,10,Otro
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_1,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_2,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_3,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_4,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_5,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_6,0,No
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_a_p23_a_7,0,No
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_1,0,No
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_2,0,No
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_3,0,No
+001GDC_Clima_de_los_Negocios,p_p23_b_p23_b_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_1,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_2,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_3,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_4,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_5,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p24_p24_6,0,No
+001GDC_Clima_de_los_Negocios,p_p24_p24_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p25_p25,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p25_p25,2,Fue igual
+001GDC_Clima_de_los_Negocios,p_p25_p25,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p26_p26,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p26_p26,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p26_p26,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p27_p27,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p27_p27,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p27_p27,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_a,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_a,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_a,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_a,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_a,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_b,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_b,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_b,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_b,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_b,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_c,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_c,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_c,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_c,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_c,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_d,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_d,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_d,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_d,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_d,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_e,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_e,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_e,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_e,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_e,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_f,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_f,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_f,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_f,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_f,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_g,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_g,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_g,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_g,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_g,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_h,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_h,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_h,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_h,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_h,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_i,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_i,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_i,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_i,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_i,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_j,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_j,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_j,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_j,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_j,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p28_p28_k,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_k,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p28_p28_k,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p28_p28_k,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p28_p28_k,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_a,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_a,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_a,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_a,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_a,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_b,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_b,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_b,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_b,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_b,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_c,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_c,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_c,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_c,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_c,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_d,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_d,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_d,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_d,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_d,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_e,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_e,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_e,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_e,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_e,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_f,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_f,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_f,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_f,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_f,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_g,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_g,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_g,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_g,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_g,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_h,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_h,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_h,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_h,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_h,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_i,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_i,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_i,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_i,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_i,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_j,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_j,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_j,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_j,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_j,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p29_p29_k,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_k,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p29_p29_k,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p29_p29_k,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p29_p29_k,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p30_p30,1,Disminuyeron
+001GDC_Clima_de_los_Negocios,p_p30_p30,2,Mantuvieron igual
+001GDC_Clima_de_los_Negocios,p_p30_p30,3,Aumentaron
+001GDC_Clima_de_los_Negocios,p_p30_p30,4,No aplica
+001GDC_Clima_de_los_Negocios,p_p31_p_p31,1,Disminuyeron
+001GDC_Clima_de_los_Negocios,p_p31_p_p31,2,Mantenerse igual
+001GDC_Clima_de_los_Negocios,p_p31_p_p31,3,Aumentaron
+001GDC_Clima_de_los_Negocios,p_p31_p_p31,4,No aplica
+001GDC_Clima_de_los_Negocios,p_p32_p32_1,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_2,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_3,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_4,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_5,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_6,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_7,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_8,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_9,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_10,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_11,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_12,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_13,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_p32_14,0,No
+001GDC_Clima_de_los_Negocios,p_p32_p32_14,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_1,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_2,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_3,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_4,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_5,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_6,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_7,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_8,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_9,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_10,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_11,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_12,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_13,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_14,0,No
+001GDC_Clima_de_los_Negocios,p_p32_a_p32_a_14,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_1,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_2,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_3,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_4,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_5,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_6,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_7,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p33_p33_8,0,No
+001GDC_Clima_de_los_Negocios,p_p33_p33_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_1,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_2,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_3,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_4,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_5,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_6,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_7,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_8,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_9,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_10,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_11,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_12,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_13,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p34_p34_14,0,No
+001GDC_Clima_de_los_Negocios,p_p34_p34_14,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_1,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_2,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_3,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_4,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_5,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_6,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_7,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_8,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_9,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_10,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_11,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_12,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_13,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_14,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_14,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_15,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_15,2,No
+001GDC_Clima_de_los_Negocios,p_p35_p35_16,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_p35_16,2,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_1,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_2,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_3,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_4,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_5,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_6,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_7,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_8,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_9,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_10,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_11,0,No
+001GDC_Clima_de_los_Negocios,p_p35_1_p35_1_1_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p36_p36_a,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_b,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_c,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_d,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_e,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_f,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_g,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p36_p36_h,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p37_p37_1,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_2,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_3,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_4,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_5,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_6,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_7,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_8,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_9,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_10,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_11,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_12,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p37_p37_13,0,No
+001GDC_Clima_de_los_Negocios,p_p37_p37_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p38_p38_a,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_a,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_a,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_a,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_a,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_b,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_b,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_b,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_b,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_b,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_c,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_c,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_c,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_c,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_c,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_d,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_d,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_d,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_d,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_d,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_e,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_e,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_e,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_e,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_e,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_f,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_f,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_f,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_f,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_f,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_g,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_g,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_g,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_g,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_g,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_h,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_h,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_h,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_h,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_h,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_i,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_i,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_i,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_i,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_i,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_j,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_j,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_j,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_j,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_j,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_k,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_k,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_k,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_k,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_k,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_l,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_l,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_l,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_l,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_l,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p38_p38_m,1,Empeoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_m,2,Fue Igual
+001GDC_Clima_de_los_Negocios,p_p38_p38_m,3,Mejoró
+001GDC_Clima_de_los_Negocios,p_p38_p38_m,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p38_p38_m,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_a,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_a,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_a,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_a,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_a,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_b,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_b,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_b,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_b,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_b,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_c,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_c,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_c,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_c,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_c,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_d,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_d,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_d,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_d,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_d,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_e,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_e,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_e,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_e,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_e,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_f,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_f,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_f,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_f,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_f,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_g,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_g,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_g,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_g,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_g,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_h,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_h,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_h,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_h,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_h,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_i,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_i,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_i,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_i,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_i,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_j,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_j,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_j,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_j,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_j,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_k,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_k,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_k,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_k,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_k,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_l,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_l,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_l,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_l,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_l,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p39_p39_m,1,Empeorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_m,2,Será igual
+001GDC_Clima_de_los_Negocios,p_p39_p39_m,3,Mejorará
+001GDC_Clima_de_los_Negocios,p_p39_p39_m,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p39_p39_m,999,No aplica
+001GDC_Clima_de_los_Negocios,p_p40_p40_1,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_2,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_3,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_4,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_5,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_6,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_7,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_8,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_9,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_10,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_11,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_12,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_13,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_13,1,Si
+001GDC_Clima_de_los_Negocios,p_p40_p40_14,0,No
+001GDC_Clima_de_los_Negocios,p_p40_p40_14,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_1,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_2,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_3,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_4,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_5,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_6,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_7,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_8,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_9,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_10,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_11,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p41_p41_12,0,No
+001GDC_Clima_de_los_Negocios,p_p41_p41_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_1,0,No
+001GDC_Clima_de_los_Negocios,p_p42_p42_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_2,0,No
+001GDC_Clima_de_los_Negocios,p_p42_p42_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_3,0,No
+001GDC_Clima_de_los_Negocios,p_p42_p42_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_4,0,No
+001GDC_Clima_de_los_Negocios,p_p42_p42_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_5,0,No
+001GDC_Clima_de_los_Negocios,p_p42_p42_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p42_p42_6,0,No
+001GDC_Clima_de_los_Negocios,p_p44_p44_a,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p44_p44_b,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p44_p44_c,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p44_p44_d,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p44_p44_e,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p45_p45_a,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_a,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_a,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_a,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_b,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_b,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_b,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_b,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_c,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_c,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_c,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_c,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_d,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_d,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_d,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_d,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_e,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_e,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_e,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_e,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_f,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_f,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_f,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_f,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_g,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_g,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_g,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_g,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_h,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_h,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_h,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_h,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_i,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_i,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_i,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_i,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p45_p45_j,1,Si
+001GDC_Clima_de_los_Negocios,p_p45_p45_j,2,No
+001GDC_Clima_de_los_Negocios,p_p45_p45_j,990,No sabe
+001GDC_Clima_de_los_Negocios,p_p45_p45_j,998,No aplica
+001GDC_Clima_de_los_Negocios,p_p46_p46_a,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_b,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_c,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_d,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_e,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_f,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_g,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_h,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_i,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p46_p46_j,Tiempo,Promedio
+001GDC_Clima_de_los_Negocios,p_p47_p47_1,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_2,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_3,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_4,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_5,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_6,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_7,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_8,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_8,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_9,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_9,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_10,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_10,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_11,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_11,1,Si
+001GDC_Clima_de_los_Negocios,p_p47_p47_12,0,No
+001GDC_Clima_de_los_Negocios,p_p47_p47_12,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_1,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_2,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_3,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_4,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_5,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p49_p49_6,0,No
+001GDC_Clima_de_los_Negocios,p_p49_p49_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p50_p50,1,Si
+001GDC_Clima_de_los_Negocios,p_p50_p50,2,No
+001GDC_Clima_de_los_Negocios,p_p51_p51,1,Si
+001GDC_Clima_de_los_Negocios,p_p51_p51,2,No
+001GDC_Clima_de_los_Negocios,p_p52_p52,1,Si
+001GDC_Clima_de_los_Negocios,p_p52_p52,2,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_1,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_2,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_3,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_4,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_5,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_6,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p53_p53_7,0,No
+001GDC_Clima_de_los_Negocios,p_p53_p53_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p54_p54,1,Si
+001GDC_Clima_de_los_Negocios,p_p54_p54,2,No
+001GDC_Clima_de_los_Negocios,p_p55_p55,1,Alta
+001GDC_Clima_de_los_Negocios,p_p55_p55,2,Media
+001GDC_Clima_de_los_Negocios,p_p55_p55,3,Baja
+001GDC_Clima_de_los_Negocios,p_p55_p55,4,No sabe
+001GDC_Clima_de_los_Negocios,p_p56_p56,1,Si
+001GDC_Clima_de_los_Negocios,p_p56_p56,2,No
+001GDC_Clima_de_los_Negocios,p_p57_p57,1,Si
+001GDC_Clima_de_los_Negocios,p_p57_p57,2,No
+001GDC_Clima_de_los_Negocios,p_p58_p58,1,No existen
+001GDC_Clima_de_los_Negocios,p_p58_p58,2,Han disminuido 
+001GDC_Clima_de_los_Negocios,p_p58_p58,3,Siguen igual
+001GDC_Clima_de_los_Negocios,p_p58_p58,4,Han aumentado
+001GDC_Clima_de_los_Negocios,p_p58_p58,5,No sabe
+001GDC_Clima_de_los_Negocios,p_p59_p59_1,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_2,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_3,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_4,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_5,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_6,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p59_p59_7,0,No
+001GDC_Clima_de_los_Negocios,p_p59_p59_7,1,Si
+001GDC_Clima_de_los_Negocios,p_p60_p60,1,Si
+001GDC_Clima_de_los_Negocios,p_p60_p60,2,No
+001GDC_Clima_de_los_Negocios,p_p61_p61,1,Alta
+001GDC_Clima_de_los_Negocios,p_p61_p61,2,Media
+001GDC_Clima_de_los_Negocios,p_p61_p61,3,Baja
+001GDC_Clima_de_los_Negocios,p_p61_p61,4,No sabe
+001GDC_Clima_de_los_Negocios,p_p62_p62,1,Si
+001GDC_Clima_de_los_Negocios,p_p62_p62,2,No
+001GDC_Clima_de_los_Negocios,p_p63_p63,1,Si
+001GDC_Clima_de_los_Negocios,p_p63_p63,2,No
+001GDC_Clima_de_los_Negocios,p_p64_p64,1,Segura
+001GDC_Clima_de_los_Negocios,p_p64_p64,2,Insegura
+001GDC_Clima_de_los_Negocios,p_p64_p64,3,Parcialmente segura
+001GDC_Clima_de_los_Negocios,p_p65_p65,1,Disminyo
+001GDC_Clima_de_los_Negocios,p_p65_p65,2,Siguio igual
+001GDC_Clima_de_los_Negocios,p_p65_p65,3,Aumento
+001GDC_Clima_de_los_Negocios,p_p66_p66,1,Si
+001GDC_Clima_de_los_Negocios,p_p66_p66,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_1,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_2,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_3,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_4,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_5,2,No
+001GDC_Clima_de_los_Negocios,p_p67_p67_6,1,Si
+001GDC_Clima_de_los_Negocios,p_p67_p67_6,2,No
+001GDC_Clima_de_los_Negocios,p_p68_p68,1,Si
+001GDC_Clima_de_los_Negocios,p_p68_p68,2,No
+001GDC_Clima_de_los_Negocios,p_p69_p69_1,1,Si
+001GDC_Clima_de_los_Negocios,p_p69_p69_1,2,No
+001GDC_Clima_de_los_Negocios,p_p69_p69_2,1,Si
+001GDC_Clima_de_los_Negocios,p_p69_p69_2,2,No
+001GDC_Clima_de_los_Negocios,p_p69_p69_3,1,Si
+001GDC_Clima_de_los_Negocios,p_p69_p69_3,2,No
+001GDC_Clima_de_los_Negocios,p_p69_p69_4,1,Si
+001GDC_Clima_de_los_Negocios,p_p69_p69_4,2,No
+001GDC_Clima_de_los_Negocios,p_p69_p69_5,1,Si
+001GDC_Clima_de_los_Negocios,p_p69_p69_5,2,No
+001GDC_Clima_de_los_Negocios,p_p70_p70,1,Si
+001GDC_Clima_de_los_Negocios,p_p70_p70,2,No
+001GDC_Clima_de_los_Negocios,p_p71_p71,1,Si
+001GDC_Clima_de_los_Negocios,p_p71_p71,2,No

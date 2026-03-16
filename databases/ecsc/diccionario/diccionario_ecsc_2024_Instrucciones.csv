@@ -1,0 +1,74 @@
+Unnamed: 0,"INSTRUCCIONES DICCIONARIO DE DATOS
+",Unnamed: 2
+,,
+,,
+,,
+DESCRIPCIÓN,,EJEMPLO DE DILIGENCIAMIENTO
+Identificación de la tabla (ID tabla),Identifique de manera única y abreviada la tabla o el archivo que contiene los datos.,CAP_01
+Nombre de la tabla ,Relacione el nombre completo de la tabla o el archivo que contiene los datos.,Capítulo 1. EDID
+Descripción de la tabla,Defina de formal general el contenido de la información o los datos que reposan en la tabla o el archivo.,Contiene información del capítulo 1 Diligenciamiento de funcionarios de la encuesta EDID
+Identificación de la variable (ID variable),"Identifique de manera única y abreviada la variable, la columna o el atributo. El ID no debe contener espacios en blanco y se sugiere que no empiece con un número.",P045_C1
+Nombre de la variable o la columna,"Relacione en este campo el nombre de la variable, la columna o el atributo objeto de estudio.",Edad
+Descripción de la variable o la columna,"Defina de manera textual el contenido de la variable, la columna o el atributo en lenguaje natural.",Ha promovido la intervención de la ciudadanía en los asuntos públicos.
+Tipo de llave que corresponde a la variable,"En este campo seleccione si la variable a documentar hace parte de la llave primaria, llave foránea o no aplica. Estas opciones son excluyentes.
+Para llave primaria diligencie: PK
+Para llave foránea: FK
+Si no le aplica: NA
+En caso  de que sea una llave compuesta seleccionar las variables que componen la llave primaria.
+
+*PK= Primary Key","PK-Cuando es llave primaria
+FK-Cuando es llave foránea"
+Tabla a la que hace referencia la variable (si la opción de la columna anterior es igual a FK) ,"Si la opción de la columna anterior es igual a FK identifique la tabla a la cual hace referencia la variable, de lo contrario diligencie NA.","Si la variable fuese un código de municipio y este a su vez es un identificador de una tabla de referencia llamada DIVIPOLA, se debe relacionar la tabla DIVIPOLA en este campo."
+Condición de la variable (indique si es o no campo obligatorio),"En este campo diligencie si la variable tiene la condición de ser obligatoria, es decir, que no puede estar en ""nulo"":
+- Si el campo es obligatorio, seleccione ""Sí"".
+- Si el campo no es obligatorio, seleccione ""No"".","(Cuando el campo no es obligatorio) NO 
+(Cuando el campo es obligatorio) SI "
+Tipo de dato,"Determine el tipo de dato de la variable.
+
+Numérica: es aquella en la que se almacenan valores numéricos, es decir, caracteres del 0 al 9, signo (+ y -) y punto decimal.
+
+Caracter: está formada por caracteres alfanuméricos (letras, números y caracteres especiales), pero se debe entender que aunque solo contenga números estos no son considerados como valor numérico sino como cualquier tipo de caracter.
+Estas variables generalmente se definen para almacenar letras y caracteres especiales, por eso es importante que estén documentadas con la longitud que se requiere para su almacenamiento.  
+
+Fecha: son utilizadas para almacenar fechas. Las fechas deben ser ingresadas en formato ISO y pueden incluir una fecha completa (AAAA - MM - DD), año y mes (AAAA - MM) o únicamente año (AAAA).","(Numérica) 5 
+(caracter) 05 
+(fecha) 2023-02-10 "
+Longitud de la variable,Es el máximo número de caracteres que pueden ser incluidos en una variable. Tenga en cuenta en las variables numéricas específicar si contiene decimales.,"(Para una variable numérica con decimales se debe especificar así: Es decir, 10 enteros 2 decimales) 10,2  
+
+(Para una varible caracter simplemente la longitud de dominio, asi:  50) 50   "
+"Dominios (categorías, valores permitidos)",Defina los dominios o los valores válidos para esta variable.,"Para dominios simples se documenta como el siguiente ejemplo:
+   1= Hombre  
+   2= Mujer
+
+Para dominios complejos documente los valores sobre rangos 
+   De 1 a 99999999999999
+   Fecha desde xxxx hasta xxxx
+
+ Para dominios basados en listas o tablas de referencia, documente como el siguiente ejemplo:
+   Este valor corresponde a un código válido de la DIVIPOLA
+   Este valor corresponde a un código válido de la CPC"
+Regla de validación (en lenguaje natural),"Describir la(s) regla(s) específica(s) de validación del campo.
+Enumere claramente cada regla que se debe aplicar a la variable.","Si país = 170 = Colombiano y edad es < que 18, entonces tipo documento no puede ser cedula(1)
+
+Cedula militar(4) o NIT (3)."
+Otro tipo de chequeos,Relacione cualquier otro tipo de chequeo diferente a los mencionados en las reglas de validación y el formato del archivo o el tipo de almacenamiento en la base de datos.,"Otros
+xls.
+csv.
+Parquet
+listas desplegables"
+Tipo de variable,"Seleccione una de las siguientes categorías:
+IDENTIFICACIÓN: variables que permiten identificar y ubicar las unidades de observación.
+RECOLECTADA/ACOPIADA: variables que se recolectan a través de un formulario o que son acopiadas de un archivo para la ejecución de la operación estadística.
+NUEVA: variables que se construyen a partir de las variables recolectadas o acopiadas a nivel de microdato (no incluir variables recategorizadas o que se expresan en otra medida, pero son la misma variable).","Cédula (Identificación) 
+"
+Uso de la variable,"Seleccione una de las siguientes categorías
+PUBLICACIÓN ANONIMIZADA: la variable es publicada a través de algún medio de difusión establecido y surtió anonimización. Por anonimización entiendase que la variable se encuentra en un resumen numérico (cuadro de salida) o en microdatos anonimizados.
+PUBLICACIÓN NO ANONIMIZADA: la variable es publicada a través de algún medio de difusión establecido y no surtió anonimización. Agregar una explicación sobre qué se entendería por la expresión ""no surtió anonimización"".
+CONTROL_CONSISTENCIA: variables que no se publican, pero que se recolectan o acopian para hacer consistencia interna de otras variables. 
+SIN PUBLICAR: variables que no se publican por razones de calidad de la información o carencia de metodología para su anonimización.
+NO PUBLICABLE: variables que no se pueden publicar por reserva estadística.
+OTRA_OE: variable que no se publica ni se utiliza para control y consistencia, pero que se recolecta como insumo para otra operación estadística (por ejemplo, operaciones derivadas).","Dirección de ubicación (Publicación anonimizada) 
+"
+Origen de la variable,Relacione el origen de la variable y cuando esta es acopiada de una fuente secundaria indicar la operación estadística o el registro administrativo.,"Encuesta Ambiental Industrial (EAI).
+Censo Nacional de Población y Vivienda (CNPV) 2018.
+Registro Único Empresarial y Social (RUES)."

@@ -1,0 +1,1486 @@
+VARIABLE,DESCRIPCIÓN,CÓDIGO
+NUMERO,,
+SUJETO,,
+A0 a P0,1. Si,1.0
+,2. No,2.0
+LOCALIDAD,1. Usaquén,1.0
+,2. Chapinero,2.0
+,3. Santa Fe,3.0
+,4. San Cristóbal,4.0
+,5. Usme,5.0
+,6. Tunjuelito,6.0
+,7. Bosa,7.0
+,8. Kennedy,8.0
+,9. Fontibón,9.0
+,10. Engativá,10.0
+,11. Suba,11.0
+,12. Barrios Unidos,12.0
+,13. Teusaquillo,13.0
+,14. Los Mártires,14.0
+,15. Antonio Nariño,15.0
+,16. Puente Aranda,16.0
+,17. La Candelaria,17.0
+,18. Rafael Uribe Uribe,18.0
+,19. Ciudad Bolívar,19.0
+,20.  Sumapaz,20.0
+SECTOR,,
+SECCIÓN,,
+MANZANA,,
+EDAD,,
+RANGO,1. 18 a 25 años,1.0
+,2. 26 a 35 años,2.0
+,3. 36 a 45 años,3.0
+,4. 46 a 55 años,4.0
+,5. 56 a 65 años,5.0
+,6. 66 años o mas,6.0
+GENERO,1. Hombre,1.0
+,2. Mujer,2.0
+,3. Otro género,3.0
+NSE,1. Estrato 1,1.0
+,2. Estrato 2,2.0
+,3. Estrato 3,3.0
+,4. Estrato 4,4.0
+,5. Estrato 5,5.0
+,6. Estrato 6,6.0
+,92. No sabe,92.0
+A4,1. Trabajando como empleado o independiente,1.0
+,2. Trabajando en su empresa o emprendimiento,2.0
+,"3. Vacaciones, licencia o permiso de trabajo",3.0
+,4. Buscando trabajo,4.0
+,5. Estudiando,5.0
+,6. Oficios en el hogar o labores del cuidado no remunerados,6.0
+,7. Pensionado,7.0
+A5,1. Si,1.0
+,2. No,2.0
+,3. Las decisiones se toman de manera compartida,3.0
+A6,1. Ninguno,1.0
+,2. Preescolar,2.0
+,3. Primaria (1 a 5),3.0
+,4. Secundaria (6 a 9),4.0
+,5. Bachillerato académico o técnico,5.0
+,6. Normalista,6.0
+,7. Técnico profesional,7.0
+,8. Tecnológica,8.0
+,9. Universitario (profesional),9.0
+,10. Especialización,10.0
+,11. Maestría,11.0
+,12. Doctorado,12.0
+,92. NS/NR,92.0
+A7_O1 a A7_O3,1. Educación inicial / Pedagogía infantil,1.0
+,2. Construcción,2.0
+,3. Administración hospitalaria / Gestión en salud,3.0
+,4. Mecánica industrial,4.0
+,5. Educación (general),5.0
+,6. Administración de empresas,6.0
+,7. Cultura física / Educación física y deporte,7.0
+,8. Enfermería,8.0
+,9. Electrónica,9.0
+,10. Diseño industrial,10.0
+,11. Sistemas / Ingeniería de sistemas,11.0
+,12. Farmacia,12.0
+,13. Bacteriología,13.0
+,14. Contaduría pública,14.0
+,15. Economía,15.0
+,16. Ingeniería de sonido,16.0
+,17. Psicología,17.0
+,18. Gastronomía,18.0
+,19. Ingeniería agronómica,19.0
+,20. Mantenimiento,20.0
+,21. Servicios farmacéuticos,21.0
+,22. Estudios de paz y conflictos,22.0
+,23. Derecho,23.0
+,24. Contabilidad y finanzas,24.0
+,25. Operaciones comerciales,25.0
+,26. Auditoría y control interno,26.0
+,27. Seguridad y salud en el trabajo,27.0
+,28. Ingeniería de telecomunicaciones,28.0
+,29. Medicina,29.0
+,30. Cine y televisión,30.0
+,31. Comunicación social,31.0
+,"32. Gestión de calidad, seguridad y ambiente",32.0
+,33. Educación infantil y primera infancia,33.0
+,34. Contabilidad,34.0
+,35. Humanidades,35.0
+,36. Guionismo y escritura de guiones,36.0
+,37. Administración turística y de viajes,37.0
+,38. Ingeniería industrial,38.0
+,39. Zootecnia,39.0
+,40. Secretariado,40.0
+,41. Estilismo y cosmetología,41.0
+,42. Seguridad ciudadana,42.0
+,43. Sin educación superior,43.0
+,44. Diseño gráfico,44.0
+,45. Educación (docencia),45.0
+,46. Licenciado Artes plásticas,46.0
+,47. Licenciatura Ciencias de la salud,47.0
+,48. Bienestar social y proyectos,48.0
+,49. Instalaciones hidráulicas,49.0
+,50. Cosmetología y peluquería,50.0
+,51. Producción de audio y sonido,51.0
+,52. Música,52.0
+,53. Ingeniería civil,53.0
+,54. Filosofía y letras,54.0
+,55. Logística,55.0
+,56. Despacho de aeronaves,56.0
+,57. Hotelería,57.0
+,58. Comercio exterior,58.0
+,59. Sistemas e informática,59.0
+,60. Comercio internacional,60.0
+,61. Mercadeo y publicidad,61.0
+,62. Diseño de moda,62.0
+,63. Dibujo arquitectónico,63.0
+,64. Geografía,64.0
+,65. Licenciatura en Español,65.0
+,66. Licenciatura Tecnología química industrial,66.0
+,67. Recreación,67.0
+,68. Electricidad / Instalaciones eléctricas,68.0
+,69. Licenciatura en Ciencias sociales,69.0
+,70. Ingeniería ambiental,70.0
+,71. Licenciatura en Lenguas modernas,71.0
+,72. Mercadeo / Marketing,72.0
+,73. Educación preescolar,73.0
+,74. Ciencia política,74.0
+,75. Licenciatura en Educación especial,75.0
+,76. Tecnología en joyería,76.0
+,77. Ingeniería mecánica,77.0
+,78. Procesos industriales,78.0
+,79. Ingeniería aeronáutica,79.0
+,80. Investigación criminal y forense,80.0
+,81. Electromecánica,81.0
+,82. Ingeniería química,82.0
+,83. Licenciatura (campo no especificado),83.0
+,84. Contaduría/Finanzas,84.0
+,85. Computación/Informática y desarrollo de software,85.0
+,86. Estética y belleza,86.0
+,87. Infraestructura,87.0
+,88. Gestión documental,88.0
+,89. Educación - lectoescritura,89.0
+,90. Gerencia de proyectos,90.0
+,91. Ingeniería energética,91.0
+,92. Licenciatura (sin especificar),92.0
+,93. Administración pública,93.0
+,94. Mecánica automotriz,94.0
+,95. Fonoaudiología,95.0
+,96. Seguridad vial,96.0
+,97. Teología,97.0
+,98. Ingeniería financiera,98.0
+,99. Ingeniería de alimentos,99.0
+,100. Administración / Gestión administrativa,100.0
+,101. Belleza / Cosmetología,101.0
+,102. Licenciatura Lenguas / Idiomas,102.0
+,103. Trabajo social,103.0
+,104. Odontología,104.0
+,105. Diseño (general),105.0
+,106. Letras / Literatura,106.0
+,107. Turismo y agencias de viajes,107.0
+,108. Ebanistería / Carpintería,108.0
+,109. Fundición metalúrgica / Modelos de fundición,109.0
+,110. Instalaciones de gas domiciliario,110.0
+,111. Asistencia administrativa,111.0
+,112. Ingeniería (general),112.0
+,113. Gestión de producción,113.0
+,114. Metalurgia,114.0
+,115. Diseño de interiores,115.0
+,116. Filología,116.0
+,117. Electricidad industrial,117.0
+,118. Ciencias policiales,118.0
+,119. Operaciones aéreas,119.0
+,120. Administración y negocios,120.0
+,121. Licenciatura en Lengua,121.0
+,122. Formación policial,122.0
+,123. Sociología,123.0
+,124. Fisioterapia,124.0
+,125. Arquitectura,125.0
+,126. Confección textil,126.0
+,127. Formación y administración militar,127.0
+,128. Danza,128.0
+,129. Deporte y gestión deportiva,129.0
+,130. Ciencias de la información,130.0
+,131. Mesa y bar,131.0
+,132. Sistemas y desarrollo de software,132.0
+,133. Impresión digital,133.0
+,134. Juventud y adolescencia,134.0
+,135. Ingeniería agroecológica,135.0
+,136. Administración agropecuaria,136.0
+,137. Medios audiovisuales,137.0
+,138. Bibliotecología,138.0
+,139. Licenciatura en Biología,139.0
+,140. Maestría en educación,140.0
+,141. Administración hotelera,141.0
+,142. Ciencias militares,142.0
+,143. Archivística,143.0
+,144. Estética y cosmetología,144.0
+,145. Licenciatura en Recursos humanos,145.0
+,146. Artes gráficas,146.0
+,147. Entrenamiento deportivo,147.0
+,148. Geología,148.0
+,149. Asesoría comercial,149.0
+,150. Topografía,150.0
+,151. Tecnología ambiental,151.0
+,152. Laboratorio dental,152.0
+,153. Antropología,153.0
+,154. Diseño web,154.0
+,155. Auxiliar administrativo,155.0
+,156. Negocios internacionales,156.0
+,157. Lengua inglesa,157.0
+,158. Terapia respiratoria,158.0
+,159. Desarrollo de software / programación,159.0
+,160. Saneamiento ambiental,160.0
+,161. Encuadernación,161.0
+,162. Criminalística e investigación judicial,162.0
+,163. Turismo y guianza,163.0
+,164. Cine y dirección audiovisual,164.0
+,165. Administración y gestión empresarial,165.0
+,166. Finanzas y seguros,166.0
+,167. Ingeniería terrestre,167.0
+,168. Educación (licenciatura),168.0
+,169. Lengua castellana,169.0
+,170. Administración de obras civiles,170.0
+,171. Educación física y deporte,171.0
+,172. Barismo,172.0
+,173. Inteligencia artificial,173.0
+,174. Producción audiovisual,174.0
+,175. Finanzas y banca,175.0
+,176. Veterinaria (técnico/auxiliar),176.0
+,177. Relaciones internacionales,177.0
+,178. Telecomunicaciones / Teleinformática,178.0
+,179. Mecatrónica,179.0
+,180. Licenciatura en Matemáticas/física,180.0
+,181. Ciencias del deporte y entrenamiento,181.0
+,182. Ingeniería eléctrica,182.0
+,183. Neumática,183.0
+,184. Comunicación gráfica,184.0
+,185. Radiología,185.0
+,186. Ingeniería naval,186.0
+,187. Salud oral (técnico/auxiliar),187.0
+,188. Fotografía,188.0
+,189. Perforación de pozos de petróleo,189.0
+,190. Diseño arquitectónico,190.0
+,191. Lenguas extranjeras,191.0
+,192. Administrativo en salud,192.0
+,193. Gestión de propiedad horizontal,193.0
+,194. Confecciones,194.0
+,195. Técnico electricista,195.0
+,196. Ciencia/Tecnología de alimentos,196.0
+,197. Campo de estudio no especificado,197.0
+,198. Ingeniería (no especifica),198.0
+,199. Gestión/Control de calidad,199.0
+,200. Mecánica de motos,200.0
+,201. Salud ocupacional,201.0
+,202. Lenguas y cultura,202.0
+,203. Criminalística y ciencias forenses,203.0
+,204. Servicio policial,204.0
+,205. Confección y moda,205.0
+,206. Mercadotecnia/Marketing,206.0
+,207. Ilustración,207.0
+,208. Análisis químico,208.0
+,209. Mercadeo y ventas,209.0
+,210. Educación física / Actividad física,210.0
+,211. Ciencias de la educación,211.0
+,212. Soldadura,212.0
+,213. Biotecnología agropecuaria,213.0
+,214. Servicio al cliente,214.0
+,215. Laboratorio clínico,215.0
+,216. Seguridad industrial y ocupacional,216.0
+,217. Ingeniería topográfica,217.0
+,218. Gestión de talento humano,218.0
+,219. Electricidad y electrotecnia,219.0
+,220. Belleza y peluquería,220.0
+,221. Servicios aeroportuarios y atención al pasajero,221.0
+,222. Gestión cultural,222.0
+,223. Educación artística,223.0
+,224. Gestión social,224.0
+,225. Seguridad social (pensiones y cesantías),225.0
+,226. Higiene oral,226.0
+,227. Comercio y ventas,227.0
+,228. Comunicación y periodismo,228.0
+,229. Actividad física y deporte,229.0
+,230. Licenciatura Gestión del riesgo y desastres,230.0
+,231. Artes escénicas,231.0
+,232. Nómina (gestión de salarios),232.0
+,233. Tributación/Administración tributaria,233.0
+,234. Dibujo técnico,234.0
+,235. Aeronáutica (despachador de vuelo),235.0
+,236. Mecánica diésel,236.0
+,237. Ingeniería biomédica,237.0
+,238. Ingeniería geológica,238.0
+,239. Tripulante de cabina / aviación,239.0
+,240. Redes y soporte de computadores,240.0
+,241. Citohistotecnología,241.0
+,242. Educación inclusiva y diversidad,242.0
+,243. Ingeniería metalmecánica,243.0
+,244. Ciencia de la información y documentación,244.0
+,245. Aeronáutica y servicios aeroportuarios,245.0
+,246. Pintura industrial,246.0
+,247. Ciencias básicas de ingeniería,247.0
+,248. Decoración de interiores,248.0
+,249. Sistemas de seguridad,249.0
+,250. Masoterapia,250.0
+,251. Administración policial,251.0
+,252. Ingeniería electroindustrial,252.0
+,253. Panadería,253.0
+,254. Diseño y contenidos digitales,254.0
+,255. Educación ambiental,255.0
+,256. Microfinanzas,256.0
+,257. Mecánica dental,257.0
+,258. Confección industrial,258.0
+,259. Licenciatura en Lengua y literatura (español y lenguas clásicas),259.0
+,260. Seguros y gestión de riesgos,260.0
+,261. Optometría,261.0
+,262. Educación inicial y primera infancia,262.0
+,263. Cuidado del adulto mayor,263.0
+,264. Barbería / peluquería,264.0
+,265. Investigación penal,265.0
+,266. Atención a la primera infancia,266.0
+,267. Gestión pública,267.0
+,268. Gestión ambiental,268.0
+,269. Bioquímica,269.0
+,270. Criminalística / Forense,270.0
+,271. Auxiliar de vuelo / Tripulante de cabina,271.0
+,272. Diseño y análisis (sin especificar),272.0
+,273. Ingeniería de software / Desarrollo de software,273.0
+,274. Artes y diseño,274.0
+,275. Cuidado infantil,275.0
+,276. Criminalística/criminología,276.0
+,277. Corte y confección/modistería,277.0
+,278. Asistencia odontológica,278.0
+,279. Arteterapia,279.0
+,280. Desarrollo de software y aplicaciones,280.0
+,281. Técnico comercial,281.0
+,282. Auxiliar de laboratorio,282.0
+,283. Acuicultura,283.0
+,284. Tratamiento de aguas residuales y saneamiento,284.0
+,285. Sistemas integrados de gestión,285.0
+,286. Licenciatura en Ciencias naturales,286.0
+,287. Educación básica,287.0
+,288. Administración y gerencia,288.0
+,289. Dermatología,289.0
+,290. Área dental,290.0
+,291. Ingeniería de producción,291.0
+,292. Idiomas - Inglés,292.0
+,293. Finanzas / administración financiera,293.0
+,294. Ingeniería de gas,294.0
+,295. Nutrición,295.0
+,296. Tecnología automotriz,296.0
+,297. Ingenierías (no informáticas),297.0
+,298. Aviación y pilotaje,298.0
+,299. Alimentos: calidad y tecnología,299.0
+,300. Diseño multimedia,300.0
+,301. Atención a adicciones,301.0
+,302. Lingüística,302.0
+,993. No especifica,993.0
+A7_3,1. Sí,1.0
+,2. No,2.0
+A8_1,,
+A8_2,1. Sí,1.0
+,2. No,2.0
+A8_2_1_1 a A8_2_1_OTRO,1. Gato,1.0
+,2. Perro,2.0
+,3. Pájaro,3.0
+,5. Pez,5.0
+,6. Conejo,6.0
+,7. Gallo,7.0
+,8. Hamster,8.0
+,9. Pato,9.0
+,11. Cuy,11.0
+,12. Tortuga,12.0
+,13. Caracol,13.0
+,14. Pollo/Gallina,14.0
+,15. Cerdo,15.0
+,16. Ratón,16.0
+,17. Vaca,17.0
+,18. Iguana,18.0
+,"90. Otros (Ninguno, No Recuerda, No Sabe, No Responde, Cualquiera, Todos, No Aplica, Ningún Otro, Nada)",90.0
+A9_1_A,1. Colombia,1.0
+,2. Venezuela,2.0
+,3. Panama,3.0
+,4. Cuba,4.0
+,5. Argentina,5.0
+,6. Ecuador,6.0
+,7. Curasao,7.0
+,8. Bolivia,8.0
+,9. Peru,9.0
+,10. México,10.0
+,11. Estados Unidos,11.0
+,12. Costa Rica,12.0
+,13. Francia,13.0
+,93. No responde,93.0
+A9_1_B,1. Aberlaez,1.0
+,2. Acacias Meta,2.0
+,3. Acarigua,3.0
+,4. Acevedo,4.0
+,5. Achi Bolivar,5.0
+,6. Aguachica Cesar,6.0
+,7. Agustin Codazzi Cesar,7.0
+,8. Alban Cundinamarca,8.0
+,9. Albaña Santander,9.0
+,10. Alcabala,10.0
+,11. Algeciras Huila,11.0
+,12. Alpujarra Tolima,12.0
+,13. Amazonas,13.0
+,14. Ambalema Tolima,14.0
+,15. Anaco,15.0
+,16. Andiategui Tolima,16.0
+,17. Anolaima Cundinamarca,17.0
+,18. Antioquia,18.0
+,19. Antioquia Pueblo Rico,19.0
+,20. Anzoátegui Colombia,20.0
+,21. Anzoátegui Venezuela,21.0
+,22. Apulo,22.0
+,23. Apure,23.0
+,24. Aracataca Magdalena,24.0
+,25. Aragua,25.0
+,26. Arauca,26.0
+,27. Arboledas Norte De Santander,27.0
+,28. Arboletes Antioquia,28.0
+,29. Arcauco Boyaca,29.0
+,30. Arequipa,30.0
+,31. Argelia Cauca,31.0
+,32. Argelia Valle,32.0
+,33. Ariquita Tolima,33.0
+,34. Arjona Bolivar,34.0
+,35. Armenia Quindío,35.0
+,36. Armero,36.0
+,37. Armero Guayabal,37.0
+,38. Atlántico,38.0
+,39. Bagre,39.0
+,40. Banco Magdalena,40.0
+,41. Baranoa Atlántico,41.0
+,42. Barata Huila,42.0
+,43. Barbosa Santander,43.0
+,44. Barcelona Venezuela,44.0
+,45. Barinas Colombia,45.0
+,46. Barquesimeto Estado Lara,46.0
+,47. Barrancabermeja Santander,47.0
+,48. Barranquilla,48.0
+,49. Belen,49.0
+,50. Belen Boyaca,50.0
+,51. Belen De Los Arraquies Caqueta,51.0
+,52. Belén Nariño,52.0
+,53. Bello Antioquia,53.0
+,54. Beltran,54.0
+,55. Biota,55.0
+,56. Bituima Cundinamarca,56.0
+,57. Bogotá,57.0
+,58. Bojaca,58.0
+,59. Bolivar Santander,59.0
+,60. Bolivar Trujillo,60.0
+,61. Bosconia,61.0
+,62. Boyacá,62.0
+,63. Boyaca Sachica,63.0
+,64. Boyacá Samaca,64.0
+,65. Boyaca Socota,65.0
+,66. Boyaca Tasco,66.0
+,67. Boyaca Venta Quemada,67.0
+,68. Briseño,68.0
+,69. Bucaramanga,69.0
+,70. Buenaventura,70.0
+,71. Buenavista Boyaca,71.0
+,72. Bueno,72.0
+,73. Buenos Aires Cauca,73.0
+,74. Buga Valle Del Cauca,74.0
+,75. Busbanza Boyacá,75.0
+,76. Cabimas,76.0
+,77. Cachipay Cundinamarca,77.0
+,78. Caicedonia,78.0
+,79. Cairo Valle,79.0
+,80. Cajamarca Tolima,80.0
+,81. Cajica Cundinamarca,81.0
+,82. Calabozo,82.0
+,83. Calarca Quindio,83.0
+,84. Caldas Boyacá,84.0
+,85. Caldas Manizales,85.0
+,86. Cali Valle Del Cauca,86.0
+,87. Camatagua,87.0
+,88. Cambio Cuandianmarca,88.0
+,89. Camiba,89.0
+,"90. Canalete, Córdoba",90.0
+,91. Candelaria Magdalena,91.0
+,92. Caparrapi,92.0
+,93. Caquetá,93.0
+,94. Caqueta San José Del Fragua,94.0
+,95. Caqueza Cundinamarca,95.0
+,96. Carabobo,96.0
+,97. Caracas,97.0
+,99. Caracolito Antioquia,99.0
+,100. Carmen,100.0
+,101. Carmen De Apicala,101.0
+,102. Carmen De Bolivar,102.0
+,103. Carmen De Carupa Boyaca,103.0
+,104. Caroni,104.0
+,105. Cartagena Bolivar,105.0
+,106. Cartago Valle Del Cauca,106.0
+,107. Casabianca Tolima,107.0
+,108. Cauca,108.0
+,109. Caucasia,109.0
+,110. Cayaima Tolima,110.0
+,111. Celes Santander,111.0
+,112. Cerete,112.0
+,113. Cerinza Boyaca,113.0
+,114. Cerro De Las Flores,114.0
+,115. Cerro De San Antonio,115.0
+,116. César,116.0
+,117. Chaguani Cundinamarca,117.0
+,118. Chaparral Tolima,118.0
+,119. Chaqueta,119.0
+,120. Charala Santander,120.0
+,121. Charco Nariño,121.0
+,122. Charla Santander,122.0
+,123. Chia Cundinamarca,123.0
+,124. Chimichagua Cesar,124.0
+,125. Chinacota Santandr,125.0
+,126. Chinauta,126.0
+,127. Chinavita,127.0
+,128. Chinchina,128.0
+,129. Chipaque Cundinamarca,129.0
+,130. Chipata,130.0
+,131. Chiquinquirá Boyaca,131.0
+,132. Chiriguaná Cesar,132.0
+,133. Chisca Boyaca,133.0
+,134. Chita Boyaca,134.0
+,135. Chitaraque,135.0
+,136. Choachi,136.0
+,137. Chocó,137.0
+,138. Chonconta Cundinamarca,138.0
+,139. Chulavita,139.0
+,140. Ciénaga,140.0
+,141. Cimitarra,141.0
+,142. Circacia,142.0
+,143. Claxcala,143.0
+,144. Cobeñas,144.0
+,145. Cocuy Boyaca,145.0
+,146. Coello Tolima,146.0
+,147. Cojedes,147.0
+,148. Colegio Cundinamarca,148.0
+,149. Colombia,149.0
+,150. Colonso Tolima,150.0
+,151. Combita Boyacá,151.0
+,152. Coper Boyacá,152.0
+,153. Córdoba,153.0
+,154. Cordoba Montelibano,154.0
+,"155. Cordoba, Chima",155.0
+,156. Coro,156.0
+,157. Costa,157.0
+,158. Cota Cundinamarca,158.0
+,159. Covarachia,159.0
+,160. Cuba,160.0
+,161. Cubara Boyaca,161.0
+,162. Cucunoba,162.0
+,163. Cucuta Norte De Santander,163.0
+,164. Cumaná Sucre,164.0
+,165. Cumbal Nariño,165.0
+,166. Cunday Tolima,166.0
+,167. Cundinamarca,167.0
+,168. Cundinamarca  Tibirita,168.0
+,169. Cundinamarca Viani,169.0
+,170. Cundinamarca Guacheta,170.0
+,171. Cundinamarca Pacho,171.0
+,172. Dan Antonio,172.0
+,173. David,173.0
+,174. Dolores Tolima,174.0
+,175. Doncellocaqueta,175.0
+,176. Dos Quebradas  Pereira,176.0
+,177. Duitama Boyacá,177.0
+,178. El Caldas,178.0
+,179. El Carmen Devirogal Antioquia,179.0
+,180. El Darien Valle,180.0
+,181. El Peñón Cundinamarca,181.0
+,182. Encino,182.0
+,183. Ensenada,183.0
+,184. Envigado,184.0
+,185. Espinal Tolima,185.0
+,186. Espino Boyaca,186.0
+,187. Estado Anzuate,187.0
+,188. Estado Bolivar,188.0
+,189. Estado Farcon Distrito Silva,189.0
+,190. Estado Lara,190.0
+,191. Estado Merida,191.0
+,192. Estado Nueva Sparta,192.0
+,193. Estado Portuguesa,193.0
+,194. Estado Sucre,194.0
+,195. Estado Táchira,195.0
+,196. Estado Trujillo,196.0
+,197. Facatativa,197.0
+,198. Falcón,198.0
+,199. Firabitoba Boyacá,199.0
+,200. Filadelfia Caldas,200.0
+,201. Florencia Caqueta,201.0
+,202. Florian,202.0
+,203. Florida Blanca Santander,203.0
+,204. Fómeque,204.0
+,205. Fonseca Guajira,205.0
+,206. Formosa,206.0
+,207. Fortul Arauca,207.0
+,208. Francisco Pizarro Nariño,208.0
+,209. Fresno Tolima,209.0
+,210. Fundacion Magdalena,210.0
+,211. Funza Cundinamarca,211.0
+,212. Fusagasugá Cundinamarca,212.0
+,213. Gachala Cundinamarca,213.0
+,214. Gachancipa,214.0
+,215. Gacheta Cundinamarca,215.0
+,216. Gambita,216.0
+,217. Garagoa Boyacá,217.0
+,218. Garzon Huila,218.0
+,219. Gigante Huila,219.0
+,220. Ginebra Valle,220.0
+,221. Girardot,221.0
+,222. Gloria Cesar,222.0
+,223. Gramalote Norte De Santander,223.0
+,224. Granada,224.0
+,225. Granada Cundinamarca,225.0
+,226. Granada Meta,226.0
+,227. Guacamayas Boyacá,227.0
+,228. Guacheta,228.0
+,229. Guadalupe Santander,229.0
+,230. Guaduas Cundinamarca,230.0
+,231. Guajira,231.0
+,"232. Guamal, Magdalena",232.0
+,233. Guamo Tolima,233.0
+,234. Guanare,234.0
+,235. Guapi Cauca,235.0
+,236. Guarico Norte de Santander,236.0
+,237. Guasca Cundinamarca,237.0
+,238. Guateque,238.0
+,239. Guavata Santander,239.0
+,240. Guaya Boyaca,240.0
+,241. Guayabal,241.0
+,242. Guayaquil,242.0
+,243. Guayata,243.0
+,244. Guepsa,244.0
+,245. Guica,245.0
+,246. Guicán,246.0
+,247. Gutiérrez,247.0
+,248. Hato Santander,248.0
+,249. Herveo,249.0
+,250. Hobo Huila,250.0
+,251. Honda Tolima,251.0
+,252. Huila,252.0
+,253. Ibague Tolima,253.0
+,254. Icononzo Tolima,254.0
+,255. Ipiales,255.0
+,256. Irá A Antioquia,256.0
+,257. Isa Boyaca,257.0
+,258. Ivacui Cundinamarca,258.0
+,259. Jerico Boyacá,259.0
+,260. Jerusalen Cundinamarca,260.0
+,261. Jesús Maria Santander.,261.0
+,262. José Angel La Más,262.0
+,263. Junin,263.0
+,264. Karola Estado Lara,264.0
+,265. La Aurora Tolima,265.0
+,266. La Belleza Santander,266.0
+,267. La Calera Cundinamarca,267.0
+,268. La Dorada Caldas,268.0
+,269. La Gloria Cesar,269.0
+,270. La Granja Santander,270.0
+,271. La Guaira,271.0
+,272. La Habana,272.0
+,273. La Mesa Cundinamarca,273.0
+,274. La Palma Cundinamarca,274.0
+,275. La Paz Cesar,275.0
+,276. La Paz Santander,276.0
+,277. La Peña Cundinamarca,277.0
+,278. La Plata Huila,278.0
+,279. La Unión Sucre,279.0
+,280. La Uvita Boyaca,280.0
+,281. La Vega,281.0
+,282. La Victoria,282.0
+,283. La Victoria Aragua,283.0
+,284. La Victoria Valle,284.0
+,285. Lagunilla,285.0
+,286. Landazuri,286.0
+,287. Lara,287.0
+,288. Las Aguas Cesar,288.0
+,289. Lerida Tolima,289.0
+,290. Leticia,290.0
+,291. Líbano Tolima,291.0
+,292. Lima,292.0
+,293. Lorica,293.0
+,294. Macheta Cundinamarca,294.0
+,295. Madrid Cundinamarca,295.0
+,296. Magangué Bolívar,296.0
+,297. Magdalena,297.0
+,298. Maicao Guajira,298.0
+,299. Majagual Sucre,299.0
+,300. Malaga Santander,300.0
+,301. Malambo,301.0
+,302. Maní Casanare,302.0
+,303. Manizales Caldas,303.0
+,304. Manta,304.0
+,305. Manzanares Caldas,305.0
+,306. Mapiripan,306.0
+,307. Maracaibo Estado Zuria,307.0
+,308. Maracay Estado Aragua,308.0
+,309. Marangue Bolivar,309.0
+,310. Margarita,310.0
+,311. Maria La Baja Bolivar,311.0
+,312. Mariana Bolivar,312.0
+,313. Marinilla,313.0
+,314. Maripi Boyaca,314.0
+,316. Mariquita,316.0
+,317. Maturin,317.0
+,318. Mecitas Del. Colegio Cundinamarca,318.0
+,319. Medellin,319.0
+,320. Medina Cundinamarca,320.0
+,321. Melgar Tolima,321.0
+,322. Menegrande,322.0
+,323. Mérida,323.0
+,324. Mesetas Meta,324.0
+,325. Mesitas Del Colegio Cundinamarca,325.0
+,326. Meta,326.0
+,327. Miraflores,327.0
+,328. Miraflores Boyacá,328.0
+,329. Miranda Cauca,329.0
+,330. Mogotes,330.0
+,331. Mompox,331.0
+,332. Monagas,332.0
+,333. Moniquira Boyaca,333.0
+,334. Montenegro Quindío,334.0
+,335. Monteria Cordoba,335.0
+,336. Morales Bolívar,336.0
+,337. Mosquera,337.0
+,338. Motatan,338.0
+,339. Mumil,339.0
+,340. Muzo Boyaca,340.0
+,341. Naipe Huila,341.0
+,342. Nariño,342.0
+,343. Nariño Cundinamarca,343.0
+,344. Natagaima Tolima,344.0
+,345. Negocio Antioquia,345.0
+,346. Neira Caldas,346.0
+,347. Neiva Huila,347.0
+,348. Nilo Cundinamarca,348.0
+,349. Niquira Huila,349.0
+,350. Nobsa,350.0
+,351. Nogy,351.0
+,352. Norcacia Caldas,352.0
+,353. Norte De Santander,353.0
+,354. Nueva Esparta Venezuela,354.0
+,355. Nueva York,355.0
+,356. Nuevo Colon,356.0
+,357. Obarachia,357.0
+,358. Ocaña/Norte De Santander,358.0
+,359. Oiba Santander,359.0
+,360. Olaya Herrera Nariño,360.0
+,361. Ortega Tolima,361.0
+,362. Otanche,362.0
+,363. Pachavita Boyaca,363.0
+,364. Pacho Cundinamarca,364.0
+,365. Paez Boyaca,365.0
+,366. Paime Cundinamarca,366.0
+,367. Paiñitas Cesar,367.0
+,368. Paipa Boyaca,368.0
+,369. Palermo Huila,369.0
+,370. Palmira Valle,370.0
+,371. Pamplona,371.0
+,372. Pasquilla,372.0
+,373. Pasto Nariño,373.0
+,374. Pauna,374.0
+,375. Paz Del Rio Boyaca ,375.0
+,376. Pensilvania Caldas,376.0
+,377. Peña,377.0
+,378. Peñon,378.0
+,379. Pereira,379.0
+,380. Pesca Boyacá,380.0
+,381. Piedecuesta Santander,381.0
+,382. Pinillos Bolivar,382.0
+,383. Piñon Magdalena,383.0
+,384. Piquele,384.0
+,385. Pitalito Huila,385.0
+,386. Planadas Tolima,386.0
+,387. Planeta Rica Cordoba,387.0
+,388. Plato Magdalena,388.0
+,389. Popayán Cauca,389.0
+,390. Por La Mar,390.0
+,391. Portuguesa,391.0
+,392. Prado Tolima,392.0
+,393. Pueblo Nuevo Córdoba,393.0
+,394. Pueblo Viejo,394.0
+,395. Puente Nacional Santander,395.0
+,396. Puerto Asís,396.0
+,397. Puerto Berrio,397.0
+,398. Puerto Boyacá,398.0
+,399. Puerto Cabello,399.0
+,400. Puerto Colombia,400.0
+,401. Puerto De La Cruz,401.0
+,402. Puerto López Meta,402.0
+,403. Puerto Rico Caqueta,403.0
+,404. Puerto Salgar Cundinamarca,404.0
+,405. Puerto Valencia Cauca,405.0
+,406. Puesto Concordia,406.0
+,407. Cumaral Meta,407.0
+,408. Punto Fijo Estado Falcon,408.0
+,409. Purificación Tolima,409.0
+,410. Putumayo,410.0
+,411. Quebrada Negra Cundinamarca,411.0
+,412. Quibdo Choco,412.0
+,413. Quimbaya Quindio,413.0
+,414. Quinchia,414.0
+,415. Quindío,415.0
+,416. Quipile Cundinamarca,416.0
+,417. Quito,417.0
+,418. Ramiriqui,418.0
+,419. Raquira Boyaca,419.0
+,420. Repelon,420.0
+,421. Restrepo,421.0
+,422. Ricaurte,422.0
+,423. Rio Blanco Tolima,423.0
+,424. Rio Viejo  Sur De Bolívar,424.0
+,425. Riohacha Guajira,425.0
+,426. Rionegro,426.0
+,427. Risaralda Caldas,427.0
+,428. Rondón/ Boyacá,428.0
+,429. Rubio Junin,429.0
+,430. Sabana Larga Atlántico,430.0
+,431. Sabaneta,431.0
+,432. Saboya,432.0
+,433. Sahagun Cordoba,433.0
+,434. Saldaña Tolima,434.0
+,435. Samaná Caldas,435.0
+,436. Samora,436.0
+,437. San Andres,437.0
+,438. San Antonio De Tena Cundinamarca,438.0
+,439. San Antonio Tolima,439.0
+,440. San Bernardo Cundinamarca,440.0
+,441. San Cristóbal,441.0
+,442. San Felipe,442.0
+,443. San Felix,443.0
+,444. San Francisco,444.0
+,445. San Gil,445.0
+,446. San José Del Guaviare,446.0
+,447. San Juan,447.0
+,448. San Juan De Betulia Sucre,448.0
+,449. San Juan De Rio Seco Cundinamarca,449.0
+,450. San Juan Del Cesar,450.0
+,451. San Juan Nepomuceno Bolivar,451.0
+,452. San Luis Tolima,452.0
+,453. San Marcos,453.0
+,454. San Marcos Sucre,454.0
+,455. San Martin,455.0
+,456. San Martín Bolívar,456.0
+,457. San Martín/ Meta,457.0
+,458. San Mateo,458.0
+,459. San Miguel Antioquia,459.0
+,460. San Pedro Sucre,460.0
+,"461. San Pedro, Nariño",461.0
+,462. Santa Ana Boyacá,462.0
+,463. Santa Barbara Angioquia,463.0
+,464. Santa Cruz. De La Sierra,464.0
+,465. Santa Fe De Antioquia,465.0
+,466. Santa Helena Santander,466.0
+,467. Santa Leticia Cauca,467.0
+,468. Santa Maria Boyacá,468.0
+,469. Santa Marta Magdalena,469.0
+,470. Santa Rosa,470.0
+,471. Santa Rosa De Iterbo Boyaca,471.0
+,472. Santa Rosa De Viterbo,472.0
+,473. Santa Rosa Del Sur Bolívar,473.0
+,474. Santa Sofía Boyaca,474.0
+,475. Santana Boyacá,475.0
+,476. Santander,476.0
+,477. Santander Chalara,477.0
+,478. Santander Del Sur,478.0
+,479. Santander El Guacamayo,479.0
+,480. Santander San Vicente De Chucury,480.0
+,481. Santander Socorro,481.0
+,482. Santarosa Bolívar,482.0
+,483. Santuario Antioquia,483.0
+,484. Saravena Arauca,484.0
+,485. Sasaima Cundinamarca,485.0
+,486. Sativanorte Boyaca,486.0
+,487. Sevilla Valle,487.0
+,488. Sibate,488.0
+,489. Sienaga Magdalena,489.0
+,490. Silvania,490.0
+,491. Simijaca Cundinamarca,491.0
+,492. Sincelejo,492.0
+,493. Soacha Cundinamarca,493.0
+,494. Socha,494.0
+,495. Socota Boyaca,495.0
+,496. Sogamoso Boyaca,496.0
+,497. Soledad,497.0
+,498. Somondoco Boyaca,498.0
+,499. Sonson,499.0
+,500. Sopo,500.0
+,501. Sotaquira,501.0
+,502. Subachoque,502.0
+,503. Sucre,503.0
+,504. Sucre Santander,504.0
+,505. Suesca Cundinamarca,505.0
+,506. Supata Cundinamarca,506.0
+,507. Susa Cundinamarca,507.0
+,508. Tabio,508.0
+,509. Tacaima,509.0
+,510. Tachira,510.0
+,511. Talaigua Nuevo Bolivar,511.0
+,512. Tambo Nariño,512.0
+,513. Tame Arauca,513.0
+,514. Taraza,514.0
+,515. Targi,515.0
+,516. Tello,516.0
+,517. Tenjo Cundinamarca,517.0
+,518. Tenza Boyaca,518.0
+,519. Tibacuy Cundinamarca,519.0
+,520. Tibana Boyaca,520.0
+,521. Tibirita,521.0
+,522. Tibu Norte Santander,522.0
+,523. Tierra Alta Córdoba,523.0
+,524. Timbio Cauca,524.0
+,525. Tivirita,525.0
+,526. Tocaima Cundinamarca,526.0
+,527. Tocancipa,527.0
+,528. Togui Boyacá,528.0
+,529. Tolima,529.0
+,530. Tolima El Bosque,530.0
+,531. Tolu Sucre,531.0
+,532. Topaipi Cundinamarca,532.0
+,533. Toro Valle Del Cauca,533.0
+,534. Toyaima,534.0
+,535. Trinidad Casanare,535.0
+,536. Trujillo,536.0
+,537. Tucacas,537.0
+,538. Tucupido,538.0
+,539. Tuluá Valle Del Cauca,539.0
+,540. Tumaco Nariño,540.0
+,541. Tunja Boyacá,541.0
+,542. Tuquerres,542.0
+,543. Turmeque Boyaca,543.0
+,544. Ubacheta,544.0
+,545. Ubala,545.0
+,546. Ubaque,546.0
+,547. Ubaté Cundinamarca,547.0
+,548. Umbita Boyaca,548.0
+,549. Unda,549.0
+,550. Unee,550.0
+,551. Uraba Antioquia,551.0
+,552. Uramita Antioquia,552.0
+,553. Uribia Guajira,553.0
+,554. Urrao,554.0
+,555. Uvala,555.0
+,556. Valencia,556.0
+,557. Valencia Carabobo,557.0
+,558. Valencia Córdoba,558.0
+,559. Valera,559.0
+,560. Valinas,560.0
+,561. Valle,561.0
+,562. Valle De La Pascua,562.0
+,563. Valle De San Juan Toima,563.0
+,564. Valle De Urrao,564.0
+,565. Valle Del Cali,565.0
+,566. Valle Del Cauca,566.0
+,567. Valle Santander,567.0
+,568. Valledupar Cesar,568.0
+,569. Valles De La Paz,569.0
+,570. Vaupez Mitu,570.0
+,571. Velarcazar,571.0
+,572. Velez Santander,572.0
+,573. Venecia Cundinamarca,573.0
+,574. Venezuela,574.0
+,575. Venta Quemada,575.0
+,576. Vergara Cundinamarca,576.0
+,577. Versalles,577.0
+,578. Viani Cundinamarca,578.0
+,579. Vichada,579.0
+,580. Villa De Leyva Boyaca,580.0
+,581. Villa Del Rosario Santander,581.0
+,582. Villa Pinzón Cundinamarca,582.0
+,583. Villa Rica Tolima,583.0
+,584. Villa Vieja El Huila,584.0
+,585. Villanueva,585.0
+,586. Villanueva Casanare,586.0
+,587. Villarica Tolima,587.0
+,588. Villavicencio Meta,588.0
+,589. Villeta Cundinamarca,589.0
+,590. Viota,590.0
+,591. Virginia Risaralda,591.0
+,592. Yacopi Cundinamarca,592.0
+,593. Yaracuy San Felipe,593.0
+,594. Yopal Casanare,594.0
+,595. Zambrano Bolivar,595.0
+,596. Zapayan Magdalena,596.0
+,597. Zetaquira Boyaca,597.0
+,598. Zipaquira,598.0
+,599. El Zulia Norte de Santander,599.0
+,600. Wilches Cundinamarca,600.0
+,601. Zopota Boyaca,601.0
+,602. Alvarado,602.0
+,603. Barinas Venezuela,603.0
+,604. Bayonne,604.0
+,605. Caba,605.0
+,606. Cabrera,606.0
+,607. Cache,607.0
+,608. Campo hermoso,608.0
+,609. Carmen Norte de Santander,609.0
+,610. Cienaga Boyaca,610.0
+,611. Cienaga Cordoba,611.0
+,612. Chinu Cordoba,612.0
+,613. Cogua Cundinamarca,613.0
+,614. Concordia magdalena,614.0
+,615. Estado Zulia,615.0
+,616. Estado de Guarico,616.0
+,617. Guasdualito,617.0
+,618. Guavio Tolima,618.0
+,619. Isnos Huila,619.0
+,620. Las Vegas Estados unidos,620.0
+,621. Leiva Nariño,621.0
+,622. Mendoza,622.0
+,623. Merida Venezuela,623.0
+,624. Las Mesitas Venezuela,624.0
+,625. Estado Miranda Venezuela,625.0
+,626. Nemocon,626.0
+,627. La Esparta-Marinilla,627.0
+,628. París,628.0
+,629. Playa Rica Meta,629.0
+,630. Puerto del rio,630.0
+,631. Sacota Boyaca,631.0
+,632. Sabaneta Venezuela,632.0
+,633. San Agustín Huila,633.0
+,634. San Carlos Venezuela,634.0
+,635. San José Costa Rica,635.0
+,636. San Jose de los Morros Venezuela,636.0
+,637. San pelayo cordoba,637.0
+,638. San Casimiro Venezuela,638.0
+,639. Saravena Casanare,639.0
+,640. Sutatenza,640.0
+,641. Tachira San Cristobal,641.0
+,642. Tota Boyaca,642.0
+,643. Venadillo Tolima,643.0
+,644. Zipacon,644.0
+,645. Zapatoca Santander,645.0
+,646. Barquisimeto,646.0
+,647.  Cumaná,647.0
+,648.  Mérida,648.0
+,649.  Ciudad Bolívar,649.0
+,650.  La Asunción,650.0
+,651.  Guanare,651.0
+,652.  Coro,652.0
+,653.  Trujillo,653.0
+,654.  Barquisimeto,654.0
+,655.  Barquisimeto,655.0
+,656.  Cumaná,656.0
+,657.  Ciudad Bolívar,657.0
+,658.  Ciudad Bolívar,658.0
+,659.  San Cristóbal,659.0
+,660.  Cumaná,660.0
+,661.  Barcelona,661.0
+,662.  San Cristóbal,662.0
+,663.  Maracaibo,663.0
+,664.  Maracaibo,664.0
+,665.  San Juan de los Morros,665.0
+,666.  Ciudad Bolívar,666.0
+,667.  Barquisimeto,667.0
+,993. No informa,993.0
+P1,1. Sí,1.0
+,2. No,2.0
+P2_A_1 a P2_F_3,1. Sí y viven con usted,1.0
+,"2. Sí, pero no viven con usted",2.0
+,3. No tiene dependientes de este segmento,3.0
+P3,1. Sí,1.0
+,2. No,2.0
+P3_1,,
+P4,1. Sí,1.0
+,2. No,2.0
+,3. No tiene pareja,3.0
+P5_A,1. SI,1.0
+,2. NO,2.0
+P5_1_A_D,,
+P5_1_A_H,,
+P5_B,1. SI,1.0
+,2. NO,2.0
+P5_1_B_D,,
+P5_1_B_H,,
+P5_C,1. SI,1.0
+,2. NO,2.0
+P5_1_C_D,,
+P5_1_C_H,,
+P5_D,1. SI,1.0
+,2. NO,2.0
+P5_1_D_D,,
+P5_1_D_H,,
+P5_E,1. SI,1.0
+,2. NO,2.0
+P5_1_E_D,,
+P5_1_E_H,,
+P5_F,1. SI,1.0
+,2. NO,2.0
+P5_1_F_D,,
+P5_1_F_H,,
+P5_G,1. SI,1.0
+,2. NO,2.0
+P5_1_G_D,,
+P5_1_G_H,,
+P5_H,1. SI,1.0
+,2. NO,2.0
+P5_1_H_D,,
+P5_1_H_H,,
+P5_I,1. SI,1.0
+,2. NO,2.0
+P5_1_I_D,,
+P5_1_I_H,,
+P5_J,1. SI,1.0
+,2. NO,2.0
+P5_1_J_D,,
+P5_1_J_H,,
+P5_K,1. SI,1.0
+,2. NO,2.0
+P5_1_K_D,,
+P5_1_K_H,,
+P6,1. Hace más de lo que le corresponde,1.0
+,2. Hace menos de lo que le corresponde,2.0
+,3. Hace lo que le corresponde,3.0
+P7_A a P7_B,1. SI,1.0
+,2. NO,2.0
+P9,"1. Presidente, Gerente, director general, CEO",1.0
+,"2. Vicepresidente, Subgerente",2.0
+,3. Jefe o Coordinador de área,3.0
+,4. Profesional o Nivel técnico,4.0
+,"5. Operario, Obrero",5.0
+P10,1. Sí,1.0
+,2. No,2.0
+P10_1,1. Sí,1.0
+,2. No,2.0
+,3. No tengo labores de cuidado en el hogar que ocupen mucho tiempo,3.0
+P11,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+,6,6.0
+,7,7.0
+,8,8.0
+,9,9.0
+,10,10.0
+P12_1 a P12_OTRO,"1. A través de amigos, familiares u otro tipo de referencia personal",1.0
+,"2. A través de convocatorias, concursos o publicación de vacantes (empresas, entidades públicas, etc.)",2.0
+,"3. A través de agencias de empleo públicas o privadas (como el Servicio Público de Empleo, cajas de compensación, etc.)",3.0
+,4. Por contacto directo con el empleador o visitas a empresas,4.0
+,"5. A través de plataformas digitales o páginas web de búsqueda de empleo (ej.: Computrabajo, Elempleo, LinkedIn, etc.)",5.0
+,"6. A través de redes sociales (ej.: Facebook, WhatsApp, grupos laborales, etc.)",6.0
+,7. A través de ferias o eventos de empleo,7.0
+,"8. A través de una institución educativa o de formación (universidad, SENA, etc.)",8.0
+,9. A través de sindicatos o gremios,9.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P14_A a P14_D,1. SI,1.0
+,2. NO,2.0
+P15,1. Da un valor que usted considera justo para sus calificaciones y experiencia,1.0
+,2. Da un valor un poco más alto que el que considera justo para sus calificaciones y experiencia,2.0
+,3. Da un valor mucho más alto que el que considera justo para sus calificaciones y experiencia,3.0
+,4. Da el valor mínimo para aceptar la oferta,4.0
+P16 a P16_OTRO,1. En la empresa existe (o existía) una escala salarial fija o tabla establecida por cargo,1.0
+,2. Dijeron el monto del salario sin posibilidad de negociación,2.0
+,3. Negocié el salario directamente con la empresa o empleador,3.0
+,4. Por contacto directo con el empleador o visitas a empresas,4.0
+,6. Trabajo como independiente,6.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P17_1 a P17_9,1. El horario o flexibilidad en la jornada,1.0
+,"2. El lugar de trabajo (teletrabajo, trabajo híbrido, sede)",2.0
+,3. El monto del salario,3.0
+,4. Los días de descanso o permisos,4.0
+,5. El acceso a planes de salud o beneficios extralegales,5.0
+,"6. Las comisiones, bonificaciones u otros incentivos",6.0
+,7. El tipo de contrato o su duración,7.0
+,"8. Condiciones para compatibilizar el trabajo con responsabilidades de cuidado (por ejemplo, trabajo remoto por hijos, horarios especiales)",8.0
+,"9. No negocié nada, las condiciones ya venían definidas",9.0
+P20,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P21,"1. Si, y participo frecuentemente",1.0
+,2. Sí y participo ocasionalmente,2.0
+,"3. Sí, pero casi nunca participo",3.0
+,"4. No, pero me interesaría participar",4.0
+,"5. No, porque no son de mi interés",5.0
+,"6. No, porque no conozco estos espacios",6.0
+P23,"1. Si conozco, pero no he participado",1.0
+,2. Si conozco y he participado,2.0
+,"3. No conozco, pero me interesaría participar",3.0
+,4. No son de mi interés,4.0
+P24,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P25,Sí,1.0
+,No,2.0
+P26_A a P26_E,1. Poco frecuente,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5. Muy frecuente,5.0
+,90. No lo usa,90.0
+P27,"1. Sí, actualmente cuento con un reporte activo",1.0
+,"2. Sí, pero ya saldé la deuda",2.0
+,3. No he tenido reportes negativos,3.0
+,4. No tengo conocimiento,4.0
+P28,1. Sí,1.0
+,2. No,2.0
+P29,1. No me han negado ningún crédito que he pedido,1.0
+,"2. Sí, pero no sé por qué",2.0
+,"3. Sí, por estar reportado en centrales de riesgo",3.0
+,"4. Sí, por falta de historial crediticio",4.0
+,"5. Sí, por falta de codeudores",5.0
+P30_1 a P30_OTRO,1. Familiares,1.0
+,2. Amigos,2.0
+,3. Entidades bancarias,3.0
+,"4. Cooperativas, fondos de empleados, asociaciones u otras del sector solidario",4.0
+,5. Prestamistas o cuenta gotas.,5.0
+,"6. Empresas de servicios públicos a través de la factura (como VANTI, ENEL(CODENSA)",6.0
+,8. Crédito de almacenes de cadena,8.0
+,9. Icetex,9.0
+,"10. Créditos digitales como ADDI, Sistecrédito",10.0
+,12. Para remodelación del hogar,12.0
+,13. Para realizar viajes,13.0
+,14. Para imprevistos,14.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P31_1 a P31_OTRO,"1. Para pagar estudios propios, de familiares o personas cercanas",1.0
+,2. Para la compra de vivienda (crédito hipotecario),2.0
+,3. Para la compra de vehículo o motocicleta,3.0
+,"4. Para la compra de electrodomésticos o tecnología (nevera, lavadora, televisor, celular, computador, etc.)",4.0
+,"5. Para la compra de ropa, calzado o accesorio",5.0
+,6. Para pagar deudas anteriores o unificar créditos (consolidación de deudas),6.0
+,7. Para gastos médicos o tratamientos de salud,7.0
+,"8. Para cubrir gastos del hogar (mercado, servicios, arriendo, etc.)",8.0
+,9. Para ayudar económicamente a familiares o amigos (incluye prestarles dinero),9.0
+,10. Para emprender o invertir en un negocio propio,10.0
+,12. Para remodelación del hogar,12.0
+,"13. Para recreación, viajes o vacaciones",13.0
+,14. Para imprevistos,14.0
+,15. Para libre inversión,15.0
+,16. Para estudios,16.0
+,17. Para la siembra,17.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P32,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P33_A a P33_R,1. Poco frecuente,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5. Muy frecuente,5.0
+,90. No la uso o no la conozco,90.0
+P34_A a P34_R,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P35_A a P35_AZ,1. Hombres,1.0
+,2. Mujeres,2.0
+,3. Ambos por igual,3.0
+P36 a P39,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P40,1. Sí,1.0
+,2. No,2.0
+P41_1 a P41_OTRO,1. Porque no creo que lo necesite,1.0
+,2. Porque no sé cómo buscar ayuda,2.0
+,3. Porque no tengo tiempo,3.0
+,4. Porque no creo que sirva,4.0
+,5. Porque me da pena,5.0
+,6. Porque me da miedo,6.0
+,7. No tengo dinero para eso,7.0
+,11. No he encontrado el profesional adecuado,11.0
+,12. No me interesa,12.0
+,13. Dificultad con la EPS para pedir ayuda,13.0
+,14. Porque no me gusta hablar de mis problemas,14.0
+,15. Por ser extranjero no me brindan ayuda,15.0
+,16. Porque busco ayuda en las redes,16.0
+,17. Porque busco ayuda en familia y amigos,17.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P42,1. Sí,1.0
+,2. No,2.0
+,93. Prefiero no responder,93.0
+P43,1. Hombres,1.0
+,2. Mujeres,2.0
+,3. Ambos,3.0
+P45_A a P45_D,1. SI,1.0
+,2. NO,2.0
+P45_1 a P45_1_OTRA,1. Soy beneficiario(a) por un familiar que cotiza a EPS,1.0
+,2. Recibo atención de salud por el régimen subsidiado a partir del Sisbén,2.0
+,"3. Recibo atención de salud porque cotizo a una EPS en el régimen contributivo, dado que en mi trabajo no cotizan por mí o porque no tengo trabajo",3.0
+,4. Asisto y pago citas particulares cuando requiero la atención,4.0
+,5. No estoy afiliado(a) a salud,5.0
+,11. Cotizante por pensión ,11.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P46,1. Nunca,1.0
+,2. Poco,2.0
+,3. Rara vez,3.0
+,4. De vez  en cuando,4.0
+,5. Frecuentemente,5.0
+,6. Siempre,6.0
+P48_A a P48_F,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P49,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P50_1 a P50_OTRA,1. Apoyo emocional o psicológico,1.0
+,2. Apoyo legal,2.0
+,3. Acompañamiento en situaciones de violencia,3.0
+,4. Redes de cuidado de niños/as,4.0
+,5. Redes de cuidado adultos mayores,5.0
+,6. Redes de cuidado personas enfermas o con discapacidad,6.0
+,7. Apoyo para el empleo o el emprendimiento,7.0
+,8. Apoyo para conocer temas de digitalización,8.0
+,9. Subsidios para la subsistencia de quienes están en situación de vulnerabilidad,9.0
+,11. Fotalecimiento en seguridad ciudadana,11.0
+,12. Comedores comunitarios,12.0
+,13. Apoyo en redes de salud,13.0
+,14. Apoyo en educación financiera y tributaria,14.0
+,15. Temas de ciberseguridad,15.0
+,16. Apoyo de subsidios de vivienda,16.0
+,17. Recolección de basuras,17.0
+,18. Arreglo de calles y andenes,18.0
+,19. Apoyo de atención a jóvenes por drogas,19.0
+,20. Ayuda espiritual,20.0
+,21. Control de consumo de drogas en calles y parques,21.0
+,22. Fortalecimiento en cultura ciudadana,22.0
+,23. Redes de apoyo a las mascotas,23.0
+,24. Redes de apoyo educativo,24.0
+,25. Redes de apoyo deportivo,25.0
+,26. Apoyo en oportunidades laborales,26.0
+,27. Mejora en los servicios públicos,27.0
+,28. Red de apoyo a la mujer,28.0
+,29. Apoyo a fundaciones,29.0
+,30. Apoyo en infraestructura,30.0
+,31. Apoyo medioambiente,31.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P51_1 a P51_90,1. Comisaría de familia,1.0
+,2. Casas de la mujer,2.0
+,3. Líneas de atención de la alcaldía,3.0
+,4. Patrulla púrpura,4.0
+,5. Casas de justicia,5.0
+,6. Otras rutas de atención para víctimas de violencia contra la mujer o la familia,6.0
+,7. Otras líneas de atención,7.0
+,8. Defensoría del pueblo,8.0
+,9. Línea calma,9.0
+,90. Ninguno,90.0
+P52,1. Sí he escuchado y he hecho uso de sus servicios,1.0
+,"2. Sí he escuchado, pero no he hecho uso de sus servicios",2.0
+,"3. Sí he escuchado, pero no hay una manzana de cuidado cerca",3.0
+,4. No he escuchado,4.0
+P55 a P58,1. Sí,1.0
+,2. No,2.0
+,3. Prefiero no responder,3.0
+P58_1,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P58_2_1 a P58_2_OTRA,1. Nunca he sido víctima,1.0
+,2. Me ha dado miedo por represalias,2.0
+,3. Vergüenza o culpa,3.0
+,4. No sabe a dónde acudir,4.0
+,5. Pensé que no me creerían,5.0
+,6. Porque pondría en riesgo su sostenimiento económico,6.0
+,8. Prefiero no responder,8.0
+,10. Porque no hacen nada,10.0
+,11. Porque es muy demorado tomar la denuncia,11.0
+,12. No me gusta hacer denuncias,12.0
+,13. Porque no tuve tiempo,13.0
+,14. No siente acompañamiento,14.0
+,15. Porque no le dió importancia,15.0
+,16. Porque soy extranjero,16.0
+,17. No conozco a los agresores,17.0
+,90. Ninguno,90.0
+,91. No Recuerda,91.0
+,92. No Sabe,92.0
+,93. No Responde,93.0
+,94. Cualquiera,94.0
+,95. Todos,95.0
+,96. No Aplica,96.0
+,97. Ningún Otro,97.0
+,98. Nada,98.0
+P59 a P59_1,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+P60_1 a P60_4,1. Para denunciar una situación que viví,1.0
+,2. Para apoyar o visibilizar a otra persona,2.0
+,3. Para compartir información o campañas,3.0
+,4. No las he usado para ese fin,4.0
+P61,1. Sí,1.0
+,2. No,2.0
+,3. Prefiero no responder,3.0
+P62,1,1.0
+,2,2.0
+,3,3.0
+,4,4.0
+,5,5.0
+,92. NS/NC,6.0
+P63,1. Sí,1.0
+,2. No,2.0
+,3. Prefiero no responder,3.0
+P90,1. SI,1.0
+,2. NO,2.0
+NOMBRE,,
+TELEFONO,,
+DIRECCION,,
+BARRIO,,
+GEOLOCALIZACIÓN,,

@@ -1,0 +1,48 @@
+[project]
+name = "datajam2026-seguridad"
+version = "0.1.0"
+description = "DataJam 2026 — Reto 1: Seguridad Empresarial. Análisis de percepción de inseguridad e impacto en el clima de negocios en Bogotá."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "openpyxl>=3.1",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.3",
+    "linearmodels>=5.3",
+    "geopandas>=0.14",
+    "folium>=0.15",
+    "contextily>=1.4",
+    "pysal>=24.1",
+    "shapely>=2.0",
+    "mapclassify>=2.8",
+    "pydeck>=0.9",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "plotly>=5.18",
+    "altair>=5.4",
+    "kaleido>=1.0",
+    "dash>=3.0",
+    "unidecode>=1.3",
+    "tqdm>=4.66",
+    "jupyter>=1.1.1",
+    "nbformat>=5.10.4",
+    "nbconvert>=7.17.0",
+    "ipykernel>=7.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[dependency-groups]
+dev = ["ruff>=0.4"]
+
+[tool.ruff]
+target-version = "py314"

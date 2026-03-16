@@ -1,0 +1,20 @@
+SUBRED,NOR,Unnamed: 2,Unnamed: 3,Unnamed: 4
+,,,,
+Cuenta de ESTADO DEL INFORME,Etiquetas de columna,,,
+Etiquetas de fila,Entregado,No Aplica,Aceptado,Total general
+NOR - Asent_Ileg_O_Inseg_Jurid,,1,,1
+NOR - Cons_SPA_Exp_SPA,,9,2,11
+NOR - Defic_Serv_Púb,,1,,1
+NOR - Emerg_Desast,,2,,2
+NOR - Infra_Vial_Riesgo_Acc,,6,,6
+NOR - Inseg_Entorn_Viol,,5,2,7
+NOR - Invasión_Espac_Pub,1,13,,14
+NOR - Man_Inad_Resid_Sól,5,37,29,71
+NOR - Manip_Inadec_Alim_Vía_Pub,,2,,2
+NOR - NoAseg_Barr_Quej_SS,,2,,2
+NOR - Otro_tipo_de_PCO,17,13,51,81
+NOR - Otros_PCO_Sal_Amb,1,6,6,13
+NOR - Rel_Pers_Habit_Calle,,10,1,11
+NOR - Ries_Emer_Desas,,1,,1
+NOR - Ten_Inad_Masc_Zoo,1,25,7,33
+Total general,25,133,98,256

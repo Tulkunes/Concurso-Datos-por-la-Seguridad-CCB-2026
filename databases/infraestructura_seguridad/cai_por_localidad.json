@@ -1,0 +1,28 @@
+{
+  "fuente": "datosabiertos.bogota.gov.co - Comando de Atencion Inmediata",
+  "url": "https://datosabiertos.bogota.gov.co/dataset/centro-de-atencion-accion-para-bogota-d-c",
+  "total_cai": 153,
+  "total_upz_con_cai": 90,
+  "cai_por_localidad": {
+    "01_Usaquen": 9,
+    "02_Chapinero": 9,
+    "03_SantaFe": 12,
+    "04_SanCristobal": 9,
+    "05_Usme": 8,
+    "06_Tunjuelito": 3,
+    "07_Bosa": 9,
+    "08_Kennedy": 15,
+    "09_Fontibon": 8,
+    "10_Engativa": 13,
+    "11_Suba": 13,
+    "12_BarriosUnidos": 5,
+    "13_Teusaquillo": 6,
+    "14_Martires": 4,
+    "15_AntonioNarino": 4,
+    "16_PuenteAranda": 6,
+    "17_Candelaria": 2,
+    "18_RafaelUribe": 8,
+    "19_CiudadBolivar": 10
+  },
+  "nota": "Datos completos GeoJSON disponibles en datosabiertos.bogota.gov.co. Localidad 20 (Sumapaz) no tiene CAI"
+}

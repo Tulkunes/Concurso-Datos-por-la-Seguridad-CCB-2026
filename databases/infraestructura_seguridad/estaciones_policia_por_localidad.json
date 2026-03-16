@@ -1,0 +1,26 @@
+{
+  "fuente": "datosabiertos.bogota.gov.co - Estacion de Policia Bogota D.C.",
+  "url": "https://datosabiertos.bogota.gov.co/dataset/estacion-de-policia-para-bogota-d-c",
+  "total_estaciones": 21,
+  "estaciones_por_localidad": {
+    "01_Usaquen": 1,
+    "02_Chapinero": 2,
+    "03_SantaFe": 1,
+    "04_SanCristobal": 1,
+    "05_Usme": 1,
+    "06_Tunjuelito": 1,
+    "07_Bosa": 1,
+    "08_Kennedy": 1,
+    "09_Fontibon": 3,
+    "10_Engativa": 1,
+    "11_Suba": 1,
+    "12_BarriosUnidos": 1,
+    "14_Martires": 1,
+    "15_AntonioNarino": 1,
+    "16_PuenteAranda": 1,
+    "17_Candelaria": 1,
+    "18_RafaelUribe": 1,
+    "19_CiudadBolivar": 1
+  },
+  "nota": "Fontibon tiene 3 estaciones (incluye Aeropuerto y Terminal). Chapinero tiene 2. Localidad 13 (Teusaquillo) y 20 (Sumapaz) no tienen estacion propia."
+}

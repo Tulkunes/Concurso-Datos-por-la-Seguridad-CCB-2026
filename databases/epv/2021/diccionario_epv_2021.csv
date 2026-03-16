@@ -1,0 +1,453 @@
+MODULO,id_pregunta,pregunta,id_opcion,opcion
+GENERALES,BARRIO,BARRIO,-,
+GENERALES,DIRECCION,DIRECCIÓN,-,
+GENERALES,FEX,Factor Expansion,-,
+GENERALES,IDM,Identificación,-,
+GENERALES,LOCALIDAD,LOCALIDAD,1,USAQUÉN
+GENERALES,LOCALIDAD,LOCALIDAD,2,CHAPINERO
+GENERALES,LOCALIDAD,LOCALIDAD,3,SANTA FE
+GENERALES,LOCALIDAD,LOCALIDAD,4,SAN CRISTÓBAL
+GENERALES,LOCALIDAD,LOCALIDAD,5,USME
+GENERALES,LOCALIDAD,LOCALIDAD,6,TUNJUELITO
+GENERALES,LOCALIDAD,LOCALIDAD,7,BOSA
+GENERALES,LOCALIDAD,LOCALIDAD,8,KENNEDY
+GENERALES,LOCALIDAD,LOCALIDAD,9,FONTIBÓN
+GENERALES,LOCALIDAD,LOCALIDAD,10,ENGATIVÁ
+GENERALES,LOCALIDAD,LOCALIDAD,11,SUBA
+GENERALES,LOCALIDAD,LOCALIDAD,12,BARRIOS UNIDOS
+GENERALES,LOCALIDAD,LOCALIDAD,13,TEUSAQUILLO
+GENERALES,LOCALIDAD,LOCALIDAD,14,MÁRTIRES
+GENERALES,LOCALIDAD,LOCALIDAD,15,ANTONIO NARIÑO
+GENERALES,LOCALIDAD,LOCALIDAD,16,PUENTE ARANDA
+GENERALES,LOCALIDAD,LOCALIDAD,17,CANDELARIA
+GENERALES,LOCALIDAD,LOCALIDAD,18,RAFAEL URIBE
+GENERALES,LOCALIDAD,LOCALIDAD,19,CIUDAD BOLÍVAR
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,1,18-19
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,2,20-24
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,3,25-29
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,4,30-34
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,5,35-39
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,6,40-44
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,7,45-49
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,8,50-54
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,9,55-59
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,10,60-64
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,11,65-69
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,12,70-74
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,13,75-79
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,14,Más de 80
+GENERALES,P1_RANGO_EDAD,¿Podría decirme qué edad tiene?,98,No responde
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,1,Estrato 1
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,2,Estrato 2
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,3,Estrato 3
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,4,Estrato4
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,5,Estrato 5
+GENERALES,F3,¿A qué estrato llegan los servicios públicos de su hogar? ,6,Estrato 6
+1 - PERCEPCIÓN,P106,"Con respecto a la ciudad, en comparación con el año anterior ¿Usted cree que la inseguridad en el transcurso de este año 2021: ",1,Ha disminuido
+1 - PERCEPCIÓN,P106,"Con respecto a la ciudad, en comparación con el año anterior ¿Usted cree que la inseguridad en el transcurso de este año 2021: ",5,Sigue igual 
+1 - PERCEPCIÓN,P106,"Con respecto a la ciudad, en comparación con el año anterior ¿Usted cree que la inseguridad en el transcurso de este año 2021: ",4,Ha aumentado
+1 - PERCEPCIÓN,P102,El barrio en el que Usted habita es,1,Seguro
+1 - PERCEPCIÓN,P102,El barrio en el que Usted habita es,2,Inseguro
+1 - PERCEPCIÓN,P103,¿Usted considera que BOGOTÁ es:,1,Segura
+1 - PERCEPCIÓN,P103,¿Usted considera que BOGOTÁ es:,2,Insegura
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",1,Calles
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",2,Paraderos
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",3,Parques
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",4,Potreros
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",5,Puentes peatonales
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",6,Puentes vehiculares
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",7,Semáforos
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",14,Ciclo vías
+1 - PERCEPCIÓN,P109,"Respecto a la ciudad, ¿Cuál es el sitio del espacio público que usted considera más inseguro? Lea cada opción (Registre sólo uno)",15,Ciclo rutas
+1 - PERCEPCIÓN,P111,Usted considera que el sistema TransMilenio es:,1,Seguro
+1 - PERCEPCIÓN,P111,Usted considera que el sistema TransMilenio es:,2,Inseguro
+1 - PERCEPCIÓN,P111,Usted considera que el sistema TransMilenio es:,3,Dudoso
+1 - PERCEPCIÓN,P111,Usted considera que el sistema TransMilenio es:,4,Muy Seguro
+1 - PERCEPCIÓN,P111,Usted considera que el sistema TransMilenio es:,5,Muy inseguro
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",1,Operacionalidad del sistema (aglomeraciones frecuencias horarios)
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",2,"Presencia de personas vulnerables (habitantes de calle, vendedores informales)"
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",3,Actividades ilegales alrededor de las estaciones
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",4,Espacios abandonados o deteriorados cerca de estaciones
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",5,"Factores de conflictividad (Barras bravas, colados, intolerancia, protestas, bloqueos, vandalismo)"
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",6,capacidad de respuesta de las autoridades (dificultades para denunciar y escasa presencia institucional)
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",7,Estaciones deterioradas
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",8,"Hurtos (atraco, cosquilleo, raponazo)"
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",9,"Exposición a miradas obscenas, piropos y manoseos (acoso sexual)"
+1 - PERCEPCIÓN,P112,"¿En cuanto a los siguientes aspectos, ¿cuál es la principal razón por la que considera a TransMilenio inseguro? ",10,Posibilidad de contagiarse con Covid19
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",1,"Hurto a personas (Atraco, cosquilleo, raponazo, fraude, engaño, paseo millonario, etc)"
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",2,Hurto a residencias
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",3,Homicidio
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",4,Lesiones personales 
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",5,Hurto de vehículos (o alguna de sus partes)
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",7,Venta de drogas
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",8,Violencia intrafamiliar
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",12,Secuestro
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",17,Violencia sexual
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",18,Ciber crimen (delito electrónico)
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",19,Extorsión
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",20,Hurto a establecimientos comerciales
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",21,Vandalismo
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",22,Terrorismo
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",23,Trata de personas
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",24,"Violencias contra la mujer (física, psicológica o económica)"
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",25,Desaparición forzada
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",26,Desplazamiento forzado intraurbano
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",27,Amenazas
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",28,Feminicidio (asesinato de mujeres)
+1 - PERCEPCIÓN,P117,"De las siguientes modalidades delictivas, ¿Cuál es la que más le preocupa?",29,Bloqueos (Obstrucción a vías públicas que afecten el orden público) 
+1 - PERCEPCIÓN,P121,En el transcurso de este año (período enero a la fecha) ¿Usted ha sido testigo de un delito sin ser víctima?,1,Si
+1 - PERCEPCIÓN,P121,En el transcurso de este año (período enero a la fecha) ¿Usted ha sido testigo de un delito sin ser víctima?,2,No
+1 - PERCEPCIÓN,P446,Usted considera que Bogotá es una ciudad segura para hacer negocios?,1,Sí
+1 - PERCEPCIÓN,P446,Usted considera que Bogotá es una ciudad segura para hacer negocios?,2,No
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,_,
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,1,"Por la inestabilidad social (vandalismo, asonadas)"
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,2,Por la protesta social 
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,3,Por la falta de confianza en las instituciones
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,4,Por la corrupción 
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,5,Por el abuso de autoridad
+1 - PERCEPCIÓN,P446_1,Por qué razón considera que no es una cudad segura para hacer negocios?,6,Por la escazes de policía
+1 - PERCEPCIÓN,P447,Después de la pandemia por la Covid-19 usted se siente inseguro en la ciudad cuando,-,
+1 - PERCEPCIÓN,P447_1,Hay aglomeraciones en el espacio público,1,
+1 - PERCEPCIÓN,P447_2,"Asiste a eventos públicos (conciertos, partido, ciclovía)",2,
+1 - PERCEPCIÓN,P447_3,Acude al comercio,3,
+1 - PERCEPCIÓN,P447_4,Abre su negocio,4,
+1 - PERCEPCIÓN,P447_5,"Visita establecimientos de comercio como restaurantes, cafeterías, bares",5,
+1 - PERCEPCIÓN,P447_6,Utiliza el transporte público,6,
+1 - PERCEPCIÓN,P128,Con relación a la seguridad en Bogotá ¿Cuál diría usted que es la principal fuente de información que le permite formarse una opinión sobre los temas de seguridad en la ciudad? ,,
+1 - PERCEPCIÓN,P128,Experiencia personal ,1,
+1 - PERCEPCIÓN,P128,Experiencias de familiares,2,
+1 - PERCEPCIÓN,P128,Comentarios de la gente (voz a voz),3,
+1 - PERCEPCIÓN,P128,"Redes sociales (twitter, Facebook, grupos de Whatsapp)",4,
+1 - PERCEPCIÓN,P128,Noticieros de televisión,5,
+1 - PERCEPCIÓN,P128,Revistas (impresas o digitales),6,
+1 - PERCEPCIÓN,P128,Radio,7,
+1 - PERCEPCIÓN,P128,Periódicos (impresos o digitales),8,
+1 - PERCEPCIÓN,P128,"Páginas oficiales en internet (Alcaldía, Fiscalía, Policía, Medicina Legal)",9,
+2 - VICTIMIZACIÓN,P203,"En el transcurso de este año , ¿Usted fue víctima de algún delito?",1,Si
+2 - VICTIMIZACIÓN,P203,"En el transcurso de este año, ¿Usted fue víctima de algún delito?",2,No
+2 - VICTIMIZACIÓN,P204,¿De qué delito (delitos) fue víctima?  (Marque los que mencione),-,
+2 - VICTIMIZACIÓN,P204_A,"Hurto a personas (atraco, cosquilleo, raponazo, paseo millonario)",1,Si
+2 - VICTIMIZACIÓN,P204_B,Hurto a residencias,1,Si
+2 - VICTIMIZACIÓN,P204_C,Lesiones personales,1,Si
+2 - VICTIMIZACIÓN,P204_D,Hurto de vehículos (o alguna de sus partes),1,Si
+2 - VICTIMIZACIÓN,P204_E,Violencia Intrafamiliar,1,Si
+2 - VICTIMIZACIÓN,P204_F,Vandalismo ,1,Si
+2 - VICTIMIZACIÓN,P204_G,Violencia sexual,1,Si
+2 - VICTIMIZACIÓN,P204_H,Robo de bicicleta,1,Si
+2 - VICTIMIZACIÓN,P204_I,Ciber crimen ,1,Si
+2 - VICTIMIZACIÓN,P204_J,Secuestro ,1,Si
+2 - VICTIMIZACIÓN,P204_K,Extorsión,1,Si
+2 - VICTIMIZACIÓN,P204_L,Hurto a establecimientos de comercio ,1,Si
+2 - VICTIMIZACIÓN,P204_M,Terrorismo ,1,Si
+2 - VICTIMIZACIÓN,P204_N,Trata de personas,1,Si
+2 - VICTIMIZACIÓN,P204_O,"Violencia cintra la mujer (física, económica o psicológica)",1,Si
+2 - VICTIMIZACIÓN,P204_P,Desaparición forzada,1,Si
+2 - VICTIMIZACIÓN,P204_Q,Desplazamiento forzado,1,Si
+2 - VICTIMIZACIÓN,P204_R,Amenazas,1,Si
+2 - VICTIMIZACIÓN,P204_A,"Hurto a personas (atraco, cosquilleo, raponazo, paseo millonario)",2,Si
+2 - VICTIMIZACIÓN,P204_B,Hurto a residencias,2,No
+2 - VICTIMIZACIÓN,P204_C,Lesiones personales,2,No
+2 - VICTIMIZACIÓN,P204_D,Hurto de vehículos (o alguna de sus partes),2,No
+2 - VICTIMIZACIÓN,P204_E,Violencia Intrafamiliar,2,No
+2 - VICTIMIZACIÓN,P204_F,Vandalismo ,2,No
+2 - VICTIMIZACIÓN,P204_G,Violencia sexual,2,No
+2 - VICTIMIZACIÓN,P204_H,Robo de bicicleta,2,No
+2 - VICTIMIZACIÓN,P204_I,Ciber crimen ,2,No
+2 - VICTIMIZACIÓN,P204_J,Secuestro ,2,No
+2 - VICTIMIZACIÓN,P204_K,Extorsión,2,No
+2 - VICTIMIZACIÓN,P204_L,Hurto a establecimientos de comercio ,2,No
+2 - VICTIMIZACIÓN,P204_M,Terrorismo ,2,No
+2 - VICTIMIZACIÓN,P204_N,Trata de personas,2,No
+2 - VICTIMIZACIÓN,P204_O,"Violencia cintra la mujer (física, económica o psicológica)",2,No
+2 - VICTIMIZACIÓN,P204_P,Desaparición forzada,2,No
+2 - VICTIMIZACIÓN,P204_Q,Desplazamiento forzado,2,No
+2 - VICTIMIZACIÓN,P204_R,Amenazas,2,No
+2 - VICTIMIZACIÓN,P238_1,¿De los delitos que fue víctima cuáles fueron los tres más grave?  ,1,Más grave
+2 - VICTIMIZACIÓN,P238_2,¿De los delitos que fue víctima cuáles fueron los tres más grave?  ,2,Más grave
+2 - VICTIMIZACIÓN,P238_3,¿De los delitos que fue víctima cuáles fueron los tres más grave?  ,3,Más grave
+2 - VICTIMIZACIÓN,P238_4,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,-,
+2 - VICTIMIZACIÓN,P238_5,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,1,Sí
+2 - VICTIMIZACIÓN,P238_6,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,2,No
+2 - VICTIMIZACIÓN,P238_7,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,1,Sí
+2 - VICTIMIZACIÓN,P238_8,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,2,No
+2 - VICTIMIZACIÓN,P238_9,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,1,Sí
+2 - VICTIMIZACIÓN,P238_10,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,2,No
+2 - VICTIMIZACIÓN,P238_11,Ante esta situación usted …: ¿Denunció los tres delitos más graves?,,
+2 - VICTIMIZACIÓN,P238_12,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,-,
+2 - VICTIMIZACIÓN,P238_13,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,1,Sí
+2 - VICTIMIZACIÓN,P238_14,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,2,No
+2 - VICTIMIZACIÓN,P238_15,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,1,Sí
+2 - VICTIMIZACIÓN,P238_16,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,2,No
+2 - VICTIMIZACIÓN,P238_17,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,1,Sí
+2 - VICTIMIZACIÓN,P238_18,¿De los tres delitos más graves de los que fue víctima estos fueron cometidos con violencia? ,2,No
+2 - VICTIMIZACIÓN,P448_D,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_N,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_K,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_F,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_J,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_O,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_C,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_B,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_A,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_H,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_G,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_M,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_Q,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_L,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_R,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_I,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_P,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P448_E,Para los tres delitos más graves ¿cuántas veces fue víctima de estos delitos en el transcurso del año 2021?,,
+2 - VICTIMIZACIÓN,P204_1_1_A,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",,
+2 - VICTIMIZACIÓN,P204_1_1_B,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",1,Fleteo
+2 - VICTIMIZACIÓN,P204_1_1_C,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",2,Paseo millonario
+2 - VICTIMIZACIÓN,P204_1_1_D,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",3,Raponazo
+2 - VICTIMIZACIÓN,P204_1_1_E,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",4,Engaño - estafa
+2 - VICTIMIZACIÓN,P204_1_1_F,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",6,Sin darse cuenta 
+2 - VICTIMIZACIÓN,P204_1_1_O,"¿En cuanto al hurto a persona, bajo qué modalidad se cometió el delito o delitos? ",7,Atraco
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,1,"Arma blanca (cuchillo, navaja)"
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,2,Arma de fuego
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,3,"Elementos contundente (palos, piedras, sogas)"
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,4,Fuerza
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,97,No sabe
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,7,Palabra(Engaño)
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,8,Manos
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,9,Internet
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,10,Telefono
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,11,Documentos falsos
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,12,Herramientas
+2 - VICTIMIZACIÓN,P207,¿Qué elemento utilizó el agresor?,13,Liquido
+2 - VICTIMIZACIÓN,P208,¿Qué le robaron?  (Marque los que mencione),-,
+2 - VICTIMIZACIÓN,P208_A,Billetera,1,Si
+2 - VICTIMIZACIÓN,P208_B,Bicicleta,1,Si
+2 - VICTIMIZACIÓN,P208_C,Computador - Tablet,1,Si
+2 - VICTIMIZACIÓN,P208_D,Celular,1,Si
+2 - VICTIMIZACIÓN,P208_E,Dinero,1,Si
+2 - VICTIMIZACIÓN,P208_F,Documentos,1,Si
+2 - VICTIMIZACIÓN,P208_O,Otros,1,Si
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,-,
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,7,Moto
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,8,Utensilios personales
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,9,Herramientas
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,10,Muebles
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,11,Accesorios automovil
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,12,Vehiculo
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,13,Maleta
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,14,Mercancia
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,15,Accesorios Moto
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,16,Joyas
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,17,Ropa/Calzado
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,18,Radio
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,19,Planta electrica
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,20,Bolso/Mochila
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,21,Accesorios Ciclismo
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,22,Terreno
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,23,Accesorios Motociclismo
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,24,Electrodomesticos
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,25,Reloj
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,26,Combustible
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,27,Cuenta Facebook
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,28,Planta electrica
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,29,Terreno
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,30,Plan telefonico
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,31,Tarjeta credito
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,32,Uniforme
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,33,Equipos/Maquinas de trabajo
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,34,Patineta
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,35,Electronico
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,36,Videojuego
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,37,Muebles
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,38,Libros
+2 - VICTIMIZACIÓN,P208_OTRO,¿Cuál?,39,Materiales de construccion
+2 - VICTIMIZACIÓN,P230,"En el transcurso de este año, ¿algún miembro de su hogar fue víctima de algún delito? 
+(HOGAR: Persona o grupo de personas que ocupan la totalidad o parte de una vivienda y que se han asociado para compartir la comida y la",1,Si
+2 - VICTIMIZACIÓN,P230,"En el transcurso de este año , ¿algún miembro de su hogar fue víctima de algún delito? 
+(HOGAR: Persona o grupo de personas que ocupan la totalidad o parte de una vivienda y que se han asociado para compartir la comida y la",2,No
+2 - VICTIMIZACIÓN,P230_1,Cuál es el sexo de la persona víctima ,1,Mujer
+2 - VICTIMIZACIÓN,P230_1,Cuál es el sexo de la persona víctima ,2,Hombre
+2 - VICTIMIZACIÓN,P233,"En el transcurso de este año  ¿Usted fue víctima de alguna situación que afecte su convivencia? (Como riñas, reuniones ruidosas de noche, arrojar basuras en sitio público, entre otros.)",1,Si
+2 - VICTIMIZACIÓN,P233,"En el transcurso de este año , ¿Usted fue víctima de alguna situación que afecte su convivencia? (Como riñas, reuniones ruidosas de noche, arrojar basuras en sitio público, entre otros.)",2,No
+2 - VICTIMIZACIÓN,P234,¿Qué situación o situaciones que afectan la convivencia afrontó este año? ,-,
+2 - VICTIMIZACIÓN,P234_A,Arrojar basuras en sitio público,1,Si
+2 - VICTIMIZACIÓN,P234_B,Reuniones ruidosas,1,Si
+2 - VICTIMIZACIÓN,P234_C,Problemas relacionados con los vecinos,1,Si
+2 - VICTIMIZACIÓN,P234_D,Violencia intrafamiliar,1,Si
+2 - VICTIMIZACIÓN,P234_E,Incumplimiento al pago de arriendo,1,Si
+2 - VICTIMIZACIÓN,P234_F,Consumo de drogas en el espacio público,1,Si
+2 - VICTIMIZACIÓN,P234_G,Riñas,1,Si
+2 - VICTIMIZACIÓN,P234_H,Consumo de licor en el espacio público,1,Si
+2 - VICTIMIZACIÓN,P234_I,Irrespeto por la autoridad ,1,Si
+2 - VICTIMIZACIÓN,P234_J,Abuso de la autoridad,1,Si
+2 - VICTIMIZACIÓN,P234_K,No recoger heces de las mascotas,1,Si
+2 - VICTIMIZACIÓN,P234_L,Necesidades fisiológicas en el espacio público (Ocupación indebida del espacio público),1,Si
+2 - VICTIMIZACIÓN,P234_M,Agresiones verbales,1,Si
+2 - VICTIMIZACIÓN,P234_N,Infracciones urbanísticas,1,Si
+2 - VICTIMIZACIÓN,P234_O,Discriminación a causa de pertenencia étnica,1,Si
+2 - VICTIMIZACIÓN,P234_P,Discriminación a causa de orientación sexual,1,Si
+2 - VICTIMIZACIÓN,P234_Q,Discriminación a causa de apariencia física,1,Si
+2 - VICTIMIZACIÓN,P234_R,Discriminación a causa de credo religioso,1,Si
+2 - VICTIMIZACIÓN,P234_S,"Piropos, silbidos, comentarios sexuales, miradas obscenas",1,Si
+2 - VICTIMIZACIÓN,P234_T,"Manoseos, pellizcos, palmadas",1,Si
+2 - VICTIMIZACIÓN,P234_U,Invasión del espacio público,1,Si
+2 - VICTIMIZACIÓN,P234_V,Incumplimiento de protocolos de bioseguridad,1,Si
+2 - VICTIMIZACIÓN,P234_A,Arrojar basuras en sitio público,2,No
+2 - VICTIMIZACIÓN,P234_B,Reuniones ruidosas,2,No
+2 - VICTIMIZACIÓN,P234_C,Problemas relacionados con los vecinos,2,No
+2 - VICTIMIZACIÓN,P234_D,Violencia intrafamiliar,2,No
+2 - VICTIMIZACIÓN,P234_E,Incumplimiento al pago de arriendo,2,No
+2 - VICTIMIZACIÓN,P234_F,Consumo de drogas en el espacio público,2,No
+2 - VICTIMIZACIÓN,P234_G,Riñas,2,No
+2 - VICTIMIZACIÓN,P234_H,Consumo de licor en el espacio público,2,No
+2 - VICTIMIZACIÓN,P234_I,Irrespeto por la autoridad ,2,No
+2 - VICTIMIZACIÓN,P234_J,Abuso de la autoridad,2,No
+2 - VICTIMIZACIÓN,P234_K,No recoger heces de las mascotas,2,No
+2 - VICTIMIZACIÓN,P234_L,Necesidades fisiológicas en el espacio público (Ocupación indebida del espacio público),2,No
+2 - VICTIMIZACIÓN,P234_M,Agresiones verbales,2,No
+2 - VICTIMIZACIÓN,P234_N,Infracciones urbanísticas,2,No
+2 - VICTIMIZACIÓN,P234_O,Discriminación a causa de pertenencia étnica,2,No
+2 - VICTIMIZACIÓN,P234_P,Discriminación a causa de orientación sexual,2,No
+2 - VICTIMIZACIÓN,P234_Q,Discriminación a causa de apariencia física,2,No
+2 - VICTIMIZACIÓN,P234_R,Discriminación a causa de credo religioso,2,No
+2 - VICTIMIZACIÓN,P234_S,"Piropos, silbidos, comentarios sexuales, miradas obscenas",2,No
+2 - VICTIMIZACIÓN,P234_T,"Manoseos, pellizcos, palmadas",2,No
+2 - VICTIMIZACIÓN,P234_U,Invasión del espacio público,2,No
+2 - VICTIMIZACIÓN,P234_V,Incumplimiento de protocolos de bioseguridad,2,No
+3 - INSTITUCIONALIDAD,P449,¿Cómo calificaría su relacionamiento con las entidades de la Administración Distrital?,1,Malo
+3 - INSTITUCIONALIDAD,P449,¿Cómo calificaría su relacionamiento con las entidades de la Administración Distrital?,5,Regular
+3 - INSTITUCIONALIDAD,P449,¿Cómo calificaría su relacionamiento con las entidades de la Administración Distrital?,4,Bueno 
+3 - INSTITUCIONALIDAD,P305,"En el transcurso de este año, usted ¿ha llamado al número de atención de emergencias 123?",1,Si
+3 - INSTITUCIONALIDAD,P305,"En el transcurso de este año, usted ¿ha llamado al número de atención de emergencias 123?",2,No
+3 - INSTITUCIONALIDAD,P308,"En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",1,Muy mala
+3 - INSTITUCIONALIDAD,P308,"En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",2,Mala
+3 - INSTITUCIONALIDAD,P308,"En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",3,Dudoso
+3 - INSTITUCIONALIDAD,P308,"En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",4,Buena
+3 - INSTITUCIONALIDAD,P308,"En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",5,Muy buena 
+3 - INSTITUCIONALIDAD,P310,"De las siguientes opciones según su importancia ¿cuáles son las dos acciones que debe priorizar la Administración Distrital para el mejoramiento de la seguridad en la ciudad, siendo 1 la más importante y 2 la segunda más importante? ",-,
+3 - INSTITUCIONALIDAD,P310_1_1,Acabar con la corrupción en la policía,1,Si
+3 - INSTITUCIONALIDAD,P310_1_2,Realizar campañas de prevención,1,Si
+3 - INSTITUCIONALIDAD,P310_1_3,Ejercer un mayor control,1,Si
+3 - INSTITUCIONALIDAD,P310_1_4,Combatir el tráfico de estupefacientes,1,Si
+3 - INSTITUCIONALIDAD,P310_1_5,Perseguir las rentas ilegales,1,Si
+3 - INSTITUCIONALIDAD,P310_1_6,Aumentar el pie de fuerza de la Policía,1,Si
+3 - INSTITUCIONALIDAD,P310_1_7,Aumentar el salario de los policías,1,Si
+3 - INSTITUCIONALIDAD,P310_1_8,Aumentar la inversión social,1,Si
+3 - INSTITUCIONALIDAD,P310_1_9,Aumentar las penas,1,Si
+3 - INSTITUCIONALIDAD,P310_1_10,Capacitar a los policías,1,Si
+3 - INSTITUCIONALIDAD,P310_1_11,Construir más cárceles,1,Si
+3 - INSTITUCIONALIDAD,P310_1_12,"Mejorar el mobiliario urbano (vías, iluminación)",1,Si
+3 - INSTITUCIONALIDAD,P310_1_13,Mejorar la justicia,1,Si
+3 - INSTITUCIONALIDAD,P310_1_14,Generar políticas de reactivación económica ,1,Si
+3 - INSTITUCIONALIDAD,P310_1_15,Regular la protesta social,1,Sí
+3 - INSTITUCIONALIDAD,P450,"En una escala 1 a 5, donde 1 es muy malo y 5 es muy bueno, ¿Cómo califica el desempeño de la justicia en las siguientes acciones? ",-,
+3 - INSTITUCIONALIDAD,P450_A,"Decisiones de libertad (medidas de aseguramiento, detención domiciliaria, medida intramural y prisión domiciliaria)",1,Muy malo
+3 - INSTITUCIONALIDAD,P450_A,"Decisiones de libertad (medidas de aseguramiento, detención domiciliaria, medida intramural y prisión domiciliaria)",2,Malo
+3 - INSTITUCIONALIDAD,P450_A,"Decisiones de libertad (medidas de aseguramiento, detención domiciliaria, medida intramural y prisión domiciliaria)",3,Dudoso
+3 - INSTITUCIONALIDAD,P450_A,"Decisiones de libertad (medidas de aseguramiento, detención domiciliaria, medida intramural y prisión domiciliaria)",4,Bueno 
+3 - INSTITUCIONALIDAD,P450_A,"Decisiones de libertad (medidas de aseguramiento, detención domiciliaria, medida intramural y prisión domiciliaria)",5,Muy bueno
+3 - INSTITUCIONALIDAD,P450_B,Condenar,1,Muy malo
+3 - INSTITUCIONALIDAD,P450_B,Condenar,2,Malo
+3 - INSTITUCIONALIDAD,P450_B,Condenar,3,Dudoso
+3 - INSTITUCIONALIDAD,P450_B,Condenar,4,Bueno 
+3 - INSTITUCIONALIDAD,P450_B,Condenar,5,Muy bueno
+3 - INSTITUCIONALIDAD,P450_C,Descongestión,1,Muy malo
+3 - INSTITUCIONALIDAD,P450_C,Descongestión,2,Malo
+3 - INSTITUCIONALIDAD,P450_C,Descongestión,3,Dudoso
+3 - INSTITUCIONALIDAD,P450_C,Descongestión,4,Bueno 
+3 - INSTITUCIONALIDAD,P450_C,Descongestión,5,Muy bueno
+3 - INSTITUCIONALIDAD,P450_D,Resocialización,1,Muy malo
+3 - INSTITUCIONALIDAD,P450_D,Resocialización,2,Malo
+3 - INSTITUCIONALIDAD,P450_D,Resocialización,3,Dudoso
+3 - INSTITUCIONALIDAD,P450_D,Resocialización,4,Bueno 
+3 - INSTITUCIONALIDAD,P450_D,Resocialización,5,Muy bueno
+3 - INSTITUCIONALIDAD,P450_E,Seguimiento y evaluación de condenas,1,Muy malo
+3 - INSTITUCIONALIDAD,P450_E,Seguimiento y evaluación de condenas,2,Malo
+3 - INSTITUCIONALIDAD,P450_E,Seguimiento y evaluación de condenas,3,Dudoso
+3 - INSTITUCIONALIDAD,P450_E,Seguimiento y evaluación de condenas,4,Bueno 
+3 - INSTITUCIONALIDAD,P450_E,Seguimiento y evaluación de condenas,5,Muy bueno
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P401_1,¿Cómo califica el servicio prestado por la Policía? ,1,Pésimo
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P401_1,¿Cómo califica el servicio prestado por la Policía? ,2,Malo
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P401_1,¿Cómo califica el servicio prestado por la Policía? ,3,Regular
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P401_1,¿Cómo califica el servicio prestado por la Policía? ,4,Bueno 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P401_1,¿Cómo califica el servicio prestado por la Policía? ,5,Excelente 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P405,¿Usted sabe a cuál cuadrante pertenece su hogar? ,1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P405,¿Usted sabe a cuál cuadrante pertenece su hogar? ,2,No
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407,"En este año 2021, en el cuadrante donde usted vive… ",-,
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_A,"En este año 2021, en el cuadrante donde usted vive ha visto al policía del cuadrante ",1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_A,"En este año 2021, en el cuadrante donde usted vive ha visto al policía del cuadrante ",2,No
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_B,"En este año 2021, en el cuadrante donde usted vive ha interactuado con el policía de su cuadrante",1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_B,"En este año 2021, en el cuadrante donde usted vive ha interactuado con el policía de su cuadrante",2,No
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_C,"En este año 2021, en el cuadrante donde usted vive usted conoce el número de celular de la policía del cuadrante",1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_C,"En este año 2021, en el cuadrante donde usted vive usted conoce el número de celular de la policía del cuadrante",2,No
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_1,¿Con qué frecuencia ve usted al policía del cuadrante? ,-,
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_1,¿Con qué frecuencia ve usted al policía del cuadrante? ,1,Todos los días
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_1,¿Con qué frecuencia ve usted al policía del cuadrante? ,2,Algunos días de la semana
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_1,¿Con qué frecuencia ve usted al policía del cuadrante? ,3,De vez en cuando en el mes
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P407_1,¿Con qué frecuencia ve usted al policía del cuadrante? ,4,Alguna vez en el último semestre
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412,En la siguiente escala califique las siguientes habilidades del policía de su cuadrante en su última interacción,-,
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_A,Saludo amable ,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_A,Saludo amable ,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_A,Saludo amable ,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_A,Saludo amable ,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_A,Saludo amable ,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_B,Contacto visual ,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_B,Contacto visual ,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_B,Contacto visual ,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_B,Contacto visual ,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_B,Contacto visual ,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_C,Comunicación no verbal ,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_C,Comunicación no verbal ,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_C,Comunicación no verbal ,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_C,Comunicación no verbal ,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_C,Comunicación no verbal ,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_D,Amabilidad en el trato ,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_D,Amabilidad en el trato ,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_D,Amabilidad en el trato ,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_D,Amabilidad en el trato ,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_D,Amabilidad en el trato ,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_E,Entendimiento de la necesidad,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_E,Entendimiento de la necesidad,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_E,Entendimiento de la necesidad,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_E,Entendimiento de la necesidad,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_E,Entendimiento de la necesidad,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_F,Disposición para ayudarlo,1,Muy mala 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_F,Disposición para ayudarlo,2,Mala
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_F,Disposición para ayudarlo,3,Dudoso o no sabe
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_F,Disposición para ayudarlo,4,Buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P412_F,Disposición para ayudarlo,5,Muy buena 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P417,"En este año 2021,¿Usted acudió a la Policía? ",1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P417,"En este año 2021,¿Usted acudió a la Policía? ",2,No
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P418,Cuántas veces acudió,,
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P421,"En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",1,Muy mal
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P421,"En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",2,Mal
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P421,"En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",3,Dudoso
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P421,"En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",4,Bien
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P421,"En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada? ",5,Muy bien 
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P444,¿Usted conoce el Código Nacional de Policía y Convivencia?,1,Si
+4 - OPINIÓN DEL SERVICIO DE POLICÍA,P444,¿Usted conoce el Código Nacional de Policía y Convivencia?,2,No
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,1,Jefe (a)
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,2,Esposo (a) o compañero (a)
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,3,Hijo (a) o hijastro (a)
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,4,"Padre,madre,padrastro,Madrastra"
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,5,hermano (A)
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,6,Otros Parientes
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,10,Amigo
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,11,Vivo solo
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,12,Nieta
+OTROS DEMOGRÁFICOS,P2,¿Qué posición tiene usted en el hogar? ,13,Primo
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,1,Empleado
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,2,Independiente
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,3,Desempleado
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,4,Estudia y trabaja
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,5,Estudiante
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,6,Pensionado
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,7,Hogar
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,13,Buscando trabajo
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,11,Incapacitado permanente para trabajar
+OTROS DEMOGRÁFICOS,P6,¿Cuál es su ocupación actual? ,93,No responde
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,1,Colombiano
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,2,Venezolano
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,3,Estadounidense
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,10,Colombo-Venezolano
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,11,Colombo Holandesa
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,12,Ecuatoriana
+OTROS DEMOGRÁFICOS,P3,¿Cuál es su nacionalidad?  ,93,No responde

@@ -1,0 +1,1155 @@
+Variable,Pregunta,Valor,Etiqueta
+c10,10. ¿En qué departamento vivía?,5,ANTIOQUIA
+c10,10. ¿En qué departamento vivía?,8,ATLÁNTICO
+c10,10. ¿En qué departamento vivía?,11,BOGOTÁ D.C.
+c10,10. ¿En qué departamento vivía?,13,BOLÍVAR
+c10,10. ¿En qué departamento vivía?,15,BOYACÁ
+c10,10. ¿En qué departamento vivía?,17,CALDAS
+c10,10. ¿En qué departamento vivía?,18,CAQUETÁ
+c10,10. ¿En qué departamento vivía?,19,CAUCA
+c10,10. ¿En qué departamento vivía?,20,CESAR
+c10,10. ¿En qué departamento vivía?,23,CÓRDOBA
+c10,10. ¿En qué departamento vivía?,25,CUNDINAMARCA
+c10,10. ¿En qué departamento vivía?,27,CHOCÓ
+c10,10. ¿En qué departamento vivía?,41,HUILA
+c10,10. ¿En qué departamento vivía?,44,LA GUAJIRA
+c10,10. ¿En qué departamento vivía?,47,MAGDALENA
+c10,10. ¿En qué departamento vivía?,50,META
+c10,10. ¿En qué departamento vivía?,52,NARIÑO
+c10,10. ¿En qué departamento vivía?,54,NORTE DE SANTANDER
+c10,10. ¿En qué departamento vivía?,63,QUINDÍO
+c10,10. ¿En qué departamento vivía?,66,RISARALDA
+c10,10. ¿En qué departamento vivía?,68,SANTANDER
+c10,10. ¿En qué departamento vivía?,70,SUCRE
+c10,10. ¿En qué departamento vivía?,73,TOLIMA
+c10,10. ¿En qué departamento vivía?,76,VALLE DEL CAUCA
+c10,10. ¿En qué departamento vivía?,81,ARAUCA
+c10,10. ¿En qué departamento vivía?,85,CASANARE
+c10,10. ¿En qué departamento vivía?,86,PUTUMAYO
+c10,10. ¿En qué departamento vivía?,88,ARCHIPIÉLAGO DE SAN ANDRÉS PROVIDENCIA Y SANTA CATALINA
+c10,10. ¿En qué departamento vivía?,91,AMAZONAS
+c10,10. ¿En qué departamento vivía?,94,GUAINÍA
+c10,10. ¿En qué departamento vivía?,95,GUAVIARE
+c10,10. ¿En qué departamento vivía?,97,VAUPÉS
+c10,10. ¿En qué departamento vivía?,99,VICHADA
+c10.1,10.1 ¿En que municipio?,5001,MEDELLÍN
+c10.1,10.1 ¿En que municipio?,5002,ABEJORRAL
+c10.1,10.1 ¿En que municipio?,5004,ABRIAQUÍ
+c10.1,10.1 ¿En que municipio?,5021,ALEJANDRÍA
+c10.1,10.1 ¿En que municipio?,5030,AMAGÁ
+c10.1,10.1 ¿En que municipio?,5031,AMALFI
+c10.1,10.1 ¿En que municipio?,5034,ANDES
+c10.1,10.1 ¿En que municipio?,5036,ANGELÓPOLIS
+c10.1,10.1 ¿En que municipio?,5038,ANGOSTURA
+c10.1,10.1 ¿En que municipio?,5040,ANORÍ
+c10.1,10.1 ¿En que municipio?,5042,SANTA FÉ DE ANTIOQUIA
+c10.1,10.1 ¿En que municipio?,5044,ANZÁ
+c10.1,10.1 ¿En que municipio?,5045,APARTADÓ
+c10.1,10.1 ¿En que municipio?,5051,ARBOLETES
+c10.1,10.1 ¿En que municipio?,5055,ARGELIA
+c10.1,10.1 ¿En que municipio?,5059,ARMENIA
+c10.1,10.1 ¿En que municipio?,5079,BARBOSA
+c10.1,10.1 ¿En que municipio?,5086,BELMIRA
+c10.1,10.1 ¿En que municipio?,5088,BELLO
+c10.1,10.1 ¿En que municipio?,5091,BETANIA
+c10.1,10.1 ¿En que municipio?,5093,BETULIA
+c10.1,10.1 ¿En que municipio?,5101,CIUDAD BOLÍVAR
+c10.1,10.1 ¿En que municipio?,5107,BRICEÑO
+c10.1,10.1 ¿En que municipio?,5113,BURITICÁ
+c10.1,10.1 ¿En que municipio?,5120,CÁCERES
+c10.1,10.1 ¿En que municipio?,5125,CAICEDO
+c10.1,10.1 ¿En que municipio?,5129,CALDAS
+c10.1,10.1 ¿En que municipio?,5134,CAMPAMENTO
+c10.1,10.1 ¿En que municipio?,5138,CAÑASGORDAS
+c10.1,10.1 ¿En que municipio?,5142,CARACOLÍ
+c10.1,10.1 ¿En que municipio?,5145,CARAMANTA
+c10.1,10.1 ¿En que municipio?,5147,CAREPA
+c10.1,10.1 ¿En que municipio?,5148,EL CARMEN DE VIBORAL
+c10.1,10.1 ¿En que municipio?,5150,CAROLINA
+c10.1,10.1 ¿En que municipio?,5154,CAUCASIA
+c10.1,10.1 ¿En que municipio?,5172,CHIGORODÓ
+c10.1,10.1 ¿En que municipio?,5190,CISNEROS
+c10.1,10.1 ¿En que municipio?,5197,COCORNÁ
+c10.1,10.1 ¿En que municipio?,5206,CONCEPCIÓN
+c10.1,10.1 ¿En que municipio?,5209,CONCORDIA
+c10.1,10.1 ¿En que municipio?,5212,COPACABANA
+c10.1,10.1 ¿En que municipio?,5234,DABEIBA
+c10.1,10.1 ¿En que municipio?,5237,DONMATÍAS
+c10.1,10.1 ¿En que municipio?,5240,EBÉJICO
+c10.1,10.1 ¿En que municipio?,5250,EL BAGRE
+c10.1,10.1 ¿En que municipio?,5264,ENTRERRÍOS
+c10.1,10.1 ¿En que municipio?,5266,ENVIGADO
+c10.1,10.1 ¿En que municipio?,5282,FREDONIA
+c10.1,10.1 ¿En que municipio?,5284,FRONTINO
+c10.1,10.1 ¿En que municipio?,5306,GIRALDO
+c10.1,10.1 ¿En que municipio?,5308,GIRARDOTA
+c10.1,10.1 ¿En que municipio?,5310,GÓMEZ PLATA
+c10.1,10.1 ¿En que municipio?,5313,GRANADA
+c10.1,10.1 ¿En que municipio?,5315,GUADALUPE
+c10.1,10.1 ¿En que municipio?,5318,GUARNE
+c10.1,10.1 ¿En que municipio?,5321,GUATAPÉ
+c10.1,10.1 ¿En que municipio?,5347,HELICONIA
+c10.1,10.1 ¿En que municipio?,5353,HISPANIA
+c10.1,10.1 ¿En que municipio?,5360,ITAGÜÍ
+c10.1,10.1 ¿En que municipio?,5361,ITUANGO
+c10.1,10.1 ¿En que municipio?,5364,JARDÍN
+c10.1,10.1 ¿En que municipio?,5368,JERICÓ
+c10.1,10.1 ¿En que municipio?,5376,LA CEJA
+c10.1,10.1 ¿En que municipio?,5380,LA ESTRELLA
+c10.1,10.1 ¿En que municipio?,5390,LA PINTADA
+c10.1,10.1 ¿En que municipio?,5400,LA UNIÓN
+c10.1,10.1 ¿En que municipio?,5411,LIBORINA
+c10.1,10.1 ¿En que municipio?,5425,MACEO
+c10.1,10.1 ¿En que municipio?,5440,MARINILLA
+c10.1,10.1 ¿En que municipio?,5467,MONTEBELLO
+c10.1,10.1 ¿En que municipio?,5475,MURINDÓ
+c10.1,10.1 ¿En que municipio?,5480,MUTATÁ
+c10.1,10.1 ¿En que municipio?,5483,NARIÑO
+c10.1,10.1 ¿En que municipio?,5490,NECOCLÍ
+c10.1,10.1 ¿En que municipio?,5495,NECHÍ
+c10.1,10.1 ¿En que municipio?,5501,OLAYA
+c10.1,10.1 ¿En que municipio?,5541,PEÑOL
+c10.1,10.1 ¿En que municipio?,5543,PEQUE
+c10.1,10.1 ¿En que municipio?,5576,PUEBLORRICO
+c10.1,10.1 ¿En que municipio?,5579,PUERTO BERRÍO
+c10.1,10.1 ¿En que municipio?,5585,PUERTO NARE
+c10.1,10.1 ¿En que municipio?,5591,PUERTO TRIUNFO
+c10.1,10.1 ¿En que municipio?,5604,REMEDIOS
+c10.1,10.1 ¿En que municipio?,5607,RETIRO
+c10.1,10.1 ¿En que municipio?,5615,RIONEGRO
+c10.1,10.1 ¿En que municipio?,5628,SABANALARGA
+c10.1,10.1 ¿En que municipio?,5631,SABANETA
+c10.1,10.1 ¿En que municipio?,5642,SALGAR
+c10.1,10.1 ¿En que municipio?,5647,SAN ANDRÉS DE CUERQUÍA
+c10.1,10.1 ¿En que municipio?,5649,SAN CARLOS
+c10.1,10.1 ¿En que municipio?,5652,SAN FRANCISCO
+c10.1,10.1 ¿En que municipio?,5656,SAN JERÓNIMO
+c10.1,10.1 ¿En que municipio?,5658,SAN JOSÉ DE LA MONTAÑA
+c10.1,10.1 ¿En que municipio?,5659,SAN JUAN DE URABÁ
+c10.1,10.1 ¿En que municipio?,5660,SAN LUIS
+c10.1,10.1 ¿En que municipio?,5664,SAN PEDRO DE LOS MILAGROS
+c10.1,10.1 ¿En que municipio?,5665,SAN PEDRO DE URABÁ
+c10.1,10.1 ¿En que municipio?,5667,SAN RAFAEL
+c10.1,10.1 ¿En que municipio?,5670,SAN ROQUE
+c10.1,10.1 ¿En que municipio?,5674,SAN VICENTE FERRER
+c10.1,10.1 ¿En que municipio?,5679,SANTA BÁRBARA
+c10.1,10.1 ¿En que municipio?,5686,SANTA ROSA DE OSOS
+c10.1,10.1 ¿En que municipio?,5690,SANTO DOMINGO
+c10.1,10.1 ¿En que municipio?,5697,EL SANTUARIO
+c10.1,10.1 ¿En que municipio?,5736,SEGOVIA
+c10.1,10.1 ¿En que municipio?,5756,SONSÓN
+c10.1,10.1 ¿En que municipio?,5761,SOPETRÁN
+c10.1,10.1 ¿En que municipio?,5789,TÁMESIS
+c10.1,10.1 ¿En que municipio?,5790,TARAZÁ
+c10.1,10.1 ¿En que municipio?,5792,TARSO
+c10.1,10.1 ¿En que municipio?,5809,TITIRIBÍ
+c10.1,10.1 ¿En que municipio?,5819,TOLEDO
+c10.1,10.1 ¿En que municipio?,5837,TURBO
+c10.1,10.1 ¿En que municipio?,5842,URAMITA
+c10.1,10.1 ¿En que municipio?,5847,URRAO
+c10.1,10.1 ¿En que municipio?,5854,VALDIVIA
+c10.1,10.1 ¿En que municipio?,5856,VALPARAÍSO
+c10.1,10.1 ¿En que municipio?,5858,VEGACHÍ
+c10.1,10.1 ¿En que municipio?,5861,VENECIA
+c10.1,10.1 ¿En que municipio?,5873,VIGÍA DEL FUERTE
+c10.1,10.1 ¿En que municipio?,5885,YALÍ
+c10.1,10.1 ¿En que municipio?,5887,YARUMAL
+c10.1,10.1 ¿En que municipio?,5890,YOLOMBÓ
+c10.1,10.1 ¿En que municipio?,5893,YONDÓ
+c10.1,10.1 ¿En que municipio?,5895,ZARAGOZA
+c10.1,10.1 ¿En que municipio?,8001,BARRANQUILLA
+c10.1,10.1 ¿En que municipio?,8078,BARANOA
+c10.1,10.1 ¿En que municipio?,8137,CAMPO DE LA CRUZ
+c10.1,10.1 ¿En que municipio?,8141,CANDELARIA
+c10.1,10.1 ¿En que municipio?,8296,GALAPA
+c10.1,10.1 ¿En que municipio?,8372,JUAN DE ACOSTA
+c10.1,10.1 ¿En que municipio?,8421,LURUACO
+c10.1,10.1 ¿En que municipio?,8433,MALAMBO
+c10.1,10.1 ¿En que municipio?,8436,MANATÍ
+c10.1,10.1 ¿En que municipio?,8520,PALMAR DE VARELA
+c10.1,10.1 ¿En que municipio?,8549,PIOJÓ
+c10.1,10.1 ¿En que municipio?,8558,POLONUEVO
+c10.1,10.1 ¿En que municipio?,8560,PONEDERA
+c10.1,10.1 ¿En que municipio?,8573,PUERTO COLOMBIA
+c10.1,10.1 ¿En que municipio?,8606,REPELÓN
+c10.1,10.1 ¿En que municipio?,8634,SABANAGRANDE
+c10.1,10.1 ¿En que municipio?,8638,SABANALARGA
+c10.1,10.1 ¿En que municipio?,8675,SANTA LUCÍA
+c10.1,10.1 ¿En que municipio?,8685,SANTO TOMÁS
+c10.1,10.1 ¿En que municipio?,8758,SOLEDAD
+c10.1,10.1 ¿En que municipio?,8770,SUAN
+c10.1,10.1 ¿En que municipio?,8832,TUBARÁ
+c10.1,10.1 ¿En que municipio?,8849,USIACURÍ
+c10.1,10.1 ¿En que municipio?,11001,BOGOTÁ D.C.
+c10.1,10.1 ¿En que municipio?,13001,CARTAGENA DE INDIAS
+c10.1,10.1 ¿En que municipio?,13006,ACHÍ
+c10.1,10.1 ¿En que municipio?,13030,ALTOS DEL ROSARIO
+c10.1,10.1 ¿En que municipio?,13042,ARENAL
+c10.1,10.1 ¿En que municipio?,13052,ARJONA
+c10.1,10.1 ¿En que municipio?,13062,ARROYOHONDO
+c10.1,10.1 ¿En que municipio?,13074,BARRANCO DE LOBA
+c10.1,10.1 ¿En que municipio?,13140,CALAMAR
+c10.1,10.1 ¿En que municipio?,13160,CANTAGALLO
+c10.1,10.1 ¿En que municipio?,13188,CICUCO
+c10.1,10.1 ¿En que municipio?,13212,CÓRDOBA
+c10.1,10.1 ¿En que municipio?,13222,CLEMENCIA
+c10.1,10.1 ¿En que municipio?,13244,EL CARMEN DE BOLÍVAR
+c10.1,10.1 ¿En que municipio?,13248,EL GUAMO
+c10.1,10.1 ¿En que municipio?,13268,EL PEÑÓN
+c10.1,10.1 ¿En que municipio?,13300,HATILLO DE LOBA
+c10.1,10.1 ¿En que municipio?,13430,MAGANGUÉ
+c10.1,10.1 ¿En que municipio?,13433,MAHATES
+c10.1,10.1 ¿En que municipio?,13440,MARGARITA
+c10.1,10.1 ¿En que municipio?,13442,MARÍA LA BAJA
+c10.1,10.1 ¿En que municipio?,13458,MONTECRISTO
+c10.1,10.1 ¿En que municipio?,13468,SANTA CRUZ DE MOMPOX
+c10.1,10.1 ¿En que municipio?,13473,MORALES
+c10.1,10.1 ¿En que municipio?,13490,NOROSÍ
+c10.1,10.1 ¿En que municipio?,13549,PINILLOS
+c10.1,10.1 ¿En que municipio?,13580,REGIDOR
+c10.1,10.1 ¿En que municipio?,13600,RÍO VIEJO
+c10.1,10.1 ¿En que municipio?,13620,SAN CRISTÓBAL
+c10.1,10.1 ¿En que municipio?,13647,SAN ESTANISLAO
+c10.1,10.1 ¿En que municipio?,13650,SAN FERNANDO
+c10.1,10.1 ¿En que municipio?,13654,SAN JACINTO
+c10.1,10.1 ¿En que municipio?,13655,SAN JACINTO DEL CAUCA
+c10.1,10.1 ¿En que municipio?,13657,SAN JUAN NEPOMUCENO
+c10.1,10.1 ¿En que municipio?,13667,SAN MARTÍN DE LOBA
+c10.1,10.1 ¿En que municipio?,13670,SAN PABLO
+c10.1,10.1 ¿En que municipio?,13673,SANTA CATALINA
+c10.1,10.1 ¿En que municipio?,13683,SANTA ROSA
+c10.1,10.1 ¿En que municipio?,13688,SANTA ROSA DEL SUR
+c10.1,10.1 ¿En que municipio?,13744,SIMITÍ
+c10.1,10.1 ¿En que municipio?,13760,SOPLAVIENTO
+c10.1,10.1 ¿En que municipio?,13780,TALAIGUA NUEVO
+c10.1,10.1 ¿En que municipio?,13810,TIQUISIO
+c10.1,10.1 ¿En que municipio?,13836,TURBACO
+c10.1,10.1 ¿En que municipio?,13838,TURBANÁ
+c10.1,10.1 ¿En que municipio?,13873,VILLANUEVA
+c10.1,10.1 ¿En que municipio?,13894,ZAMBRANO
+c10.1,10.1 ¿En que municipio?,15001,TUNJA
+c10.1,10.1 ¿En que municipio?,15022,ALMEIDA
+c10.1,10.1 ¿En que municipio?,15047,AQUITANIA
+c10.1,10.1 ¿En que municipio?,15051,ARCABUCO
+c10.1,10.1 ¿En que municipio?,15087,BELÉN
+c10.1,10.1 ¿En que municipio?,15090,BERBEO
+c10.1,10.1 ¿En que municipio?,15092,BETÉITIVA
+c10.1,10.1 ¿En que municipio?,15097,BOAVITA
+c10.1,10.1 ¿En que municipio?,15104,BOYACÁ
+c10.1,10.1 ¿En que municipio?,15106,BRICEÑO
+c10.1,10.1 ¿En que municipio?,15109,BUENAVISTA
+c10.1,10.1 ¿En que municipio?,15114,BUSBANZÁ
+c10.1,10.1 ¿En que municipio?,15131,CALDAS
+c10.1,10.1 ¿En que municipio?,15135,CAMPOHERMOSO
+c10.1,10.1 ¿En que municipio?,15162,CERINZA
+c10.1,10.1 ¿En que municipio?,15172,CHINAVITA
+c10.1,10.1 ¿En que municipio?,15176,CHIQUINQUIRÁ
+c10.1,10.1 ¿En que municipio?,15180,CHISCAS
+c10.1,10.1 ¿En que municipio?,15183,CHITA
+c10.1,10.1 ¿En que municipio?,15185,CHITARAQUE
+c10.1,10.1 ¿En que municipio?,15187,CHIVATÁ
+c10.1,10.1 ¿En que municipio?,15189,CIÉNEGA
+c10.1,10.1 ¿En que municipio?,15204,CÓMBITA
+c10.1,10.1 ¿En que municipio?,15212,COPER
+c10.1,10.1 ¿En que municipio?,15215,CORRALES
+c10.1,10.1 ¿En que municipio?,15218,COVARACHÍA
+c10.1,10.1 ¿En que municipio?,15223,CUBARÁ
+c10.1,10.1 ¿En que municipio?,15224,CUCAITA
+c10.1,10.1 ¿En que municipio?,15226,CUÍTIVA
+c10.1,10.1 ¿En que municipio?,15232,CHÍQUIZA
+c10.1,10.1 ¿En que municipio?,15236,CHIVOR
+c10.1,10.1 ¿En que municipio?,15238,DUITAMA
+c10.1,10.1 ¿En que municipio?,15244,EL COCUY
+c10.1,10.1 ¿En que municipio?,15248,EL ESPINO
+c10.1,10.1 ¿En que municipio?,15272,FIRAVITOBA
+c10.1,10.1 ¿En que municipio?,15276,FLORESTA
+c10.1,10.1 ¿En que municipio?,15293,GACHANTIVÁ
+c10.1,10.1 ¿En que municipio?,15296,GÁMEZA
+c10.1,10.1 ¿En que municipio?,15299,GARAGOA
+c10.1,10.1 ¿En que municipio?,15317,GUACAMAYAS
+c10.1,10.1 ¿En que municipio?,15322,GUATEQUE
+c10.1,10.1 ¿En que municipio?,15325,GUAYATÁ
+c10.1,10.1 ¿En que municipio?,15332,GÜICÁN DE LA SIERRA
+c10.1,10.1 ¿En que municipio?,15362,IZA
+c10.1,10.1 ¿En que municipio?,15367,JENESANO
+c10.1,10.1 ¿En que municipio?,15368,JERICÓ
+c10.1,10.1 ¿En que municipio?,15377,LABRANZAGRANDE
+c10.1,10.1 ¿En que municipio?,15380,LA CAPILLA
+c10.1,10.1 ¿En que municipio?,15401,LA VICTORIA
+c10.1,10.1 ¿En que municipio?,15403,LA UVITA
+c10.1,10.1 ¿En que municipio?,15407,VILLA DE LEYVA
+c10.1,10.1 ¿En que municipio?,15425,MACANAL
+c10.1,10.1 ¿En que municipio?,15442,MARIPÍ
+c10.1,10.1 ¿En que municipio?,15455,MIRAFLORES
+c10.1,10.1 ¿En que municipio?,15464,MONGUA
+c10.1,10.1 ¿En que municipio?,15466,MONGUÍ
+c10.1,10.1 ¿En que municipio?,15469,MONIQUIRÁ
+c10.1,10.1 ¿En que municipio?,15476,MOTAVITA
+c10.1,10.1 ¿En que municipio?,15480,MUZO
+c10.1,10.1 ¿En que municipio?,15491,NOBSA
+c10.1,10.1 ¿En que municipio?,15494,NUEVO COLÓN
+c10.1,10.1 ¿En que municipio?,15500,OICATÁ
+c10.1,10.1 ¿En que municipio?,15507,OTANCHE
+c10.1,10.1 ¿En que municipio?,15511,PACHAVITA
+c10.1,10.1 ¿En que municipio?,15514,PÁEZ
+c10.1,10.1 ¿En que municipio?,15516,PAIPA
+c10.1,10.1 ¿En que municipio?,15518,PAJARITO
+c10.1,10.1 ¿En que municipio?,15522,PANQUEBA
+c10.1,10.1 ¿En que municipio?,15531,PAUNA
+c10.1,10.1 ¿En que municipio?,15533,PAYA
+c10.1,10.1 ¿En que municipio?,15537,PAZ DE RÍO
+c10.1,10.1 ¿En que municipio?,15542,PESCA
+c10.1,10.1 ¿En que municipio?,15550,PISBA
+c10.1,10.1 ¿En que municipio?,15572,PUERTO BOYACÁ
+c10.1,10.1 ¿En que municipio?,15580,QUÍPAMA
+c10.1,10.1 ¿En que municipio?,15599,RAMIRIQUÍ
+c10.1,10.1 ¿En que municipio?,15600,RÁQUIRA
+c10.1,10.1 ¿En que municipio?,15621,RONDÓN
+c10.1,10.1 ¿En que municipio?,15632,SABOYÁ
+c10.1,10.1 ¿En que municipio?,15638,SÁCHICA
+c10.1,10.1 ¿En que municipio?,15646,SAMACÁ
+c10.1,10.1 ¿En que municipio?,15660,SAN EDUARDO
+c10.1,10.1 ¿En que municipio?,15664,SAN JOSÉ DE PARE
+c10.1,10.1 ¿En que municipio?,15667,SAN LUIS DE GACENO
+c10.1,10.1 ¿En que municipio?,15673,SAN MATEO
+c10.1,10.1 ¿En que municipio?,15676,SAN MIGUEL DE SEMA
+c10.1,10.1 ¿En que municipio?,15681,SAN PABLO DE BORBUR
+c10.1,10.1 ¿En que municipio?,15686,SANTANA
+c10.1,10.1 ¿En que municipio?,15690,SANTA MARÍA
+c10.1,10.1 ¿En que municipio?,15693,SANTA ROSA DE VITERBO
+c10.1,10.1 ¿En que municipio?,15696,SANTA SOFÍA
+c10.1,10.1 ¿En que municipio?,15720,SATIVANORTE
+c10.1,10.1 ¿En que municipio?,15723,SATIVASUR
+c10.1,10.1 ¿En que municipio?,15740,SIACHOQUE
+c10.1,10.1 ¿En que municipio?,15753,SOATÁ
+c10.1,10.1 ¿En que municipio?,15755,SOCOTÁ
+c10.1,10.1 ¿En que municipio?,15757,SOCHA
+c10.1,10.1 ¿En que municipio?,15759,SOGAMOSO
+c10.1,10.1 ¿En que municipio?,15761,SOMONDOCO
+c10.1,10.1 ¿En que municipio?,15762,SORA
+c10.1,10.1 ¿En que municipio?,15763,SOTAQUIRÁ
+c10.1,10.1 ¿En que municipio?,15764,SORACÁ
+c10.1,10.1 ¿En que municipio?,15774,SUSACÓN
+c10.1,10.1 ¿En que municipio?,15776,SUTAMARCHÁN
+c10.1,10.1 ¿En que municipio?,15778,SUTATENZA
+c10.1,10.1 ¿En que municipio?,15790,TASCO
+c10.1,10.1 ¿En que municipio?,15798,TENZA
+c10.1,10.1 ¿En que municipio?,15804,TIBANÁ
+c10.1,10.1 ¿En que municipio?,15806,TIBASOSA
+c10.1,10.1 ¿En que municipio?,15808,TINJACÁ
+c10.1,10.1 ¿En que municipio?,15810,TIPACOQUE
+c10.1,10.1 ¿En que municipio?,15814,TOCA
+c10.1,10.1 ¿En que municipio?,15816,TOGÜÍ
+c10.1,10.1 ¿En que municipio?,15820,TÓPAGA
+c10.1,10.1 ¿En que municipio?,15822,TOTA
+c10.1,10.1 ¿En que municipio?,15832,TUNUNGUÁ
+c10.1,10.1 ¿En que municipio?,15835,TURMEQUÉ
+c10.1,10.1 ¿En que municipio?,15837,TUTA
+c10.1,10.1 ¿En que municipio?,15839,TUTAZÁ
+c10.1,10.1 ¿En que municipio?,15842,ÚMBITA
+c10.1,10.1 ¿En que municipio?,15861,VENTAQUEMADA
+c10.1,10.1 ¿En que municipio?,15879,VIRACACHÁ
+c10.1,10.1 ¿En que municipio?,15897,ZETAQUIRA
+c10.1,10.1 ¿En que municipio?,17001,MANIZALES
+c10.1,10.1 ¿En que municipio?,17013,AGUADAS
+c10.1,10.1 ¿En que municipio?,17042,ANSERMA
+c10.1,10.1 ¿En que municipio?,17050,ARANZAZU
+c10.1,10.1 ¿En que municipio?,17088,BELALCÁZAR
+c10.1,10.1 ¿En que municipio?,17174,CHINCHINÁ
+c10.1,10.1 ¿En que municipio?,17272,FILADELFIA
+c10.1,10.1 ¿En que municipio?,17380,LA DORADA
+c10.1,10.1 ¿En que municipio?,17388,LA MERCED
+c10.1,10.1 ¿En que municipio?,17433,MANZANARES
+c10.1,10.1 ¿En que municipio?,17442,MARMATO
+c10.1,10.1 ¿En que municipio?,17444,MARQUETALIA
+c10.1,10.1 ¿En que municipio?,17446,MARULANDA
+c10.1,10.1 ¿En que municipio?,17486,NEIRA
+c10.1,10.1 ¿En que municipio?,17495,NORCASIA
+c10.1,10.1 ¿En que municipio?,17513,PÁCORA
+c10.1,10.1 ¿En que municipio?,17524,PALESTINA
+c10.1,10.1 ¿En que municipio?,17541,PENSILVANIA
+c10.1,10.1 ¿En que municipio?,17614,RIOSUCIO
+c10.1,10.1 ¿En que municipio?,17616,RISARALDA
+c10.1,10.1 ¿En que municipio?,17653,SALAMINA
+c10.1,10.1 ¿En que municipio?,17662,SAMANÁ
+c10.1,10.1 ¿En que municipio?,17665,SAN JOSÉ
+c10.1,10.1 ¿En que municipio?,17777,SUPÍA
+c10.1,10.1 ¿En que municipio?,17867,VICTORIA
+c10.1,10.1 ¿En que municipio?,17873,VILLAMARÍA
+c10.1,10.1 ¿En que municipio?,17877,VITERBO
+c10.1,10.1 ¿En que municipio?,18001,FLORENCIA
+c10.1,10.1 ¿En que municipio?,18029,ALBANIA
+c10.1,10.1 ¿En que municipio?,18094,BELÉN DE LOS ANDAQUÍES
+c10.1,10.1 ¿En que municipio?,18150,CARTAGENA DEL CHAIRÁ
+c10.1,10.1 ¿En que municipio?,18205,CURILLO
+c10.1,10.1 ¿En que municipio?,18247,EL DONCELLO
+c10.1,10.1 ¿En que municipio?,18256,EL PAUJÍL
+c10.1,10.1 ¿En que municipio?,18410,LA MONTAÑITA
+c10.1,10.1 ¿En que municipio?,18460,MILÁN
+c10.1,10.1 ¿En que municipio?,18479,MORELIA
+c10.1,10.1 ¿En que municipio?,18592,PUERTO RICO
+c10.1,10.1 ¿En que municipio?,18610,SAN JOSÉ DEL FRAGUA
+c10.1,10.1 ¿En que municipio?,18753,SAN VICENTE DEL CAGUÁN
+c10.1,10.1 ¿En que municipio?,18756,SOLANO
+c10.1,10.1 ¿En que municipio?,18785,SOLITA
+c10.1,10.1 ¿En que municipio?,18860,VALPARAÍSO
+c10.1,10.1 ¿En que municipio?,19001,POPAYÁN
+c10.1,10.1 ¿En que municipio?,19022,ALMAGUER
+c10.1,10.1 ¿En que municipio?,19050,ARGELIA
+c10.1,10.1 ¿En que municipio?,19075,BALBOA
+c10.1,10.1 ¿En que municipio?,19100,BOLÍVAR
+c10.1,10.1 ¿En que municipio?,19110,BUENOS AIRES
+c10.1,10.1 ¿En que municipio?,19130,CAJIBÍO
+c10.1,10.1 ¿En que municipio?,19137,CALDONO
+c10.1,10.1 ¿En que municipio?,19142,CALOTO
+c10.1,10.1 ¿En que municipio?,19212,CORINTO
+c10.1,10.1 ¿En que municipio?,19256,EL TAMBO
+c10.1,10.1 ¿En que municipio?,19290,FLORENCIA
+c10.1,10.1 ¿En que municipio?,19300,GUACHENÉ
+c10.1,10.1 ¿En que municipio?,19318,GUAPI
+c10.1,10.1 ¿En que municipio?,19355,INZÁ
+c10.1,10.1 ¿En que municipio?,19364,JAMBALÓ
+c10.1,10.1 ¿En que municipio?,19392,LA SIERRA
+c10.1,10.1 ¿En que municipio?,19397,LA VEGA
+c10.1,10.1 ¿En que municipio?,19418,LÓPEZ DE MICAY
+c10.1,10.1 ¿En que municipio?,19450,MERCADERES
+c10.1,10.1 ¿En que municipio?,19455,MIRANDA
+c10.1,10.1 ¿En que municipio?,19473,MORALES
+c10.1,10.1 ¿En que municipio?,19513,PADILLA
+c10.1,10.1 ¿En que municipio?,19517,PÁEZ
+c10.1,10.1 ¿En que municipio?,19532,PATÍA
+c10.1,10.1 ¿En que municipio?,19533,PIAMONTE
+c10.1,10.1 ¿En que municipio?,19548,PIENDAMÓ - TUNÍA
+c10.1,10.1 ¿En que municipio?,19573,PUERTO TEJADA
+c10.1,10.1 ¿En que municipio?,19585,PURACÉ
+c10.1,10.1 ¿En que municipio?,19622,ROSAS
+c10.1,10.1 ¿En que municipio?,19693,SAN SEBASTIÁN
+c10.1,10.1 ¿En que municipio?,19698,SANTANDER DE QUILICHAO
+c10.1,10.1 ¿En que municipio?,19701,SANTA ROSA
+c10.1,10.1 ¿En que municipio?,19743,SILVIA
+c10.1,10.1 ¿En que municipio?,19760,SOTARÁ PAISPAMBA
+c10.1,10.1 ¿En que municipio?,19780,SUÁREZ
+c10.1,10.1 ¿En que municipio?,19785,SUCRE
+c10.1,10.1 ¿En que municipio?,19807,TIMBÍO
+c10.1,10.1 ¿En que municipio?,19809,TIMBIQUÍ
+c10.1,10.1 ¿En que municipio?,19821,TORIBÍO
+c10.1,10.1 ¿En que municipio?,19824,TOTORÓ
+c10.1,10.1 ¿En que municipio?,19845,VILLA RICA
+c10.1,10.1 ¿En que municipio?,20001,VALLEDUPAR
+c10.1,10.1 ¿En que municipio?,20011,AGUACHICA
+c10.1,10.1 ¿En que municipio?,20013,AGUSTÍN CODAZZI
+c10.1,10.1 ¿En que municipio?,20032,ASTREA
+c10.1,10.1 ¿En que municipio?,20045,BECERRIL
+c10.1,10.1 ¿En que municipio?,20060,BOSCONIA
+c10.1,10.1 ¿En que municipio?,20175,CHIMICHAGUA
+c10.1,10.1 ¿En que municipio?,20178,CHIRIGUANÁ
+c10.1,10.1 ¿En que municipio?,20228,CURUMANÍ
+c10.1,10.1 ¿En que municipio?,20238,EL COPEY
+c10.1,10.1 ¿En que municipio?,20250,EL PASO
+c10.1,10.1 ¿En que municipio?,20295,GAMARRA
+c10.1,10.1 ¿En que municipio?,20310,GONZÁLEZ
+c10.1,10.1 ¿En que municipio?,20383,LA GLORIA
+c10.1,10.1 ¿En que municipio?,20400,LA JAGUA DE IBIRICO
+c10.1,10.1 ¿En que municipio?,20443,MANAURE BALCÓN DEL CESAR
+c10.1,10.1 ¿En que municipio?,20517,PAILITAS
+c10.1,10.1 ¿En que municipio?,20550,PELAYA
+c10.1,10.1 ¿En que municipio?,20570,PUEBLO BELLO
+c10.1,10.1 ¿En que municipio?,20614,RÍO DE ORO
+c10.1,10.1 ¿En que municipio?,20621,LA PAZ
+c10.1,10.1 ¿En que municipio?,20710,SAN ALBERTO
+c10.1,10.1 ¿En que municipio?,20750,SAN DIEGO
+c10.1,10.1 ¿En que municipio?,20770,SAN MARTÍN
+c10.1,10.1 ¿En que municipio?,20787,TAMALAMEQUE
+c10.1,10.1 ¿En que municipio?,23001,MONTERÍA
+c10.1,10.1 ¿En que municipio?,23068,AYAPEL
+c10.1,10.1 ¿En que municipio?,23079,BUENAVISTA
+c10.1,10.1 ¿En que municipio?,23090,CANALETE
+c10.1,10.1 ¿En que municipio?,23162,CERETÉ
+c10.1,10.1 ¿En que municipio?,23168,CHIMÁ
+c10.1,10.1 ¿En que municipio?,23182,CHINÚ
+c10.1,10.1 ¿En que municipio?,23189,CIÉNAGA DE ORO
+c10.1,10.1 ¿En que municipio?,23300,COTORRA
+c10.1,10.1 ¿En que municipio?,23350,LA APARTADA
+c10.1,10.1 ¿En que municipio?,23417,LORICA
+c10.1,10.1 ¿En que municipio?,23419,LOS CÓRDOBAS
+c10.1,10.1 ¿En que municipio?,23464,MOMIL
+c10.1,10.1 ¿En que municipio?,23466,MONTELÍBANO
+c10.1,10.1 ¿En que municipio?,23500,MOÑITOS
+c10.1,10.1 ¿En que municipio?,23555,PLANETA RICA
+c10.1,10.1 ¿En que municipio?,23570,PUEBLO NUEVO
+c10.1,10.1 ¿En que municipio?,23574,PUERTO ESCONDIDO
+c10.1,10.1 ¿En que municipio?,23580,PUERTO LIBERTADOR
+c10.1,10.1 ¿En que municipio?,23586,PURÍSIMA DE LA CONCEPCIÓN
+c10.1,10.1 ¿En que municipio?,23660,SAHAGÚN
+c10.1,10.1 ¿En que municipio?,23670,SAN ANDRÉS DE SOTAVENTO
+c10.1,10.1 ¿En que municipio?,23672,SAN ANTERO
+c10.1,10.1 ¿En que municipio?,23675,SAN BERNARDO DEL VIENTO
+c10.1,10.1 ¿En que municipio?,23678,SAN CARLOS
+c10.1,10.1 ¿En que municipio?,23682,SAN JOSÉ DE URÉ
+c10.1,10.1 ¿En que municipio?,23686,SAN PELAYO
+c10.1,10.1 ¿En que municipio?,23807,TIERRALTA
+c10.1,10.1 ¿En que municipio?,23815,TUCHÍN
+c10.1,10.1 ¿En que municipio?,23855,VALENCIA
+c10.1,10.1 ¿En que municipio?,25001,AGUA DE DIOS
+c10.1,10.1 ¿En que municipio?,25019,ALBÁN
+c10.1,10.1 ¿En que municipio?,25035,ANAPOIMA
+c10.1,10.1 ¿En que municipio?,25040,ANOLAIMA
+c10.1,10.1 ¿En que municipio?,25053,ARBELÁEZ
+c10.1,10.1 ¿En que municipio?,25086,BELTRÁN
+c10.1,10.1 ¿En que municipio?,25095,BITUIMA
+c10.1,10.1 ¿En que municipio?,25099,BOJACÁ
+c10.1,10.1 ¿En que municipio?,25120,CABRERA
+c10.1,10.1 ¿En que municipio?,25123,CACHIPAY
+c10.1,10.1 ¿En que municipio?,25126,CAJICÁ
+c10.1,10.1 ¿En que municipio?,25148,CAPARRAPÍ
+c10.1,10.1 ¿En que municipio?,25151,CÁQUEZA
+c10.1,10.1 ¿En que municipio?,25154,CARMEN DE CARUPA
+c10.1,10.1 ¿En que municipio?,25168,CHAGUANÍ
+c10.1,10.1 ¿En que municipio?,25175,CHÍA
+c10.1,10.1 ¿En que municipio?,25178,CHIPAQUE
+c10.1,10.1 ¿En que municipio?,25181,CHOACHÍ
+c10.1,10.1 ¿En que municipio?,25183,CHOCONTÁ
+c10.1,10.1 ¿En que municipio?,25200,COGUA
+c10.1,10.1 ¿En que municipio?,25214,COTA
+c10.1,10.1 ¿En que municipio?,25224,CUCUNUBÁ
+c10.1,10.1 ¿En que municipio?,25245,EL COLEGIO
+c10.1,10.1 ¿En que municipio?,25258,EL PEÑÓN
+c10.1,10.1 ¿En que municipio?,25260,EL ROSAL
+c10.1,10.1 ¿En que municipio?,25269,FACATATIVÁ
+c10.1,10.1 ¿En que municipio?,25279,FÓMEQUE
+c10.1,10.1 ¿En que municipio?,25281,FOSCA
+c10.1,10.1 ¿En que municipio?,25286,FUNZA
+c10.1,10.1 ¿En que municipio?,25288,FÚQUENE
+c10.1,10.1 ¿En que municipio?,25290,FUSAGASUGÁ
+c10.1,10.1 ¿En que municipio?,25293,GACHALÁ
+c10.1,10.1 ¿En que municipio?,25295,GACHANCIPÁ
+c10.1,10.1 ¿En que municipio?,25297,GACHETÁ
+c10.1,10.1 ¿En que municipio?,25299,GAMA
+c10.1,10.1 ¿En que municipio?,25307,GIRARDOT
+c10.1,10.1 ¿En que municipio?,25312,GRANADA
+c10.1,10.1 ¿En que municipio?,25317,GUACHETÁ
+c10.1,10.1 ¿En que municipio?,25320,GUADUAS
+c10.1,10.1 ¿En que municipio?,25322,GUASCA
+c10.1,10.1 ¿En que municipio?,25324,GUATAQUÍ
+c10.1,10.1 ¿En que municipio?,25326,GUATAVITA
+c10.1,10.1 ¿En que municipio?,25328,GUAYABAL DE SÍQUIMA
+c10.1,10.1 ¿En que municipio?,25335,GUAYABETAL
+c10.1,10.1 ¿En que municipio?,25339,GUTIÉRREZ
+c10.1,10.1 ¿En que municipio?,25368,JERUSALÉN
+c10.1,10.1 ¿En que municipio?,25372,JUNÍN
+c10.1,10.1 ¿En que municipio?,25377,LA CALERA
+c10.1,10.1 ¿En que municipio?,25386,LA MESA
+c10.1,10.1 ¿En que municipio?,25394,LA PALMA
+c10.1,10.1 ¿En que municipio?,25398,LA PEÑA
+c10.1,10.1 ¿En que municipio?,25402,LA VEGA
+c10.1,10.1 ¿En que municipio?,25407,LENGUAZAQUE
+c10.1,10.1 ¿En que municipio?,25426,MACHETÁ
+c10.1,10.1 ¿En que municipio?,25430,MADRID
+c10.1,10.1 ¿En que municipio?,25436,MANTA
+c10.1,10.1 ¿En que municipio?,25438,MEDINA
+c10.1,10.1 ¿En que municipio?,25473,MOSQUERA
+c10.1,10.1 ¿En que municipio?,25483,NARIÑO
+c10.1,10.1 ¿En que municipio?,25486,NEMOCÓN
+c10.1,10.1 ¿En que municipio?,25488,NILO
+c10.1,10.1 ¿En que municipio?,25489,NIMAIMA
+c10.1,10.1 ¿En que municipio?,25491,NOCAIMA
+c10.1,10.1 ¿En que municipio?,25506,VENECIA
+c10.1,10.1 ¿En que municipio?,25513,PACHO
+c10.1,10.1 ¿En que municipio?,25518,PAIME
+c10.1,10.1 ¿En que municipio?,25524,PANDI
+c10.1,10.1 ¿En que municipio?,25530,PARATEBUENO
+c10.1,10.1 ¿En que municipio?,25535,PASCA
+c10.1,10.1 ¿En que municipio?,25572,PUERTO SALGAR
+c10.1,10.1 ¿En que municipio?,25580,PULÍ
+c10.1,10.1 ¿En que municipio?,25592,QUEBRADANEGRA
+c10.1,10.1 ¿En que municipio?,25594,QUETAME
+c10.1,10.1 ¿En que municipio?,25596,QUIPILE
+c10.1,10.1 ¿En que municipio?,25599,APULO
+c10.1,10.1 ¿En que municipio?,25612,RICAURTE
+c10.1,10.1 ¿En que municipio?,25645,SAN ANTONIO DEL TEQUENDAMA
+c10.1,10.1 ¿En que municipio?,25649,SAN BERNARDO
+c10.1,10.1 ¿En que municipio?,25653,SAN CAYETANO
+c10.1,10.1 ¿En que municipio?,25658,SAN FRANCISCO
+c10.1,10.1 ¿En que municipio?,25662,SAN JUAN DE RIOSECO
+c10.1,10.1 ¿En que municipio?,25718,SASAIMA
+c10.1,10.1 ¿En que municipio?,25736,SESQUILÉ
+c10.1,10.1 ¿En que municipio?,25740,SIBATÉ
+c10.1,10.1 ¿En que municipio?,25743,SILVANIA
+c10.1,10.1 ¿En que municipio?,25745,SIMIJACA
+c10.1,10.1 ¿En que municipio?,25754,SOACHA
+c10.1,10.1 ¿En que municipio?,25758,SOPÓ
+c10.1,10.1 ¿En que municipio?,25769,SUBACHOQUE
+c10.1,10.1 ¿En que municipio?,25772,SUESCA
+c10.1,10.1 ¿En que municipio?,25777,SUPATÁ
+c10.1,10.1 ¿En que municipio?,25779,SUSA
+c10.1,10.1 ¿En que municipio?,25781,SUTATAUSA
+c10.1,10.1 ¿En que municipio?,25785,TABIO
+c10.1,10.1 ¿En que municipio?,25793,TAUSA
+c10.1,10.1 ¿En que municipio?,25797,TENA
+c10.1,10.1 ¿En que municipio?,25799,TENJO
+c10.1,10.1 ¿En que municipio?,25805,TIBACUY
+c10.1,10.1 ¿En que municipio?,25807,TIBIRITA
+c10.1,10.1 ¿En que municipio?,25815,TOCAIMA
+c10.1,10.1 ¿En que municipio?,25817,TOCANCIPÁ
+c10.1,10.1 ¿En que municipio?,25823,TOPAIPÍ
+c10.1,10.1 ¿En que municipio?,25839,UBALÁ
+c10.1,10.1 ¿En que municipio?,25841,UBAQUE
+c10.1,10.1 ¿En que municipio?,25843,VILLA DE SAN DIEGO DE UBATÉ
+c10.1,10.1 ¿En que municipio?,25845,UNE
+c10.1,10.1 ¿En que municipio?,25851,ÚTICA
+c10.1,10.1 ¿En que municipio?,25862,VERGARA
+c10.1,10.1 ¿En que municipio?,25867,VIANÍ
+c10.1,10.1 ¿En que municipio?,25871,VILLAGÓMEZ
+c10.1,10.1 ¿En que municipio?,25873,VILLAPINZÓN
+c10.1,10.1 ¿En que municipio?,25875,VILLETA
+c10.1,10.1 ¿En que municipio?,25878,VIOTÁ
+c10.1,10.1 ¿En que municipio?,25885,YACOPÍ
+c10.1,10.1 ¿En que municipio?,25898,ZIPACÓN
+c10.1,10.1 ¿En que municipio?,25899,ZIPAQUIRÁ
+c10.1,10.1 ¿En que municipio?,27001,QUIBDÓ
+c10.1,10.1 ¿En que municipio?,27006,ACANDÍ
+c10.1,10.1 ¿En que municipio?,27025,ALTO BAUDÓ
+c10.1,10.1 ¿En que municipio?,27050,ATRATO
+c10.1,10.1 ¿En que municipio?,27073,BAGADÓ
+c10.1,10.1 ¿En que municipio?,27075,BAHÍA SOLANO
+c10.1,10.1 ¿En que municipio?,27077,BAJO BAUDÓ
+c10.1,10.1 ¿En que municipio?,27099,BOJAYÁ
+c10.1,10.1 ¿En que municipio?,27135,EL CANTÓN DEL SAN PABLO
+c10.1,10.1 ¿En que municipio?,27150,CARMEN DEL DARIÉN
+c10.1,10.1 ¿En que municipio?,27160,CÉRTEGUI
+c10.1,10.1 ¿En que municipio?,27205,CONDOTO
+c10.1,10.1 ¿En que municipio?,27245,EL CARMEN DE ATRATO
+c10.1,10.1 ¿En que municipio?,27250,EL LITORAL DEL SAN JUAN
+c10.1,10.1 ¿En que municipio?,27361,ISTMINA
+c10.1,10.1 ¿En que municipio?,27372,JURADÓ
+c10.1,10.1 ¿En que municipio?,27413,LLORÓ
+c10.1,10.1 ¿En que municipio?,27425,MEDIO ATRATO
+c10.1,10.1 ¿En que municipio?,27430,MEDIO BAUDÓ
+c10.1,10.1 ¿En que municipio?,27450,MEDIO SAN JUAN
+c10.1,10.1 ¿En que municipio?,27491,NÓVITA
+c10.1,10.1 ¿En que municipio?,27495,NUQUÍ
+c10.1,10.1 ¿En que municipio?,27580,RÍO IRÓ
+c10.1,10.1 ¿En que municipio?,27600,RÍO QUITO
+c10.1,10.1 ¿En que municipio?,27615,RIOSUCIO
+c10.1,10.1 ¿En que municipio?,27660,SAN JOSÉ DEL PALMAR
+c10.1,10.1 ¿En que municipio?,27745,SIPÍ
+c10.1,10.1 ¿En que municipio?,27787,TADÓ
+c10.1,10.1 ¿En que municipio?,27800,UNGUÍA
+c10.1,10.1 ¿En que municipio?,27810,UNIÓN PANAMERICANA
+c10.1,10.1 ¿En que municipio?,41001,NEIVA
+c10.1,10.1 ¿En que municipio?,41006,ACEVEDO
+c10.1,10.1 ¿En que municipio?,41013,AGRADO
+c10.1,10.1 ¿En que municipio?,41016,AIPE
+c10.1,10.1 ¿En que municipio?,41020,ALGECIRAS
+c10.1,10.1 ¿En que municipio?,41026,ALTAMIRA
+c10.1,10.1 ¿En que municipio?,41078,BARAYA
+c10.1,10.1 ¿En que municipio?,41132,CAMPOALEGRE
+c10.1,10.1 ¿En que municipio?,41206,COLOMBIA
+c10.1,10.1 ¿En que municipio?,41244,ELÍAS
+c10.1,10.1 ¿En que municipio?,41298,GARZÓN
+c10.1,10.1 ¿En que municipio?,41306,GIGANTE
+c10.1,10.1 ¿En que municipio?,41319,GUADALUPE
+c10.1,10.1 ¿En que municipio?,41349,HOBO
+c10.1,10.1 ¿En que municipio?,41357,ÍQUIRA
+c10.1,10.1 ¿En que municipio?,41359,ISNOS
+c10.1,10.1 ¿En que municipio?,41378,LA ARGENTINA
+c10.1,10.1 ¿En que municipio?,41396,LA PLATA
+c10.1,10.1 ¿En que municipio?,41483,NÁTAGA
+c10.1,10.1 ¿En que municipio?,41503,OPORAPA
+c10.1,10.1 ¿En que municipio?,41518,PAICOL
+c10.1,10.1 ¿En que municipio?,41524,PALERMO
+c10.1,10.1 ¿En que municipio?,41530,PALESTINA
+c10.1,10.1 ¿En que municipio?,41548,PITAL
+c10.1,10.1 ¿En que municipio?,41551,PITALITO
+c10.1,10.1 ¿En que municipio?,41615,RIVERA
+c10.1,10.1 ¿En que municipio?,41660,SALADOBLANCO
+c10.1,10.1 ¿En que municipio?,41668,SAN AGUSTÍN
+c10.1,10.1 ¿En que municipio?,41676,SANTA MARÍA
+c10.1,10.1 ¿En que municipio?,41770,SUAZA
+c10.1,10.1 ¿En que municipio?,41791,TARQUI
+c10.1,10.1 ¿En que municipio?,41797,TESALIA
+c10.1,10.1 ¿En que municipio?,41799,TELLO
+c10.1,10.1 ¿En que municipio?,41801,TERUEL
+c10.1,10.1 ¿En que municipio?,41807,TIMANÁ
+c10.1,10.1 ¿En que municipio?,41872,VILLAVIEJA
+c10.1,10.1 ¿En que municipio?,41885,YAGUARÁ
+c10.1,10.1 ¿En que municipio?,44001,RIOHACHA
+c10.1,10.1 ¿En que municipio?,44035,ALBANIA
+c10.1,10.1 ¿En que municipio?,44078,BARRANCAS
+c10.1,10.1 ¿En que municipio?,44090,DIBULLA
+c10.1,10.1 ¿En que municipio?,44098,DISTRACCIÓN
+c10.1,10.1 ¿En que municipio?,44110,EL MOLINO
+c10.1,10.1 ¿En que municipio?,44279,FONSECA
+c10.1,10.1 ¿En que municipio?,44378,HATONUEVO
+c10.1,10.1 ¿En que municipio?,44420,LA JAGUA DEL PILAR
+c10.1,10.1 ¿En que municipio?,44430,MAICAO
+c10.1,10.1 ¿En que municipio?,44560,MANAURE
+c10.1,10.1 ¿En que municipio?,44650,SAN JUAN DEL CESAR
+c10.1,10.1 ¿En que municipio?,44847,URIBIA
+c10.1,10.1 ¿En que municipio?,44855,URUMITA
+c10.1,10.1 ¿En que municipio?,44874,VILLANUEVA
+c10.1,10.1 ¿En que municipio?,47001,SANTA MARTA
+c10.1,10.1 ¿En que municipio?,47030,ALGARROBO
+c10.1,10.1 ¿En que municipio?,47053,ARACATACA
+c10.1,10.1 ¿En que municipio?,47058,ARIGUANÍ
+c10.1,10.1 ¿En que municipio?,47161,CERRO DE SAN ANTONIO
+c10.1,10.1 ¿En que municipio?,47170,CHIVOLO
+c10.1,10.1 ¿En que municipio?,47189,CIÉNAGA
+c10.1,10.1 ¿En que municipio?,47205,CONCORDIA
+c10.1,10.1 ¿En que municipio?,47245,EL BANCO
+c10.1,10.1 ¿En que municipio?,47258,EL PIÑÓN
+c10.1,10.1 ¿En que municipio?,47268,EL RETÉN
+c10.1,10.1 ¿En que municipio?,47288,FUNDACIÓN
+c10.1,10.1 ¿En que municipio?,47318,GUAMAL
+c10.1,10.1 ¿En que municipio?,47460,NUEVA GRANADA
+c10.1,10.1 ¿En que municipio?,47541,PEDRAZA
+c10.1,10.1 ¿En que municipio?,47545,PIJIÑO DEL CARMEN
+c10.1,10.1 ¿En que municipio?,47551,PIVIJAY
+c10.1,10.1 ¿En que municipio?,47555,PLATO
+c10.1,10.1 ¿En que municipio?,47570,PUEBLOVIEJO
+c10.1,10.1 ¿En que municipio?,47605,REMOLINO
+c10.1,10.1 ¿En que municipio?,47660,SABANAS DE SAN ÁNGEL
+c10.1,10.1 ¿En que municipio?,47675,SALAMINA
+c10.1,10.1 ¿En que municipio?,47692,SAN SEBASTIÁN DE BUENAVISTA
+c10.1,10.1 ¿En que municipio?,47703,SAN ZENÓN
+c10.1,10.1 ¿En que municipio?,47707,SANTA ANA
+c10.1,10.1 ¿En que municipio?,47720,SANTA BÁRBARA DE PINTO
+c10.1,10.1 ¿En que municipio?,47745,SITIONUEVO
+c10.1,10.1 ¿En que municipio?,47798,TENERIFE
+c10.1,10.1 ¿En que municipio?,47960,ZAPAYÁN
+c10.1,10.1 ¿En que municipio?,47980,ZONA BANANERA
+c10.1,10.1 ¿En que municipio?,50001,VILLAVICENCIO
+c10.1,10.1 ¿En que municipio?,50006,ACACÍAS
+c10.1,10.1 ¿En que municipio?,50110,BARRANCA DE UPÍA
+c10.1,10.1 ¿En que municipio?,50124,CABUYARO
+c10.1,10.1 ¿En que municipio?,50150,CASTILLA LA NUEVA
+c10.1,10.1 ¿En que municipio?,50223,CUBARRAL
+c10.1,10.1 ¿En que municipio?,50226,CUMARAL
+c10.1,10.1 ¿En que municipio?,50245,EL CALVARIO
+c10.1,10.1 ¿En que municipio?,50251,EL CASTILLO
+c10.1,10.1 ¿En que municipio?,50270,EL DORADO
+c10.1,10.1 ¿En que municipio?,50287,FUENTE DE ORO
+c10.1,10.1 ¿En que municipio?,50313,GRANADA
+c10.1,10.1 ¿En que municipio?,50318,GUAMAL
+c10.1,10.1 ¿En que municipio?,50325,MAPIRIPÁN
+c10.1,10.1 ¿En que municipio?,50330,MESETAS
+c10.1,10.1 ¿En que municipio?,50350,LA MACARENA
+c10.1,10.1 ¿En que municipio?,50370,URIBE
+c10.1,10.1 ¿En que municipio?,50400,LEJANÍAS
+c10.1,10.1 ¿En que municipio?,50450,PUERTO CONCORDIA
+c10.1,10.1 ¿En que municipio?,50568,PUERTO GAITÁN
+c10.1,10.1 ¿En que municipio?,50573,PUERTO LÓPEZ
+c10.1,10.1 ¿En que municipio?,50577,PUERTO LLERAS
+c10.1,10.1 ¿En que municipio?,50590,PUERTO RICO
+c10.1,10.1 ¿En que municipio?,50606,RESTREPO
+c10.1,10.1 ¿En que municipio?,50680,SAN CARLOS DE GUAROA
+c10.1,10.1 ¿En que municipio?,50683,SAN JUAN DE ARAMA
+c10.1,10.1 ¿En que municipio?,50686,SAN JUANITO
+c10.1,10.1 ¿En que municipio?,50689,SAN MARTÍN
+c10.1,10.1 ¿En que municipio?,50711,VISTA HERMOSA
+c10.1,10.1 ¿En que municipio?,52001,PASTO
+c10.1,10.1 ¿En que municipio?,52019,ALBÁN
+c10.1,10.1 ¿En que municipio?,52022,ALDANA
+c10.1,10.1 ¿En que municipio?,52036,ANCUYA
+c10.1,10.1 ¿En que municipio?,52051,ARBOLEDA
+c10.1,10.1 ¿En que municipio?,52079,BARBACOAS
+c10.1,10.1 ¿En que municipio?,52083,BELÉN
+c10.1,10.1 ¿En que municipio?,52110,BUESACO
+c10.1,10.1 ¿En que municipio?,52203,COLÓN
+c10.1,10.1 ¿En que municipio?,52207,CONSACÁ
+c10.1,10.1 ¿En que municipio?,52210,CONTADERO
+c10.1,10.1 ¿En que municipio?,52215,CÓRDOBA
+c10.1,10.1 ¿En que municipio?,52224,CUASPUD CARLOSAMA
+c10.1,10.1 ¿En que municipio?,52227,CUMBAL
+c10.1,10.1 ¿En que municipio?,52233,CUMBITARA
+c10.1,10.1 ¿En que municipio?,52240,CHACHAGÜÍ
+c10.1,10.1 ¿En que municipio?,52250,EL CHARCO
+c10.1,10.1 ¿En que municipio?,52254,EL PEÑOL
+c10.1,10.1 ¿En que municipio?,52256,EL ROSARIO
+c10.1,10.1 ¿En que municipio?,52258,EL TABLÓN DE GÓMEZ
+c10.1,10.1 ¿En que municipio?,52260,EL TAMBO
+c10.1,10.1 ¿En que municipio?,52287,FUNES
+c10.1,10.1 ¿En que municipio?,52317,GUACHUCAL
+c10.1,10.1 ¿En que municipio?,52320,GUAITARILLA
+c10.1,10.1 ¿En que municipio?,52323,GUALMATÁN
+c10.1,10.1 ¿En que municipio?,52352,ILES
+c10.1,10.1 ¿En que municipio?,52354,IMUÉS
+c10.1,10.1 ¿En que municipio?,52356,IPIALES
+c10.1,10.1 ¿En que municipio?,52378,LA CRUZ
+c10.1,10.1 ¿En que municipio?,52381,LA FLORIDA
+c10.1,10.1 ¿En que municipio?,52385,LA LLANADA
+c10.1,10.1 ¿En que municipio?,52390,LA TOLA
+c10.1,10.1 ¿En que municipio?,52399,LA UNIÓN
+c10.1,10.1 ¿En que municipio?,52405,LEIVA
+c10.1,10.1 ¿En que municipio?,52411,LINARES
+c10.1,10.1 ¿En que municipio?,52418,LOS ANDES
+c10.1,10.1 ¿En que municipio?,52427,MAGÜÍ PAYAN
+c10.1,10.1 ¿En que municipio?,52435,MALLAMA
+c10.1,10.1 ¿En que municipio?,52473,MOSQUERA
+c10.1,10.1 ¿En que municipio?,52480,NARIÑO
+c10.1,10.1 ¿En que municipio?,52490,OLAYA HERRERA
+c10.1,10.1 ¿En que municipio?,52506,OSPINA
+c10.1,10.1 ¿En que municipio?,52520,FRANCISCO PIZARRO
+c10.1,10.1 ¿En que municipio?,52540,POLICARPA
+c10.1,10.1 ¿En que municipio?,52560,POTOSÍ
+c10.1,10.1 ¿En que municipio?,52565,PROVIDENCIA
+c10.1,10.1 ¿En que municipio?,52573,PUERRES
+c10.1,10.1 ¿En que municipio?,52585,PUPIALES
+c10.1,10.1 ¿En que municipio?,52612,RICAURTE
+c10.1,10.1 ¿En que municipio?,52621,ROBERTO PAYÁN
+c10.1,10.1 ¿En que municipio?,52678,SAMANIEGO
+c10.1,10.1 ¿En que municipio?,52683,SANDONÁ
+c10.1,10.1 ¿En que municipio?,52685,SAN BERNARDO
+c10.1,10.1 ¿En que municipio?,52687,SAN LORENZO
+c10.1,10.1 ¿En que municipio?,52693,SAN PABLO
+c10.1,10.1 ¿En que municipio?,52694,SAN PEDRO DE CARTAGO
+c10.1,10.1 ¿En que municipio?,52696,SANTA BÁRBARA
+c10.1,10.1 ¿En que municipio?,52699,SANTACRUZ
+c10.1,10.1 ¿En que municipio?,52720,SAPUYES
+c10.1,10.1 ¿En que municipio?,52786,TAMINANGO
+c10.1,10.1 ¿En que municipio?,52788,TANGUA
+c10.1,10.1 ¿En que municipio?,52835,SAN ANDRÉS DE TUMACO
+c10.1,10.1 ¿En que municipio?,52838,TÚQUERRES
+c10.1,10.1 ¿En que municipio?,52885,YACUANQUER
+c10.1,10.1 ¿En que municipio?,54001,SAN JOSÉ DE CÚCUTA
+c10.1,10.1 ¿En que municipio?,54003,ÁBREGO
+c10.1,10.1 ¿En que municipio?,54051,ARBOLEDAS
+c10.1,10.1 ¿En que municipio?,54099,BOCHALEMA
+c10.1,10.1 ¿En que municipio?,54109,BUCARASICA
+c10.1,10.1 ¿En que municipio?,54125,CÁCOTA
+c10.1,10.1 ¿En que municipio?,54128,CÁCHIRA
+c10.1,10.1 ¿En que municipio?,54172,CHINÁCOTA
+c10.1,10.1 ¿En que municipio?,54174,CHITAGÁ
+c10.1,10.1 ¿En que municipio?,54206,CONVENCIÓN
+c10.1,10.1 ¿En que municipio?,54223,CUCUTILLA
+c10.1,10.1 ¿En que municipio?,54239,DURANIA
+c10.1,10.1 ¿En que municipio?,54245,EL CARMEN
+c10.1,10.1 ¿En que municipio?,54250,EL TARRA
+c10.1,10.1 ¿En que municipio?,54261,EL ZULIA
+c10.1,10.1 ¿En que municipio?,54313,GRAMALOTE
+c10.1,10.1 ¿En que municipio?,54344,HACARÍ
+c10.1,10.1 ¿En que municipio?,54347,HERRÁN
+c10.1,10.1 ¿En que municipio?,54377,LABATECA
+c10.1,10.1 ¿En que municipio?,54385,LA ESPERANZA
+c10.1,10.1 ¿En que municipio?,54398,LA PLAYA
+c10.1,10.1 ¿En que municipio?,54405,LOS PATIOS
+c10.1,10.1 ¿En que municipio?,54418,LOURDES
+c10.1,10.1 ¿En que municipio?,54480,MUTISCUA
+c10.1,10.1 ¿En que municipio?,54498,OCAÑA
+c10.1,10.1 ¿En que municipio?,54518,PAMPLONA
+c10.1,10.1 ¿En que municipio?,54520,PAMPLONITA
+c10.1,10.1 ¿En que municipio?,54553,PUERTO SANTANDER
+c10.1,10.1 ¿En que municipio?,54599,RAGONVALIA
+c10.1,10.1 ¿En que municipio?,54660,SALAZAR
+c10.1,10.1 ¿En que municipio?,54670,SAN CALIXTO
+c10.1,10.1 ¿En que municipio?,54673,SAN CAYETANO
+c10.1,10.1 ¿En que municipio?,54680,SANTIAGO
+c10.1,10.1 ¿En que municipio?,54720,SARDINATA
+c10.1,10.1 ¿En que municipio?,54743,SILOS
+c10.1,10.1 ¿En que municipio?,54800,TEORAMA
+c10.1,10.1 ¿En que municipio?,54810,TIBÚ
+c10.1,10.1 ¿En que municipio?,54820,TOLEDO
+c10.1,10.1 ¿En que municipio?,54871,VILLA CARO
+c10.1,10.1 ¿En que municipio?,54874,VILLA DEL ROSARIO
+c10.1,10.1 ¿En que municipio?,63001,ARMENIA
+c10.1,10.1 ¿En que municipio?,63111,BUENAVISTA
+c10.1,10.1 ¿En que municipio?,63130,CALARCÁ
+c10.1,10.1 ¿En que municipio?,63190,CIRCASIA
+c10.1,10.1 ¿En que municipio?,63212,CÓRDOBA
+c10.1,10.1 ¿En que municipio?,63272,FILANDIA
+c10.1,10.1 ¿En que municipio?,63302,GÉNOVA
+c10.1,10.1 ¿En que municipio?,63401,LA TEBAIDA
+c10.1,10.1 ¿En que municipio?,63470,MONTENEGRO
+c10.1,10.1 ¿En que municipio?,63548,PIJAO
+c10.1,10.1 ¿En que municipio?,63594,QUIMBAYA
+c10.1,10.1 ¿En que municipio?,63690,SALENTO
+c10.1,10.1 ¿En que municipio?,66001,PEREIRA
+c10.1,10.1 ¿En que municipio?,66045,APÍA
+c10.1,10.1 ¿En que municipio?,66075,BALBOA
+c10.1,10.1 ¿En que municipio?,66088,BELÉN DE UMBRÍA
+c10.1,10.1 ¿En que municipio?,66170,DOSQUEBRADAS
+c10.1,10.1 ¿En que municipio?,66318,GUÁTICA
+c10.1,10.1 ¿En que municipio?,66383,LA CELIA
+c10.1,10.1 ¿En que municipio?,66400,LA VIRGINIA
+c10.1,10.1 ¿En que municipio?,66440,MARSELLA
+c10.1,10.1 ¿En que municipio?,66456,MISTRATÓ
+c10.1,10.1 ¿En que municipio?,66572,PUEBLO RICO
+c10.1,10.1 ¿En que municipio?,66594,QUINCHÍA
+c10.1,10.1 ¿En que municipio?,66682,SANTA ROSA DE CABAL
+c10.1,10.1 ¿En que municipio?,66687,SANTUARIO
+c10.1,10.1 ¿En que municipio?,68001,BUCARAMANGA
+c10.1,10.1 ¿En que municipio?,68013,AGUADA
+c10.1,10.1 ¿En que municipio?,68020,ALBANIA
+c10.1,10.1 ¿En que municipio?,68051,ARATOCA
+c10.1,10.1 ¿En que municipio?,68077,BARBOSA
+c10.1,10.1 ¿En que municipio?,68079,BARICHARA
+c10.1,10.1 ¿En que municipio?,68081,BARRANCABERMEJA
+c10.1,10.1 ¿En que municipio?,68092,BETULIA
+c10.1,10.1 ¿En que municipio?,68101,BOLÍVAR
+c10.1,10.1 ¿En que municipio?,68121,CABRERA
+c10.1,10.1 ¿En que municipio?,68132,CALIFORNIA
+c10.1,10.1 ¿En que municipio?,68147,CAPITANEJO
+c10.1,10.1 ¿En que municipio?,68152,CARCASÍ
+c10.1,10.1 ¿En que municipio?,68160,CEPITÁ
+c10.1,10.1 ¿En que municipio?,68162,CERRITO
+c10.1,10.1 ¿En que municipio?,68167,CHARALÁ
+c10.1,10.1 ¿En que municipio?,68169,CHARTA
+c10.1,10.1 ¿En que municipio?,68176,CHIMA
+c10.1,10.1 ¿En que municipio?,68179,CHIPATÁ
+c10.1,10.1 ¿En que municipio?,68190,CIMITARRA
+c10.1,10.1 ¿En que municipio?,68207,CONCEPCIÓN
+c10.1,10.1 ¿En que municipio?,68209,CONFINES
+c10.1,10.1 ¿En que municipio?,68211,CONTRATACIÓN
+c10.1,10.1 ¿En que municipio?,68217,COROMORO
+c10.1,10.1 ¿En que municipio?,68229,CURITÍ
+c10.1,10.1 ¿En que municipio?,68235,EL CARMEN DE CHUCURÍ
+c10.1,10.1 ¿En que municipio?,68245,EL GUACAMAYO
+c10.1,10.1 ¿En que municipio?,68250,EL PEÑÓN
+c10.1,10.1 ¿En que municipio?,68255,EL PLAYÓN
+c10.1,10.1 ¿En que municipio?,68264,ENCINO
+c10.1,10.1 ¿En que municipio?,68266,ENCISO
+c10.1,10.1 ¿En que municipio?,68271,FLORIÁN
+c10.1,10.1 ¿En que municipio?,68276,FLORIDABLANCA
+c10.1,10.1 ¿En que municipio?,68296,GALÁN
+c10.1,10.1 ¿En que municipio?,68298,GÁMBITA
+c10.1,10.1 ¿En que municipio?,68307,GIRÓN
+c10.1,10.1 ¿En que municipio?,68318,GUACA
+c10.1,10.1 ¿En que municipio?,68320,GUADALUPE
+c10.1,10.1 ¿En que municipio?,68322,GUAPOTÁ
+c10.1,10.1 ¿En que municipio?,68324,GUAVATÁ
+c10.1,10.1 ¿En que municipio?,68327,GÜEPSA
+c10.1,10.1 ¿En que municipio?,68344,HATO
+c10.1,10.1 ¿En que municipio?,68368,JESÚS MARÍA
+c10.1,10.1 ¿En que municipio?,68370,JORDÁN
+c10.1,10.1 ¿En que municipio?,68377,LA BELLEZA
+c10.1,10.1 ¿En que municipio?,68385,LANDÁZURI
+c10.1,10.1 ¿En que municipio?,68397,LA PAZ
+c10.1,10.1 ¿En que municipio?,68406,LEBRIJA
+c10.1,10.1 ¿En que municipio?,68418,LOS SANTOS
+c10.1,10.1 ¿En que municipio?,68425,MACARAVITA
+c10.1,10.1 ¿En que municipio?,68432,MÁLAGA
+c10.1,10.1 ¿En que municipio?,68444,MATANZA
+c10.1,10.1 ¿En que municipio?,68464,MOGOTES
+c10.1,10.1 ¿En que municipio?,68468,MOLAGAVITA
+c10.1,10.1 ¿En que municipio?,68498,OCAMONTE
+c10.1,10.1 ¿En que municipio?,68500,OIBA
+c10.1,10.1 ¿En que municipio?,68502,ONZAGA
+c10.1,10.1 ¿En que municipio?,68522,PALMAR
+c10.1,10.1 ¿En que municipio?,68524,PALMAS DEL SOCORRO
+c10.1,10.1 ¿En que municipio?,68533,PÁRAMO
+c10.1,10.1 ¿En que municipio?,68547,PIEDECUESTA
+c10.1,10.1 ¿En que municipio?,68549,PINCHOTE
+c10.1,10.1 ¿En que municipio?,68572,PUENTE NACIONAL
+c10.1,10.1 ¿En que municipio?,68573,PUERTO PARRA
+c10.1,10.1 ¿En que municipio?,68575,PUERTO WILCHES
+c10.1,10.1 ¿En que municipio?,68615,RIONEGRO
+c10.1,10.1 ¿En que municipio?,68655,SABANA DE TORRES
+c10.1,10.1 ¿En que municipio?,68669,SAN ANDRÉS
+c10.1,10.1 ¿En que municipio?,68673,SAN BENITO
+c10.1,10.1 ¿En que municipio?,68679,SAN GIL
+c10.1,10.1 ¿En que municipio?,68682,SAN JOAQUÍN
+c10.1,10.1 ¿En que municipio?,68684,SAN JOSÉ DE MIRANDA
+c10.1,10.1 ¿En que municipio?,68686,SAN MIGUEL
+c10.1,10.1 ¿En que municipio?,68689,SAN VICENTE DE CHUCURÍ
+c10.1,10.1 ¿En que municipio?,68705,SANTA BÁRBARA
+c10.1,10.1 ¿En que municipio?,68720,SANTA HELENA DEL OPÓN
+c10.1,10.1 ¿En que municipio?,68745,SIMACOTA
+c10.1,10.1 ¿En que municipio?,68755,SOCORRO
+c10.1,10.1 ¿En que municipio?,68770,SUAITA
+c10.1,10.1 ¿En que municipio?,68773,SUCRE
+c10.1,10.1 ¿En que municipio?,68780,SURATÁ
+c10.1,10.1 ¿En que municipio?,68820,TONA
+c10.1,10.1 ¿En que municipio?,68855,VALLE DE SAN JOSÉ
+c10.1,10.1 ¿En que municipio?,68861,VÉLEZ
+c10.1,10.1 ¿En que municipio?,68867,VETAS
+c10.1,10.1 ¿En que municipio?,68872,VILLANUEVA
+c10.1,10.1 ¿En que municipio?,68895,ZAPATOCA
+c10.1,10.1 ¿En que municipio?,70001,SINCELEJO
+c10.1,10.1 ¿En que municipio?,70110,BUENAVISTA
+c10.1,10.1 ¿En que municipio?,70124,CAIMITO
+c10.1,10.1 ¿En que municipio?,70204,COLOSÓ
+c10.1,10.1 ¿En que municipio?,70215,COROZAL
+c10.1,10.1 ¿En que municipio?,70221,COVEÑAS
+c10.1,10.1 ¿En que municipio?,70230,CHALÁN
+c10.1,10.1 ¿En que municipio?,70233,EL ROBLE
+c10.1,10.1 ¿En que municipio?,70235,GALERAS
+c10.1,10.1 ¿En que municipio?,70265,GUARANDA
+c10.1,10.1 ¿En que municipio?,70400,LA UNIÓN
+c10.1,10.1 ¿En que municipio?,70418,LOS PALMITOS
+c10.1,10.1 ¿En que municipio?,70429,MAJAGUAL
+c10.1,10.1 ¿En que municipio?,70473,MORROA
+c10.1,10.1 ¿En que municipio?,70508,OVEJAS
+c10.1,10.1 ¿En que municipio?,70523,PALMITO
+c10.1,10.1 ¿En que municipio?,70670,SAMPUÉS
+c10.1,10.1 ¿En que municipio?,70678,SAN BENITO ABAD
+c10.1,10.1 ¿En que municipio?,70702,SAN JUAN DE BETULIA
+c10.1,10.1 ¿En que municipio?,70708,SAN MARCOS
+c10.1,10.1 ¿En que municipio?,70713,SAN ONOFRE
+c10.1,10.1 ¿En que municipio?,70717,SAN PEDRO
+c10.1,10.1 ¿En que municipio?,70742,SAN LUIS DE SINCÉ
+c10.1,10.1 ¿En que municipio?,70771,SUCRE
+c10.1,10.1 ¿En que municipio?,70820,SANTIAGO DE TOLÚ
+c10.1,10.1 ¿En que municipio?,70823,SAN JOSÉ DE TOLUVIEJO
+c10.1,10.1 ¿En que municipio?,73001,IBAGUÉ
+c10.1,10.1 ¿En que municipio?,73024,ALPUJARRA
+c10.1,10.1 ¿En que municipio?,73026,ALVARADO
+c10.1,10.1 ¿En que municipio?,73030,AMBALEMA
+c10.1,10.1 ¿En que municipio?,73043,ANZOÁTEGUI
+c10.1,10.1 ¿En que municipio?,73055,ARMERO
+c10.1,10.1 ¿En que municipio?,73067,ATACO
+c10.1,10.1 ¿En que municipio?,73124,CAJAMARCA
+c10.1,10.1 ¿En que municipio?,73148,CARMEN DE APICALÁ
+c10.1,10.1 ¿En que municipio?,73152,CASABIANCA
+c10.1,10.1 ¿En que municipio?,73168,CHAPARRAL
+c10.1,10.1 ¿En que municipio?,73200,COELLO
+c10.1,10.1 ¿En que municipio?,73217,COYAIMA
+c10.1,10.1 ¿En que municipio?,73226,CUNDAY
+c10.1,10.1 ¿En que municipio?,73236,DOLORES
+c10.1,10.1 ¿En que municipio?,73268,ESPINAL
+c10.1,10.1 ¿En que municipio?,73270,FALAN
+c10.1,10.1 ¿En que municipio?,73275,FLANDES
+c10.1,10.1 ¿En que municipio?,73283,FRESNO
+c10.1,10.1 ¿En que municipio?,73319,GUAMO
+c10.1,10.1 ¿En que municipio?,73347,HERVEO
+c10.1,10.1 ¿En que municipio?,73349,HONDA
+c10.1,10.1 ¿En que municipio?,73352,ICONONZO
+c10.1,10.1 ¿En que municipio?,73408,LÉRIDA
+c10.1,10.1 ¿En que municipio?,73411,LÍBANO
+c10.1,10.1 ¿En que municipio?,73443,SAN SEBASTIÁN DE MARIQUITA
+c10.1,10.1 ¿En que municipio?,73449,MELGAR
+c10.1,10.1 ¿En que municipio?,73461,MURILLO
+c10.1,10.1 ¿En que municipio?,73483,NATAGAIMA
+c10.1,10.1 ¿En que municipio?,73504,ORTEGA
+c10.1,10.1 ¿En que municipio?,73520,PALOCABILDO
+c10.1,10.1 ¿En que municipio?,73547,PIEDRAS
+c10.1,10.1 ¿En que municipio?,73555,PLANADAS
+c10.1,10.1 ¿En que municipio?,73563,PRADO
+c10.1,10.1 ¿En que municipio?,73585,PURIFICACIÓN
+c10.1,10.1 ¿En que municipio?,73616,RIOBLANCO
+c10.1,10.1 ¿En que municipio?,73622,RONCESVALLES
+c10.1,10.1 ¿En que municipio?,73624,ROVIRA
+c10.1,10.1 ¿En que municipio?,73671,SALDAÑA
+c10.1,10.1 ¿En que municipio?,73675,SAN ANTONIO
+c10.1,10.1 ¿En que municipio?,73678,SAN LUIS
+c10.1,10.1 ¿En que municipio?,73686,SANTA ISABEL
+c10.1,10.1 ¿En que municipio?,73770,SUÁREZ
+c10.1,10.1 ¿En que municipio?,73854,VALLE DE SAN JUAN
+c10.1,10.1 ¿En que municipio?,73861,VENADILLO
+c10.1,10.1 ¿En que municipio?,73870,VILLAHERMOSA
+c10.1,10.1 ¿En que municipio?,73873,VILLARRICA
+c10.1,10.1 ¿En que municipio?,76001,CALI
+c10.1,10.1 ¿En que municipio?,76020,ALCALÁ
+c10.1,10.1 ¿En que municipio?,76036,ANDALUCÍA
+c10.1,10.1 ¿En que municipio?,76041,ANSERMANUEVO
+c10.1,10.1 ¿En que municipio?,76054,ARGELIA
+c10.1,10.1 ¿En que municipio?,76100,BOLÍVAR
+c10.1,10.1 ¿En que municipio?,76109,BUENAVENTURA
+c10.1,10.1 ¿En que municipio?,76111,GUADALAJARA DE BUGA
+c10.1,10.1 ¿En que municipio?,76113,BUGALAGRANDE
+c10.1,10.1 ¿En que municipio?,76122,CAICEDONIA
+c10.1,10.1 ¿En que municipio?,76126,CALIMA
+c10.1,10.1 ¿En que municipio?,76130,CANDELARIA
+c10.1,10.1 ¿En que municipio?,76147,CARTAGO
+c10.1,10.1 ¿En que municipio?,76233,DAGUA
+c10.1,10.1 ¿En que municipio?,76243,EL ÁGUILA
+c10.1,10.1 ¿En que municipio?,76246,EL CAIRO
+c10.1,10.1 ¿En que municipio?,76248,EL CERRITO
+c10.1,10.1 ¿En que municipio?,76250,EL DOVIO
+c10.1,10.1 ¿En que municipio?,76275,FLORIDA
+c10.1,10.1 ¿En que municipio?,76306,GINEBRA
+c10.1,10.1 ¿En que municipio?,76318,GUACARÍ
+c10.1,10.1 ¿En que municipio?,76364,JAMUNDÍ
+c10.1,10.1 ¿En que municipio?,76377,LA CUMBRE
+c10.1,10.1 ¿En que municipio?,76400,LA UNIÓN
+c10.1,10.1 ¿En que municipio?,76403,LA VICTORIA
+c10.1,10.1 ¿En que municipio?,76497,OBANDO
+c10.1,10.1 ¿En que municipio?,76520,PALMIRA
+c10.1,10.1 ¿En que municipio?,76563,PRADERA
+c10.1,10.1 ¿En que municipio?,76606,RESTREPO
+c10.1,10.1 ¿En que municipio?,76616,RIOFRÍO
+c10.1,10.1 ¿En que municipio?,76622,ROLDANILLO
+c10.1,10.1 ¿En que municipio?,76670,SAN PEDRO
+c10.1,10.1 ¿En que municipio?,76736,SEVILLA
+c10.1,10.1 ¿En que municipio?,76823,TORO
+c10.1,10.1 ¿En que municipio?,76828,TRUJILLO
+c10.1,10.1 ¿En que municipio?,76834,TULUÁ
+c10.1,10.1 ¿En que municipio?,76845,ULLOA
+c10.1,10.1 ¿En que municipio?,76863,VERSALLES
+c10.1,10.1 ¿En que municipio?,76869,VIJES
+c10.1,10.1 ¿En que municipio?,76890,YOTOCO
+c10.1,10.1 ¿En que municipio?,76892,YUMBO
+c10.1,10.1 ¿En que municipio?,76895,ZARZAL
+c10.1,10.1 ¿En que municipio?,81001,ARAUCA
+c10.1,10.1 ¿En que municipio?,81065,ARAUQUITA
+c10.1,10.1 ¿En que municipio?,81220,CRAVO NORTE
+c10.1,10.1 ¿En que municipio?,81300,FORTUL
+c10.1,10.1 ¿En que municipio?,81591,PUERTO RONDÓN
+c10.1,10.1 ¿En que municipio?,81736,SARAVENA
+c10.1,10.1 ¿En que municipio?,81794,TAME
+c10.1,10.1 ¿En que municipio?,85001,YOPAL
+c10.1,10.1 ¿En que municipio?,85010,AGUAZUL
+c10.1,10.1 ¿En que municipio?,85015,CHÁMEZA
+c10.1,10.1 ¿En que municipio?,85125,HATO COROZAL
+c10.1,10.1 ¿En que municipio?,85136,LA SALINA
+c10.1,10.1 ¿En que municipio?,85139,MANÍ
+c10.1,10.1 ¿En que municipio?,85162,MONTERREY
+c10.1,10.1 ¿En que municipio?,85225,NUNCHÍA
+c10.1,10.1 ¿En que municipio?,85230,OROCUÉ
+c10.1,10.1 ¿En que municipio?,85250,PAZ DE ARIPORO
+c10.1,10.1 ¿En que municipio?,85263,PORE
+c10.1,10.1 ¿En que municipio?,85279,RECETOR
+c10.1,10.1 ¿En que municipio?,85300,SABANALARGA
+c10.1,10.1 ¿En que municipio?,85315,SÁCAMA
+c10.1,10.1 ¿En que municipio?,85325,SAN LUIS DE PALENQUE
+c10.1,10.1 ¿En que municipio?,85400,TÁMARA
+c10.1,10.1 ¿En que municipio?,85410,TAURAMENA
+c10.1,10.1 ¿En que municipio?,85430,TRINIDAD
+c10.1,10.1 ¿En que municipio?,85440,VILLANUEVA
+c10.1,10.1 ¿En que municipio?,86001,MOCOA
+c10.1,10.1 ¿En que municipio?,86219,COLÓN
+c10.1,10.1 ¿En que municipio?,86320,ORITO
+c10.1,10.1 ¿En que municipio?,86568,PUERTO ASÍS
+c10.1,10.1 ¿En que municipio?,86569,PUERTO CAICEDO
+c10.1,10.1 ¿En que municipio?,86571,PUERTO GUZMÁN
+c10.1,10.1 ¿En que municipio?,86573,PUERTO LEGUÍZAMO
+c10.1,10.1 ¿En que municipio?,86749,SIBUNDOY
+c10.1,10.1 ¿En que municipio?,86755,SAN FRANCISCO
+c10.1,10.1 ¿En que municipio?,86757,SAN MIGUEL
+c10.1,10.1 ¿En que municipio?,86760,SANTIAGO
+c10.1,10.1 ¿En que municipio?,86865,VALLE DEL GUAMUEZ
+c10.1,10.1 ¿En que municipio?,86885,VILLAGARZÓN
+c10.1,10.1 ¿En que municipio?,88001,SAN ANDRÉS
+c10.1,10.1 ¿En que municipio?,88564,PROVIDENCIA
+c10.1,10.1 ¿En que municipio?,91001,LETICIA
+c10.1,10.1 ¿En que municipio?,91263,EL ENCANTO
+c10.1,10.1 ¿En que municipio?,91405,LA CHORRERA
+c10.1,10.1 ¿En que municipio?,91407,LA PEDRERA
+c10.1,10.1 ¿En que municipio?,91430,LA VICTORIA
+c10.1,10.1 ¿En que municipio?,91460,MIRITÍ - PARANÁ
+c10.1,10.1 ¿En que municipio?,91530,PUERTO ALEGRÍA
+c10.1,10.1 ¿En que municipio?,91536,PUERTO ARICA
+c10.1,10.1 ¿En que municipio?,91540,PUERTO NARIÑO
+c10.1,10.1 ¿En que municipio?,91669,PUERTO SANTANDER
+c10.1,10.1 ¿En que municipio?,91798,TARAPACÁ
+c10.1,10.1 ¿En que municipio?,94001,INÍRIDA
+c10.1,10.1 ¿En que municipio?,94343,BARRANCOMINAS
+c10.1,10.1 ¿En que municipio?,94883,SAN FELIPE
+c10.1,10.1 ¿En que municipio?,94884,PUERTO COLOMBIA
+c10.1,10.1 ¿En que municipio?,94885,LA GUADALUPE
+c10.1,10.1 ¿En que municipio?,94886,CACAHUAL
+c10.1,10.1 ¿En que municipio?,94887,PANA PANA
+c10.1,10.1 ¿En que municipio?,94888,MORICHAL
+c10.1,10.1 ¿En que municipio?,95001,SAN JOSÉ DEL GUAVIARE
+c10.1,10.1 ¿En que municipio?,95015,CALAMAR
+c10.1,10.1 ¿En que municipio?,95025,EL RETORNO
+c10.1,10.1 ¿En que municipio?,95200,MIRAFLORES
+c10.1,10.1 ¿En que municipio?,97001,MITÚ
+c10.1,10.1 ¿En que municipio?,97161,CARURÚ
+c10.1,10.1 ¿En que municipio?,97511,PACOA
+c10.1,10.1 ¿En que municipio?,97666,TARAIRA
+c10.1,10.1 ¿En que municipio?,97777,PAPUNAHUA
+c10.1,10.1 ¿En que municipio?,97889,YAVARATÉ
+c10.1,10.1 ¿En que municipio?,99001,PUERTO CARREÑO
+c10.1,10.1 ¿En que municipio?,99524,LA PRIMAVERA
+c10.1,10.1 ¿En que municipio?,99624,SANTA ROSALÍA
+c10.1,10.1 ¿En que municipio?,99773,CUMARIBO

@@ -1,0 +1,1513 @@
+VARIABLES CERRADAS,Unnamed: 1,Unnamed: 2
+,,
+Localidad F1,Localidad F1,
+1 ´Usaquén´,1,Usaquén
+2 ´Chapinero´,2,Chapinero
+3 ´Santa Fe´,3,Santa Fe
+4 ´San Cristóbal´,4,San Cristóbal
+5 ´Usme´,5,Usme
+6 ´Tunjuelito´,6,Tunjuelito
+7 ´Bosa´,7,Bosa
+8 ´Kennedy´,8,Kennedy
+9 ´Fontibón´,9,Fontibón
+10 ´Engativá´,10,Engativá
+11 ´Suba´,11,Suba
+12 ´Barrios Unidos´,12,Barrios Unidos
+13 ´Teusaquillo´,13,Teusaquillo
+14 ´Los Mártires´,14,Los Mártires
+15 ´Antonio Nariño´,15,Antonio Nariño
+16 ´Puente Aranda´,16,Puente Aranda
+17 ´La Candelaria´,17,La Candelaria
+18 ´Rafael Uribe Uribe ´,18,Rafael Uribe Uribe 
+19 ´Ciudad Bolívar´,19,Ciudad Bolívar
+.,.,
+,,
+,,
+UPL,UPL,
+1 ´Torca´,1,Torca
+2 ´Britalia´,2,Britalia
+3 ´Toberin´,3,Toberin
+4 ´Niza´,4,Niza
+5 ´Usaquen´,5,Usaquen
+6 ´Suba´,6,Suba
+7 ´Tibabuyes´,7,Tibabuyes
+8 ´Rincon de Suba´,8,Rincon de Suba
+9 ´Engativa´,9,Engativa
+10 ´Fontibon´,10,Fontibon
+11 ´Tabora´,11,Tabora
+12 ´Salitre´,12,Salitre
+13 ´Barrios Unidos´,13,Barrios Unidos
+14 ´Centro Historico´,14,Centro Historico
+15 ´Puente Aranda´,15,Puente Aranda
+16 ´Restrepo´,16,Restrepo
+17 ´Chapinero´,17,Chapinero
+18 ´Teusaquillo´,18,Teusaquillo
+19 ´Tintal´,19,Tintal
+20 ´Patio Bonito´,20,Patio Bonito
+22 ´Eden´,22,Eden
+23 ´Bosa´,23,Bosa
+24 ´Kennedy´,24,Kennedy
+25 ´Arborizadora´,25,Arborizadora
+26 ´Lucero´,26,Lucero
+27 ´Usme   Entrenubes´,27,Usme   Entrenubes
+28 ´Tunjuelito´,28,Tunjuelito
+29 ´Rafael Uribe´,29,Rafael Uribe
+30 ´San Cristobal´,30,San Cristobal
+.,.,
+,,
+,,
+F2_1 F2_2 F2_3 F2_4 F2_5 F2_6 F2_7 F2_8 F2_9,F2_1 F2_2 F2_3 F2_4 F2_5 F2_6 F2_7 F2_8 F2_9,
+"1 ´Trabajando  empleado, independiente,cuenta propia, etc.  ´",1,"Trabajando  empleado, independiente,cuenta propia, etc.  "
+2 ´Desempleado´,2,Desempleado
+3 ´Estudiando´,3,Estudiando
+4 ´Actividades de ocio y o recreación´,4,Actividades de ocio y o recreación
+5 ´Oficios del Hogar´,5,Oficios del Hogar
+6 ´Buscando trabajo´,6,Buscando trabajo
+7 ´Incapacitado permanente para Trabajar´,7,Incapacitado permanente para Trabajar
+8 ´Otro´,8,Otro
+9 ´No sabe   No responde´,9,No sabe   No responde
+.,.,
+,,
+,,
+F3,F3,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+F4,F4,
+1 ´Transmicable´,1,Transmicable
+2 ´Bus troncal  Transmilenio ´,2,Bus troncal  Transmilenio 
+3 ´Intermunicipal´,3,Intermunicipal
+4 ´Vehículo particular´,4,Vehículo particular
+5 ´Taxi´,5,Taxi
+6 ´Motocicleta´,6,Motocicleta
+7 ´Mototaxi´,7,Mototaxi
+8 ´Bicicleta con motor´,8,Bicicleta con motor
+9 ´Bicicleta´,9,Bicicleta
+10 ´Bicicleta pública  Que se alquila ´,10,Bicicleta pública  Que se alquila 
+11 ´Bicitaxi´,11,Bicitaxi
+12 ´Patineta eléctrica´,12,Patineta eléctrica
+13 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,13,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+14 ´Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta ´,14,Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta 
+15 ´Carro compartido´,15,Carro compartido
+16 ´Plataformas digitales vehículo particular´,16,Plataformas digitales vehículo particular
+17 ´Plataformas digitales motocicletas´,17,Plataformas digitales motocicletas
+18 ´A pie´,18,A pie
+.,.,
+,,
+,,
+P1_1 P1_2 P1_3 P1_4 P1_5 P1_6 P1_7 P1_8 P1_9 P1_10 P1_11 P1_12 P1_13 P1_14 P1_15 P1_16 P1_17 P1_18 P1_19 P1_20 P1_21  ,P1_1 P1_2 P1_3 P1_4 P1_5 P1_6 P1_7 P1_8 P1_9 P1_10 P1_11 P1_12 P1_13 P1_14 P1_15 P1_16 P1_17 P1_18 P1_19 P1_20 P1_21  ,
+1 ´Alimentador  Bus que conecta con el Transmilenio  ´,1,Alimentador  Bus que conecta con el Transmilenio  
+2 ´Bus zonal  SITP ´,2,Bus zonal  SITP 
+3 ´Transmicable´,3,Transmicable
+4 ´Bus troncal  Transmilenio ´,4,Bus troncal  Transmilenio 
+5 ´Intermunicipal´,5,Intermunicipal
+6 ´Vehículo particular´,6,Vehículo particular
+7 ´Taxi´,7,Taxi
+8 ´Motocicleta´,8,Motocicleta
+9 ´Mototaxi´,9,Mototaxi
+10 ´Bicicleta con motor´,10,Bicicleta con motor
+11 ´Bicicleta´,11,Bicicleta
+12 ´Bicicleta pública  Que se alquila ´,12,Bicicleta pública  Que se alquila 
+13 ´Bicitaxi´,13,Bicitaxi
+14 ´Patineta eléctrica´,14,Patineta eléctrica
+15 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,15,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+16 ´Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta ´,16,Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta 
+17 ´Carro compartido´,17,Carro compartido
+18 ´Plataformas digitales vehículo particular´,18,Plataformas digitales vehículo particular
+19 ´Plataformas digitales motocicletas´,19,Plataformas digitales motocicletas
+20 ´A pie´,20,A pie
+21 ´Otro,21,Otro
+.,.,
+,,
+,,
+P2,P2,
+1 ´Alimentador  Bus que conecta con el Transmilenio  ´,1,Alimentador  Bus que conecta con el Transmilenio  
+2 ´Bus zonal  SITP ´,2,Bus zonal  SITP 
+3 ´Transmicable´,3,Transmicable
+4 ´Bus troncal  Transmilenio ´,4,Bus troncal  Transmilenio 
+5 ´Intermunicipal´,5,Intermunicipal
+6 ´Vehículo particular´,6,Vehículo particular
+7 ´Taxi´,7,Taxi
+8 ´Motocicleta´,8,Motocicleta
+9 ´Mototaxi´,9,Mototaxi
+10 ´Bicicleta con motor´,10,Bicicleta con motor
+11 ´Bicicleta´,11,Bicicleta
+12 ´Bicicleta pública  Que se alquila ´,12,Bicicleta pública  Que se alquila 
+13 ´Bicitaxi´,13,Bicitaxi
+14 ´Patineta eléctrica´,14,Patineta eléctrica
+15 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,15,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+16 ´Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta ´,16,Transporte informal  Carro o camioneta particular que venden puestos y hacen una ruta 
+17 ´Carro compartido´,17,Carro compartido
+18 ´Plataformas digitales vehículo particular´,18,Plataformas digitales vehículo particular
+19 ´Plataformas digitales motocicletas´,19,Plataformas digitales motocicletas
+20 ´A pie´,20,A pie
+21 ´Otro,21,Otro
+.,.,
+,,
+,,
+P3,P3,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P5_1 P5_2 P5_3,P5_1 P5_2 P5_3,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P6_1 P6_2 P6_3 P6_4 P6_5 P6_6 P6_7 P6_8 P6_9 P6_10 P6_11,P6_1 P6_2 P6_3 P6_4 P6_5 P6_6 P6_7 P6_8 P6_9 P6_10 P6_11,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa´,3,Porque tiene Pico y Placa
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Lo deja cerca de su destino final´,7,Lo deja cerca de su destino final
+8 ´Por comodidad o confort´,8,Por comodidad o confort
+9 ´Porque no tiene que conducir´,9,Porque no tiene que conducir
+10 ´Otro,10,Otro
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P7_1 P7_2 P7_3 P7_4 P7_5 P7_6 P7_7 P7_8 P7_9 P7_10 P7_11 P7_12 P7_13 P7_14 P7_15 P7_16 P7_17,P7_1 P7_2 P7_3 P7_4 P7_5 P7_6 P7_7 P7_8 P7_9 P7_10 P7_11 P7_12 P7_13 P7_14 P7_15 P7_16 P7_17,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns  Nr´,99,Ns  Nr
+.,.,
+,,
+,,
+P8_1 P8_2 P8_3,P8_1 P8_2 P8_3,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P9_1 P9_2 P9_3 P9_4 P9_5 P9_6 P9_7 P9_8 P9_9 P9_10 P9_11 P9_12 P9_13 P9_14 P9_15 ,P9_1 P9_2 P9_3 P9_4 P9_5 P9_6 P9_7 P9_8 P9_9 P9_10 P9_11 P9_12 P9_13 P9_14 P9_15 ,
+1 ´Demasiada cantidad de pasajeros´,1,Demasiada cantidad de pasajeros
+2 ´Malas condiciones de iluminación´,2,Malas condiciones de iluminación
+3 ´Presencia de vendedores ambulantes´,3,Presencia de vendedores ambulantes
+4 ´Ausencia de Policía´,4,Ausencia de Policía
+5 ´Muchas personas coladas´,5,Muchas personas coladas
+6 ´Contaminación visual dentro del bus´,6,Contaminación visual dentro del bus
+7 ´Contaminación auditiva dentro del bus – Ruido´,7,Contaminación auditiva dentro del bus – Ruido
+8 ´Malas condiciones de aseo´,8,Malas condiciones de aseo
+9 ´Trancones´,9,Trancones
+10 ´Mala señalización´,10,Mala señalización
+"11 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",11,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+12 ´Exceso de velocidad de este medio de transporte´,12,Exceso de velocidad de este medio de transporte
+13 ´Exceso de velocidad de otros conductores´,13,Exceso de velocidad de otros conductores
+99 ´Ns Nr´,99,Ns Nr
+14 ´Otro´,14,Otro
+.,.,
+,,
+,,
+P10_1 P10_2 P10_3,P10_1 P10_2 P10_3,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns  Nr´,99,Ns  Nr
+.,.,
+,,
+,,
+P11,P11,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P12,P12,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P13,P13,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P14,P14,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P15,P15,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P16_1 P16_2 P16_3 P16_4 P16_5 P16_6 P16_7 P16_8 P16_9 P16_10,P16_1 P16_2 P16_3 P16_4 P16_5 P16_6 P16_7 P16_8 P16_9 P16_10,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Es más seguro´,3,Es más seguro
+4 ´Es más económico´,4,Es más económico
+5 ´Por comodidad o confort´,5,Por comodidad o confort
+6 ´Proporciona placer  diversión y esparcimiento ´,6,Proporciona placer  diversión y esparcimiento 
+7 ´Disfruta de la alta velocidad´,7,Disfruta de la alta velocidad
+8 ´No hay otras opciones para ir al trabajo  estudio´,8,No hay otras opciones para ir al trabajo  estudio
+9 ´Es su forma de trabajo e ingreso´,9,Es su forma de trabajo e ingreso
+10 ´Otro´,10,Otro
+.,.,
+,,
+,,
+P17,P17,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P19_1 P19_2 P19_3 ,P19_1 P19_2 P19_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P20_1 P20_2 P20_3 P20_4 P20_5 P20_6 ,P20_1 P20_2 P20_3 P20_4 P20_5 P20_6 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P21_1,P21_1,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P22_1 P22_2 P22_3 P22_4 P22_5 P22_6 P22_7 P22_8 P22_9 P22_10 P22_11 P22_12 P22_13 P22_14 P22_15,P22_1 P22_2 P22_3 P22_4 P22_5 P22_6 P22_7 P22_8 P22_9 P22_10 P22_11 P22_12 P22_13 P22_14 P22_15,
+"1 ´La alta cantidad de carros, motos, bicicletas y patinetas en la vía´",1,"La alta cantidad de carros, motos, bicicletas y patinetas en la vía"
+2 ´La falta de señalización de las obras públicas´,2,La falta de señalización de las obras públicas
+3 ´Presencia de vendedores ambulantes en la vía´,3,Presencia de vendedores ambulantes en la vía
+4 ´Ausencia de presencia policial  La falta de agentes de tráfico´,4,Ausencia de presencia policial  La falta de agentes de tráfico
+5 ´El incumplimiento de las normas de tránsito´,5,El incumplimiento de las normas de tránsito
+6 ´Los atracos callejeros´,6,Los atracos callejeros
+7 ´Contaminación visual´,7,Contaminación visual
+8 ´Contaminación auditiva – Ruido´,8,Contaminación auditiva – Ruido
+9 ´La baja iluminación en los corredores viales´,9,La baja iluminación en los corredores viales
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Trancones´,11,Trancones
+12 ´Exceso de velocidad de todos los actores viales´,12,Exceso de velocidad de todos los actores viales
+13 ´La imprudencia de los peatones´,13,La imprudencia de los peatones
+14 ´La inseguridad en las zonas por donde se transita´,14,La inseguridad en las zonas por donde se transita
+15 ´Otro´,15,Otro
+.,.,
+,,
+,,
+P23,P23,
+1 ´En la calle´,1,En la calle
+2 ´En la casa de un familiar amigo´,2,En la casa de un familiar amigo
+3 ´En zonas azules   zonas de parqueo pago´,3,En zonas azules   zonas de parqueo pago
+"4 ´No estaciono, me dirijo a otro destino´",4,"No estaciono, me dirijo a otro destino"
+5 ´Utilizo servicio de valet parking´,5,Utilizo servicio de valet parking
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P24_1 P24_2 P24_3 ,P24_1 P24_2 P24_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P25,P25,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P26,P26,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P27,P27,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P28,P28,
+1 ´Conductor´,1,Conductor
+2 ´Pasajero´,2,Pasajero
+.,.,
+,,
+,,
+P29_1 P29_2 P29_3 P29_4 P29_5 P29_6 P29_7 P29_8 P29_9 P29_10 P29_11 P29_12 P29_13 P29_14 P29_15 P29_16 P29_17 P29_18 P29_19 P29_20 P29_21 P29_22 ,P29_1 P29_2 P29_3 P29_4 P29_5 P29_6 P29_7 P29_8 P29_9 P29_10 P29_11 P29_12 P29_13 P29_14 P29_15 P29_16 P29_17 P29_18 P29_19 P29_20 P29_21 P29_22 ,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P30_1 P30_2 P30_3 P30_4 P30_5 P30_6 P30_7 P30_8 P30_9 P30_10 P30_11 P30_12 P30_13 P30_14 P30_15 ,P30_1 P30_2 P30_3 P30_4 P30_5 P30_6 P30_7 P30_8 P30_9 P30_10 P30_11 P30_12 P30_13 P30_14 P30_15 ,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa ´,3,Porque tiene Pico y Placa 
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Por comodidad o confort´,7,Por comodidad o confort
+8 ´Proporciona placer  diversión y esparcimiento  ´,8,Proporciona placer  diversión y esparcimiento  
+9 ´Es más fácil encontrar parqueadero ´,9,Es más fácil encontrar parqueadero 
+10 ´Es más barato que usar automóvil ´,10,Es más barato que usar automóvil 
+11 ´Disfruta de la alta velocidad´,11,Disfruta de la alta velocidad
+12 ´No hay otras opciones para ir al trabajo  estudio´,12,No hay otras opciones para ir al trabajo  estudio
+13 ´Para evitar trancones ´,13,Para evitar trancones 
+14 ´Le da una sensación de libertad ´,14,Le da una sensación de libertad 
+15 ´Es su forma de trabajo e ingreso´,15,Es su forma de trabajo e ingreso
+.,.,
+,,
+,,
+P31,P31,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P33_1 P33_2 P33_3 ,P33_1 P33_2 P33_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P34_1 P34_2 P34_3 P34_4 P34_5 P34_6 P34_7 ,P34_1 P34_2 P34_3 P34_4 P34_5 P34_6 P34_7 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P35_1,P35_1,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P36_1 P36_2 P36_3 P36_4 P36_5 P36_6 P36_7 P36_8 P36_9 P36_10 P36_11 P36_12 P36_13 P36_14 P36_15  ,P36_1 P36_2 P36_3 P36_4 P36_5 P36_6 P36_7 P36_8 P36_9 P36_10 P36_11 P36_12 P36_13 P36_14 P36_15  ,
+"1 ´La alta cantidad de carros, motos, bicicletas y patinetas en la vía´",1,"La alta cantidad de carros, motos, bicicletas y patinetas en la vía"
+2 ´La falta de señalización de las obras públicas´,2,La falta de señalización de las obras públicas
+3 ´Presencia de vendedores ambulantes en la vía´,3,Presencia de vendedores ambulantes en la vía
+4 ´Ausencia de presencia policial  La falta de agentes de tráfico´,4,Ausencia de presencia policial  La falta de agentes de tráfico
+5 ´El incumplimiento de las normas de tránsito´,5,El incumplimiento de las normas de tránsito
+6 ´Los atracos callejeros´,6,Los atracos callejeros
+7 ´Contaminación visual´,7,Contaminación visual
+8 ´Contaminación auditiva – Ruido´,8,Contaminación auditiva – Ruido
+9 ´La baja iluminación en los corredores viales´,9,La baja iluminación en los corredores viales
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Trancones´,11,Trancones
+12 ´Exceso de velocidad de todos los actores viales´,12,Exceso de velocidad de todos los actores viales
+13 ´La imprudencia de los peatones´,13,La imprudencia de los peatones
+14 ´La inseguridad en las zonas por donde se transita´,14,La inseguridad en las zonas por donde se transita
+15 ´Otro´,15,Otro
+.,.,
+,,
+,,
+P37,P37,
+1 ´En la calle´,1,En la calle
+2 ´En la casa de un familiar amigo´,2,En la casa de un familiar amigo
+3 ´En zonas azules   zonas de parqueo pago´,3,En zonas azules   zonas de parqueo pago
+"4 ´No estaciono, me dirijo a otro destino´",4,"No estaciono, me dirijo a otro destino"
+5 ´Utilizo servicio de valet parking´,5,Utilizo servicio de valet parking
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P38_1 P38_2 P38_3 P38_4 P38_5 ,P38_1 P38_2 P38_3 P38_4 P38_5 ,
+1 ´Siempre´,1,Siempre
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´Nunca´,5,Nunca
+.,.,
+,,
+,,
+P39_1 P39_2 P39_3 ,P39_1 P39_2 P39_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P40,P40,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P41,P41,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P42,P42,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P43,P43,
+1 ´Conductor´,1,Conductor
+2 ´Pasajero´,2,Pasajero
+.,.,
+,,
+,,
+P44_1 P44_2 P44_3 P44_4 P44_5 P44_6 P44_7 P44_8 P44_9 P44_10 P44_11 P44_12 P44_13 P44_14 P44_15 P44_16 P44_17 P44_18 P44_19 P44_20 P44_21 P44_22 ,P44_1 P44_2 P44_3 P44_4 P44_5 P44_6 P44_7 P44_8 P44_9 P44_10 P44_11 P44_12 P44_13 P44_14 P44_15 P44_16 P44_17 P44_18 P44_19 P44_20 P44_21 P44_22 ,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P45_1 P45_2 P45_3 P45_4 P45_5 P45_6 P45_7 P45_8 P45_9 P45_10 P45_11 P45_12 P45_13 P45_14 P45_15 P45_16 P45_17 P45_18 ,P45_1 P45_2 P45_3 P45_4 P45_5 P45_6 P45_7 P45_8 P45_9 P45_10 P45_11 P45_12 P45_13 P45_14 P45_15 P45_16 P45_17 P45_18 ,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa  moto  bicicletas  Patinetas ´,3,Porque tiene Pico y Placa  moto  bicicletas  Patinetas 
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Por comodidad o confort´,7,Por comodidad o confort
+8 ´Proporciona placer  diversión y esparcimiento  ´,8,Proporciona placer  diversión y esparcimiento  
+9 ´Es más fácil encontrar parqueadero  moto  bicicletas  Patinetas ´,9,Es más fácil encontrar parqueadero  moto  bicicletas  Patinetas 
+10 ´Es más barato que usar automóvil  moto  bicicletas  Patinetas ´,10,Es más barato que usar automóvil  moto  bicicletas  Patinetas 
+11 ´Reduce la contaminación atmosférica´,11,Reduce la contaminación atmosférica
+12 ´Disfruta de la alta velocidad´,12,Disfruta de la alta velocidad
+13 ´No hay otras opciones para ir al trabajo  estudio´,13,No hay otras opciones para ir al trabajo  estudio
+14 ´Para evitar trancones ´,14,Para evitar trancones 
+15 ´Le da una sensación de libertad  moto  bicicletas  Patinetas ´,15,Le da una sensación de libertad  moto  bicicletas  Patinetas 
+16 ´Para hacer actividad física´,16,Para hacer actividad física
+17 ´Utiliza la bicicleta por motivos recreativos´,17,Utiliza la bicicleta por motivos recreativos
+18 ´Es su forma de trabajo e ingreso´,18,Es su forma de trabajo e ingreso
+.,.,
+,,
+,,
+P46,P46,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P48_1 P48_2 P48_3 ,P48_1 P48_2 P48_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P49_1 P49_2 P49_3 P49_4 P49_5 P49_6 P49_7 P49_8 P49_9 P49_10 ,P49_1 P49_2 P49_3 P49_4 P49_5 P49_6 P49_7 P49_8 P49_9 P49_10 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P50_1 P50_2,P50_1 P50_2,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P51_1 P51_2 P51_3 P51_4 P51_5 P51_6 P51_7 P51_8 P51_9 P51_10 P51_11 P51_12 P51_13 P51_14 P51_15 ,P51_1 P51_2 P51_3 P51_4 P51_5 P51_6 P51_7 P51_8 P51_9 P51_10 P51_11 P51_12 P51_13 P51_14 P51_15 ,
+"1 ´La alta cantidad de carros, motos, bicicletas y patinetas en la vía´",1,"La alta cantidad de carros, motos, bicicletas y patinetas en la vía"
+2 ´La falta de señalización de las obras públicas´,2,La falta de señalización de las obras públicas
+3 ´Presencia de vendedores ambulantes en la vía´,3,Presencia de vendedores ambulantes en la vía
+4 ´Ausencia de presencia policial  La falta de agentes de tráfico´,4,Ausencia de presencia policial  La falta de agentes de tráfico
+5 ´El incumplimiento de las normas de tránsito´,5,El incumplimiento de las normas de tránsito
+6 ´Los atracos callejeros´,6,Los atracos callejeros
+7 ´Contaminación visual´,7,Contaminación visual
+8 ´Contaminación auditiva – Ruido´,8,Contaminación auditiva – Ruido
+9 ´La baja iluminación en los corredores viales´,9,La baja iluminación en los corredores viales
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Trancones´,11,Trancones
+12 ´Exceso de velocidad de todos los actores viales´,12,Exceso de velocidad de todos los actores viales
+13 ´La imprudencia de los peatones´,13,La imprudencia de los peatones
+14 ´La inseguridad en las zonas por donde se transita´,14,La inseguridad en las zonas por donde se transita
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P52_1,P52_1,
+1 ´En la calle´,1,En la calle
+2 ´En la casa de un familiar amigo´,2,En la casa de un familiar amigo
+3 ´En zonas azules   zonas de parqueo pago´,3,En zonas azules   zonas de parqueo pago
+"4 ´No estaciono, me dirijo a otro destino´",4,"No estaciono, me dirijo a otro destino"
+5 ´Utilizo servicio de valet parking´,5,Utilizo servicio de valet parking
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P53_1 P53_2 P53_3 P53_4 P53_5 ,P53_1 P53_2 P53_3 P53_4 P53_5 ,
+1 ´Siempre´,1,Siempre
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´Nunca´,5,Nunca
+.,.,
+,,
+,,
+P54,P54,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P56_1 P56_2 P56_3 ,P56_1 P56_2 P56_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P57,P57,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P58,P58,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P59,P59,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P60,P60,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P61_1,P61_1,
+1 ´Por velocidad´,1,Por velocidad
+2 ´Porque los peatones se atraviesan´,2,Porque los peatones se atraviesan
+3 ´Por el mal estado de las ciclorutas´,3,Por el mal estado de las ciclorutas
+4 ´Por falta de continuidad de las ciclorutas´,4,Por falta de continuidad de las ciclorutas
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P62_1 P62_2 P62_3 P62_4 P62_5 P62_6 P62_7 P62_8 P62_9 P62_10 P62_11 P62_12 P62_13 P62_14 P62_15 P62_16 P62_17 P62_18 P62_19 P62_20 P62_21,P62_1 P62_2 P62_3 P62_4 P62_5 P62_6 P62_7 P62_8 P62_9 P62_10 P62_11 P62_12 P62_13 P62_14 P62_15 P62_16 P62_17 P62_18 P62_19 P62_20 P62_21,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P63_1 P63_2 P63_3 P63_4 P63_5 P63_6 P63_7 P63_8 P63_9 P63_10 P63_11 P63_12 P63_13 P63_14 P63_15 P63_16 P63_17 P63_18 ,P63_1 P63_2 P63_3 P63_4 P63_5 P63_6 P63_7 P63_8 P63_9 P63_10 P63_11 P63_12 P63_13 P63_14 P63_15 P63_16 P63_17 P63_18 ,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa ´,3,Porque tiene Pico y Placa 
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Por comodidad o confort´,7,Por comodidad o confort
+8 ´Proporciona placer  diversión y esparcimiento  ´,8,Proporciona placer  diversión y esparcimiento  
+9 ´Es más fácil encontrar parqueadero  moto  bicicletas  Patinetas ´,9,Es más fácil encontrar parqueadero  moto  bicicletas  Patinetas 
+10 ´Es más barato que usar automóvil  moto  bicicletas  Patinetas ´,10,Es más barato que usar automóvil  moto  bicicletas  Patinetas 
+11 ´Reduce la contaminación atmosférica´,11,Reduce la contaminación atmosférica
+12 ´Disfruta de la alta velocidad´,12,Disfruta de la alta velocidad
+13 ´No hay otras opciones para ir al trabajo  estudio´,13,No hay otras opciones para ir al trabajo  estudio
+14 ´Para evitar trancones ´,14,Para evitar trancones 
+15 ´Le da una sensación de libertad  moto  bicicletas  Patinetas ´,15,Le da una sensación de libertad  moto  bicicletas  Patinetas 
+16 ´Para hacer actividad física´,16,Para hacer actividad física
+17 ´Utiliza la patineta por motivos recreativos´,17,Utiliza la patineta por motivos recreativos
+18 ´Es su forma de trabajo e ingreso´,18,Es su forma de trabajo e ingreso
+.,.,
+,,
+,,
+P64,P64,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P66_1 P66_2 P66_3 ,P66_1 P66_2 P66_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P67_1 P67_2 P67_3 P67_4 P67_5 P67_6 P67_7 P67_8 P67_9 P67_10 ,P67_1 P67_2 P67_3 P67_4 P67_5 P67_6 P67_7 P67_8 P67_9 P67_10 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P68_1,P68_1,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P69_1 P69_2 P69_3 P69_4 P69_5 P69_6 P69_7 P69_8 P69_9 P69_10 P69_11 P69_12 P69_13 P69_14 P69_15 ,P69_1 P69_2 P69_3 P69_4 P69_5 P69_6 P69_7 P69_8 P69_9 P69_10 P69_11 P69_12 P69_13 P69_14 P69_15 ,
+"1 ´La alta cantidad de carros, motos, bicicletas y patinetas  en la vía´",1,"La alta cantidad de carros, motos, bicicletas y patinetas  en la vía"
+2 ´La falta de señalización de las obras públicas´,2,La falta de señalización de las obras públicas
+3 ´Presencia de vendedores ambulantes en la vía´,3,Presencia de vendedores ambulantes en la vía
+4 ´Ausencia de presencia policial  La falta de agentes de tráfico´,4,Ausencia de presencia policial  La falta de agentes de tráfico
+5 ´El incumplimiento de las normas de tránsito´,5,El incumplimiento de las normas de tránsito
+6 ´Los atracos callejeros´,6,Los atracos callejeros
+7 ´Contaminación visual´,7,Contaminación visual
+8 ´Contaminación auditiva – Ruido´,8,Contaminación auditiva – Ruido
+9 ´La baja iluminación en los corredores viales´,9,La baja iluminación en los corredores viales
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Trancones´,11,Trancones
+12 ´Exceso de velocidad de todos los actores viales´,12,Exceso de velocidad de todos los actores viales
+13 ´La imprudencia de los peatones´,13,La imprudencia de los peatones
+14 ´La inseguridad en las zonas por donde se transita´,14,La inseguridad en las zonas por donde se transita
+15 ´Otro´,15,Otro
+.,.,
+,,
+,,
+P70_1,P70_1,
+1 ´En la calle´,1,En la calle
+2 ´En la casa de un familiar amigo´,2,En la casa de un familiar amigo
+3 ´En zonas azules   zonas de parqueo pago´,3,En zonas azules   zonas de parqueo pago
+"4 ´No estaciono, me dirijo a otro destino´",4,"No estaciono, me dirijo a otro destino"
+5 ´Utilizo servicio de valet parking´,5,Utilizo servicio de valet parking
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P71_1 P71_2 P71_3 P71_4 P71_5 ,P71_1 P71_2 P71_3 P71_4 P71_5 ,
+1 ´Siempre´,1,Siempre
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´Nunca´,5,Nunca
+.,.,
+,,
+,,
+P72,P72,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P74_1 P74_2 P74_3 ,P74_1 P74_2 P74_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P75,P75,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P76,P76,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P77,P77,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P78,P78,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P79_1,P79_1,
+1 ´Por velocidad´,1,Por velocidad
+2 ´Porque los peatones se atraviesan´,2,Porque los peatones se atraviesan
+3 ´Por el mal estado de las ciclorutas´,3,Por el mal estado de las ciclorutas
+4 ´Por falta de continuidad de las ciclorutas´,4,Por falta de continuidad de las ciclorutas
+5 ´Otro´,5,Otro
+.,.,
+,,
+,,
+P80_1 P80_2 P80_3 P80_4 P80_5 P80_6 P80_7 P80_8 P80_9 P80_10 P80_11 P80_12 P80_13 P80_14 P80_15 P80_16 P80_17 P80_18 P80_19 P80_20 P80_21 ,P80_1 P80_2 P80_3 P80_4 P80_5 P80_6 P80_7 P80_8 P80_9 P80_10 P80_11 P80_12 P80_13 P80_14 P80_15 P80_16 P80_17 P80_18 P80_19 P80_20 P80_21 ,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P81_1 P81_2 P81_3 P81_4 P81_5 P81_6 P81_7 P81_8 P81_9 ,P81_1 P81_2 P81_3 P81_4 P81_5 P81_6 P81_7 P81_8 P81_9 ,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa´,3,Porque tiene Pico y Placa
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Lo deja cerca de su destino final´,7,Lo deja cerca de su destino final
+8 ´Por comodidad o confort´,8,Por comodidad o confort
+9 ´Otro ´,9,Otro 
+.,.,
+,,
+,,
+P82,P82,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P84_1 P84_2 P84_3 ,P84_1 P84_2 P84_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P85_1 P85_2 P85_3 P85_4 P85_5 P85_6 P85_7 P85_8 P85_9 P85_10 P85_11 ,P85_1 P85_2 P85_3 P85_4 P85_5 P85_6 P85_7 P85_8 P85_9 P85_10 P85_11 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No aplica´,99,No aplica
+.,.,
+,,
+,,
+P86_1 P86_2 P86_3 P86_4 ,P86_1 P86_2 P86_3 P86_4 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P87_1 P87_2 P87_3 P87_4 P87_5 P87_6 P87_7 P87_8 P87_9 P87_10 P87_11 P87_12 P87_13 ,P87_1 P87_2 P87_3 P87_4 P87_5 P87_6 P87_7 P87_8 P87_9 P87_10 P87_11 P87_12 P87_13 ,
+1 ´Condiciones de iluminación de las calles´,1,Condiciones de iluminación de las calles
+2 ´Vendedores ambulantes´,2,Vendedores ambulantes
+3 ´Ausencia de presencia policial´,3,Ausencia de presencia policial
+4 ´Tránsito por zonas inseguras´,4,Tránsito por zonas inseguras
+5 ´Contaminación visual´,5,Contaminación visual
+6 ´Contaminación auditiva – Ruido´,6,Contaminación auditiva – Ruido
+7 ´Condiciones de aseo´,7,Condiciones de aseo
+8 ´Obras de mantenimiento vial ´,8,Obras de mantenimiento vial 
+9 ´Trancones ´,9,Trancones 
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Exceso de velocidad de este medio de transporte ´,11,Exceso de velocidad de este medio de transporte 
+12 ´Exceso de velocidad de otros conductores´,12,Exceso de velocidad de otros conductores
+13 ´Otro´,13,Otro
+.,.,
+,,
+,,
+P88_1 P88_2 P88_3 ,P88_1 P88_2 P88_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P89,P89,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P90,P90,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P91,P91,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P92,P92,
+1 ´Conductor´,1,Conductor
+2 ´Pasajero´,2,Pasajero
+.,.,
+,,
+,,
+P93_1 P93_2 P93_3 P93_4 P93_5 P93_6 P93_7 P93_8 P93_9 P93_10 P93_11 P93_12 P93_13 P93_14 P93_15 P93_16 P93_17 P93_18 P93_19 P93_20 P93_21 P93_22,P93_1 P93_2 P93_3 P93_4 P93_5 P93_6 P93_7 P93_8 P93_9 P93_10 P93_11 P93_12 P93_13 P93_14 P93_15 P93_16 P93_17 P93_18 P93_19 P93_20 P93_21 P93_22,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P94_1 P94_2 P94_3 P94_4 P94_5 P94_6 P94_7 P94_8 P94_9 ,P94_1 P94_2 P94_3 P94_4 P94_5 P94_6 P94_7 P94_8 P94_9 ,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa´,3,Porque tiene Pico y Placa
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Lo deja cerca de su destino final´,7,Lo deja cerca de su destino final
+8 ´Por comodidad o confort´,8,Por comodidad o confort
+9 ´Otro ´,9,Otro 
+.,.,
+,,
+,,
+P95,P95,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P97_1 P97_2 P97_3 ,P97_1 P97_2 P97_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P98_1 P98_2 P98_3 P98_4 P98_5 P98_6 P98_7 P98_8 ,P98_1 P98_2 P98_3 P98_4 P98_5 P98_6 P98_7 P98_8 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No aplica´,99,No aplica
+.,.,
+,,
+,,
+P99_1 P99_2,P99_1 P99_2,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P100_1 P100_2 P100_3 P100_4 P100_5 P100_6 P100_7 P100_8 P100_9 P100_10 P100_11 P100_12 P100_13 ,P100_1 P100_2 P100_3 P100_4 P100_5 P100_6 P100_7 P100_8 P100_9 P100_10 P100_11 P100_12 P100_13 ,
+1 ´Condiciones de iluminación de las calles´,1,Condiciones de iluminación de las calles
+2 ´Vendedores ambulantes´,2,Vendedores ambulantes
+3 ´Ausencia de presencia policial´,3,Ausencia de presencia policial
+4 ´Tránsito por zonas inseguras´,4,Tránsito por zonas inseguras
+5 ´Contaminación visual´,5,Contaminación visual
+6 ´Contaminación auditiva – Ruido´,6,Contaminación auditiva – Ruido
+7 ´Condiciones de aseo´,7,Condiciones de aseo
+8 ´Obras de mantenimiento vial ´,8,Obras de mantenimiento vial 
+9 ´Trancones ´,9,Trancones 
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Exceso de velocidad de este medio de transporte ´,11,Exceso de velocidad de este medio de transporte 
+12 ´Exceso de velocidad de otros conductores´,12,Exceso de velocidad de otros conductores
+13 ´Otro´,13,Otro
+.,.,
+,,
+,,
+P101_1 P101_2 P101_3 ,P101_1 P101_2 P101_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P102,P102,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P103,P103,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P104,P104,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P105,P105,
+1 ´Conductor´,1,Conductor
+2 ´Pasajero´,2,Pasajero
+.,.,
+,,
+,,
+P106_1 P106_2 P106_3 P106_4 P106_5 P106_6 P106_7 P106_8 P106_9 P106_10 P106_11 P106_12 P106_13 P106_14 P106_15 P106_16 P106_17 P106_18 P106_19 P106_20 P106_21 P106_22 ,P106_1 P106_2 P106_3 P106_4 P106_5 P106_6 P106_7 P106_8 P106_9 P106_10 P106_11 P106_12 P106_13 P106_14 P106_15 P106_16 P106_17 P106_18 P106_19 P106_20 P106_21 P106_22 ,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P107_1 P107_2 P107_3 P107_4 P107_5 P107_6 P107_7 P107_8 P107_9,P107_1 P107_2 P107_3 P107_4 P107_5 P107_6 P107_7 P107_8 P107_9,
+1 ´Es su única opción de transporte´,1,Es su única opción de transporte
+2 ´Llega más rápido a su destino´,2,Llega más rápido a su destino
+3 ´Porque tiene Pico y Placa´,3,Porque tiene Pico y Placa
+4 ´Es más seguro´,4,Es más seguro
+5 ´Es más económico´,5,Es más económico
+6 ´Quiere contribuir a la movilidad de la ciudad´,6,Quiere contribuir a la movilidad de la ciudad
+7 ´Lo deja cerca de su destino final´,7,Lo deja cerca de su destino final
+8 ´Por comodidad o confort´,8,Por comodidad o confort
+9 ´Otro ´,9,Otro 
+.,.,
+,,
+,,
+P108,P108,
+1 ´Menos de un año´,1,Menos de un año
+2 ´Entre 1 y 3 años´,2,Entre 1 y 3 años
+3 ´Entre 4 y 5 años´,3,Entre 4 y 5 años
+4 ´Entre 6 y 10 años´,4,Entre 6 y 10 años
+5 ´Mas de 10 años´,5,Mas de 10 años
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P110_1 P110_2 P110_3 ,P110_1 P110_2 P110_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P111_1 P111_2 P111_3 P111_4 P111_5 P111_6 P111_7 P111_8 P111_9 ,P111_1 P111_2 P111_3 P111_4 P111_5 P111_6 P111_7 P111_8 P111_9 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No Aplica´,99,No Aplica
+.,.,
+,,
+,,
+P112_1 P112_2 ,P112_1 P112_2 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P113_1 P113_2 P113_3 P113_4 P113_5 P113_6 P113_7 P113_8 P113_9 P113_10 P113_11 P113_12 P113_13 ,P113_1 P113_2 P113_3 P113_4 P113_5 P113_6 P113_7 P113_8 P113_9 P113_10 P113_11 P113_12 P113_13 ,
+1 ´Condiciones de iluminación de las calles´,1,Condiciones de iluminación de las calles
+2 ´Vendedores ambulantes´,2,Vendedores ambulantes
+3 ´Ausencia de presencia policial´,3,Ausencia de presencia policial
+4 ´Tránsito por zonas inseguras´,4,Tránsito por zonas inseguras
+5 ´Contaminación visual´,5,Contaminación visual
+6 ´Contaminación auditiva – Ruido´,6,Contaminación auditiva – Ruido
+7 ´Condiciones de aseo´,7,Condiciones de aseo
+8 ´Obras de mantenimiento vial ´,8,Obras de mantenimiento vial 
+9 ´Trancones ´,9,Trancones 
+"10 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",10,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+11 ´Exceso de velocidad de este medio de transporte ´,11,Exceso de velocidad de este medio de transporte 
+12 ´Exceso de velocidad de otros conductores´,12,Exceso de velocidad de otros conductores
+13 ´Otro´,13,Otro
+.,.,
+,,
+,,
+P114_1 P114_2 P114_3 ,P114_1 P114_2 P114_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P115,P115,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P116,P116,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P117,P117,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P118,P118,
+1 ´Trayectos de menos de 10 minutos´,1,Trayectos de menos de 10 minutos
+2 ´Trayectos de 11 a 20 minutos´,2,Trayectos de 11 a 20 minutos
+3 ´Trayectos de 21 a 30 minutos´,3,Trayectos de 21 a 30 minutos
+4 ´Trayectos de 31 a 40 minutos´,4,Trayectos de 31 a 40 minutos
+5 ´Trayectos de 41 a 50 minutos´,5,Trayectos de 41 a 50 minutos
+6 ´Trayectos de 51 a 60 minutos´,6,Trayectos de 51 a 60 minutos
+7 ´Trayectos de más de 60 minutos´,7,Trayectos de más de 60 minutos
+.,.,
+,,
+,,
+P120_1 P120_2 P120_3 ,P120_1 P120_2 P120_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P121_1 P121_2 P121_3 P121_4 P121_5 ,P121_1 P121_2 P121_3 P121_4 P121_5 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No Aplica´,99,No Aplica
+.,.,
+,,
+,,
+P122_1 P122_2 P122_3 P122_4 P122_5 P122_6 P122_7 P122_8 P122_9 P122_10 P122_11 P122_12 P122_13 P122_14 P122_15 P122_16 ,P122_1 P122_2 P122_3 P122_4 P122_5 P122_6 P122_7 P122_8 P122_9 P122_10 P122_11 P122_12 P122_13 P122_14 P122_15 P122_16 ,
+1 ´Conductores bajo los efectos del alcohol u otras sustancias psicoactivas.´,1,Conductores bajo los efectos del alcohol u otras sustancias psicoactivas.
+2 ´Las malas condiciones de iluminación de las calles´,2,Las malas condiciones de iluminación de las calles
+"3 ´Las malas condiciones de andenes y corredores peatonales  alcantarillas abiertas, andenes estrechos, etc. ´",3,"Las malas condiciones de andenes y corredores peatonales  alcantarillas abiertas, andenes estrechos, etc. "
+4 ´Vendedores ambulantes en las vías´,4,Vendedores ambulantes en las vías
+5 ´Ausencia de presencia policial´,5,Ausencia de presencia policial
+6 ´Alta velocidad de los vehículos´,6,Alta velocidad de los vehículos
+7 ´El uso de teléfonos celulares por parte de peatones´,7,El uso de teléfonos celulares por parte de peatones
+8 ´Tránsito por zonas inseguras´,8,Tránsito por zonas inseguras
+9 ´Contaminación visual´,9,Contaminación visual
+10 ´Contaminación auditiva – Ruido´,10,Contaminación auditiva – Ruido
+11 ´Condiciones de aseo de las calles´,11,Condiciones de aseo de las calles
+12 ´Los obstáculos que general las obras de mantenimiento vial´,12,Los obstáculos que general las obras de mantenimiento vial
+"13 ´Acoso sexual, manoseos, piropos, miradas o actos obscenos´",13,"Acoso sexual, manoseos, piropos, miradas o actos obscenos"
+14 ´Malas condiciones de los andenes y corredores peatonales´,14,Malas condiciones de los andenes y corredores peatonales
+15 ´Losas con agua o rotas´,15,Losas con agua o rotas
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P123_1 P123_2 P123_3 ,P123_1 P123_2 P123_3 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P124,P124,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P125,P125,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P126,P126,
+1 ´1. Salió ileso´,1,1. Salió ileso
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5. Fue muy severo´,5,5. Fue muy severo
+.,.,
+,,
+,,
+P127,P127,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P128_1 P128_2 P128_3 P128_4 P128_5 P128_6 P128_7 P128_8 P128_9 P128_10 P128_11 P128_12 P128_13  ,P128_1 P128_2 P128_3 P128_4 P128_5 P128_6 P128_7 P128_8 P128_9 P128_10 P128_11 P128_12 P128_13  ,
+1 ´Nunca ´,1,Nunca 
+2 ´Rara Vez´,2,Rara Vez
+3 ´Frecuentemente´,3,Frecuentemente
+4 ´Siempre´,4,Siempre
+.,.,
+,,
+,,
+P129,P129,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P130_1 P130_2 P130_3 P130_4 P130_5 P130_6 P130_7 P130_8 P130_9 P130_10 P130_11 P130_12 P130_13 P130_14 P130_15 P130_16 P130_17 P130_18 P130_19 P130_20 P130_21 P130_22 P130_23 P130_24 P130_25 P130_26 P130_27 ,P130_1 P130_2 P130_3 P130_4 P130_5 P130_6 P130_7 P130_8 P130_9 P130_10 P130_11 P130_12 P130_13 P130_14 P130_15 P130_16 P130_17 P130_18 P130_19 P130_20 P130_21 P130_22 P130_23 P130_24 P130_25 P130_26 P130_27 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No aplica No sabe no responde´,99,No aplica No sabe no responde
+.,.,
+,,
+,,
+P131_1 P131_2 P131_3 P131_4 P131_5 P131_6 P131_7 P131_8 P131_9 P131_10 P131_11 P131_12 P131_13 P131_14 P131_15 P131_16 P131_17 P131_18 P131_19 P131_20 P131_21 P131_22 ,P131_1 P131_2 P131_3 P131_4 P131_5 P131_6 P131_7 P131_8 P131_9 P131_10 P131_11 P131_12 P131_13 P131_14 P131_15 P131_16 P131_17 P131_18 P131_19 P131_20 P131_21 P131_22 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´No aplica No sabe no responde´,99,No aplica No sabe no responde
+.,.,
+,,
+,,
+P132_1 P132_2 P132_3 P132_4 P132_5 P132_6 P132_7 P132_8 P132_9 P132_10 P132_11 P132_12 P132_13 P132_14 P132_15 P132_16 P132_17 ,P132_1 P132_2 P132_3 P132_4 P132_5 P132_6 P132_7 P132_8 P132_9 P132_10 P132_11 P132_12 P132_13 P132_14 P132_15 P132_16 P132_17 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P133_1 P133_2 P133_3 P133_4 P133_5 P133_6 P133_7 P133_8 P133_9 P133_10 P133_11 P133_12 P133_13 ,P133_1 P133_2 P133_3 P133_4 P133_5 P133_6 P133_7 P133_8 P133_9 P133_10 P133_11 P133_12 P133_13 ,
+1 ´Si´,1,Si
+2 ´No´,2,No
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P134_1 P134_2 P134_3 P134_4 P134_5 P134_6 P134_7 P134_8 P134_9 P134_10 P134_11 ,P134_1 P134_2 P134_3 P134_4 P134_5 P134_6 P134_7 P134_8 P134_9 P134_10 P134_11 ,
+1 ´Mejor iluminación pública´,1,Mejor iluminación pública
+2 ´Mayor presencia policial´,2,Mayor presencia policial
+"3 ´Mejora en la infraestructura  ciclovías, pasos peatonales, puentes, etc. ´",3,"Mejora en la infraestructura  ciclovías, pasos peatonales, puentes, etc. "
+4 ´Campañas de educación vial´,4,Campañas de educación vial
+5 ´Mayor control a vendedores y artistas callejeros en las estaciones´,5,Mayor control a vendedores y artistas callejeros en las estaciones
+6 ´Mejoramiento de la limpieza de espacios públicos y estaciones´,6,Mejoramiento de la limpieza de espacios públicos y estaciones
+7 ´Mayor vigilancia y seguridad´,7,Mayor vigilancia y seguridad
+8 ´Mejor iluminación debajo de los puentes´,8,Mejor iluminación debajo de los puentes
+"9 ´Colocar negocios, puestos fijos o comercios debajo de los puentes´",9,"Colocar negocios, puestos fijos o comercios debajo de los puentes"
+"10 ´Mayor limpieza de fachadas, paredes, postes, mobiliario urbano´",10,"Mayor limpieza de fachadas, paredes, postes, mobiliario urbano"
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P135_1 P135_2 P135_3 P135_4 P135_5 P135_6 P135_7 P135_8 P135_9 P135_10 ,P135_1 P135_2 P135_3 P135_4 P135_5 P135_6 P135_7 P135_8 P135_9 P135_10 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P136,P136,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P138_1 P138_2 P138_3 ,P138_1 P138_2 P138_3 ,
+1 ´Antes de las 8:30 am´,1,Antes de las 8:30 am
+2 ´Entre 8:30 am a 4:30 pm´,2,Entre 8:30 am a 4:30 pm
+3 ´Después de las 4:30 pm´,3,Después de las 4:30 pm
+.,.,
+,,
+,,
+P140_1,P140_1,
+1 ´Salida al Llano´,1,Salida al Llano
+2 ´Autopista Sur´,2,Autopista Sur
+3 ´Calle 13´,3,Calle 13
+4 ´Autopista Norte´,4,Autopista Norte
+5 ´Vía a La Calera´,5,Vía a La Calera
+6 ´Calle 80´,6,Calle 80
+7 ´Vía a Choachí´,7,Vía a Choachí
+8 ´Otro´,8,Otro
+.,.,
+,,
+,,
+P141_A P141_B P141_C P141_D P141_E ,P141_A P141_B P141_C P141_D P141_E ,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P141_1A P141_1B P141_1C P141_1D P141_1E ,P141_1A P141_1B P141_1C P141_1D P141_1E ,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P142_1 P142_2 P142_3 P142_4 ,P142_1 P142_2 P142_3 P142_4 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P143_1 P143_2 P143_3 P143_4 P143_5 ,P143_1 P143_2 P143_3 P143_4 P143_5 ,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+.,.,
+,,
+,,
+P145,P145,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P146,P146,
+1 ´Troncal´,1,Troncal
+2 ´Alimentador´,2,Alimentador
+3 ´Zonal´,3,Zonal
+4 ´Intermunicipal´,4,Intermunicipal
+5 ´Carro particular´,5,Carro particular
+6 ´Moto´,6,Moto
+7 ´Taxi´,7,Taxi
+8 ´Bicicleta´,8,Bicicleta
+9 ´Bicicleta Pública   TEMBICI´,9,Bicicleta Pública   TEMBICI
+10 ´Patineta ´,10,Patineta 
+11 ´A pie´,11,A pie
+12 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,12,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+13 ´Servicios informales   Piratas   Populares´,13,Servicios informales   Piratas   Populares
+14 ´Bicitaxi´,14,Bicitaxi
+15 ´Bicicleta con motor´,15,Bicicleta con motor
+16 ´Plataformas digitales ´,16,Plataformas digitales 
+17 ´Transmicable´,17,Transmicable
+18 ´Otro´,18,Otro
+.,.,
+,,
+,,
+P147_1,P147_1,
+1 ´Mayor rapidez´,1,Mayor rapidez
+2 ´Aumento del costo de la gasolina´,2,Aumento del costo de la gasolina
+"3 ´Cambio del lugar de trabajo, estudio o residencia´",3,"Cambio del lugar de trabajo, estudio o residencia"
+4 ´Por motivos económicos´,4,Por motivos económicos
+5 ´Por exigencia laboral´,5,Por exigencia laboral
+6 ´Por los cambios en la medida de Pico y Placa´,6,Por los cambios en la medida de Pico y Placa
+7 ´Por el desarrollo de las grandes obras de infraestructura de la ciudad´,7,Por el desarrollo de las grandes obras de infraestructura de la ciudad
+8 ´Por razones de seguridad´,8,Por razones de seguridad
+9 ´Por razones de sostenibilidad´,9,Por razones de sostenibilidad
+10 ´Por condiciones de salud´,10,Por condiciones de salud
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P148,P148,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P149_1,P149_1,
+1 ´Transmilenio´,1,Transmilenio
+2 ´Alimentador´,2,Alimentador
+3 ´Zonal   STIP´,3,Zonal   STIP
+4 ´Intermunicipal´,4,Intermunicipal
+5 ´Carro particular´,5,Carro particular
+6 ´Moto´,6,Moto
+7 ´Taxi´,7,Taxi
+8 ´Bicicleta´,8,Bicicleta
+9 ´Bicicleta Pública   TEMBICI´,9,Bicicleta Pública   TEMBICI
+10 ´Patineta ´,10,Patineta 
+11 ´A pie´,11,A pie
+12 ´Vehículos de transporte especial   Rutas empresariales  Transporte escolar´,12,Vehículos de transporte especial   Rutas empresariales  Transporte escolar
+13 ´Servicios informales   Piratas   Populares´,13,Servicios informales   Piratas   Populares
+14 ´Bicitaxi´,14,Bicitaxi
+15 ´Bicicleta con motor´,15,Bicicleta con motor
+16 ´Plataformas digitales ´,16,Plataformas digitales 
+17 ´Transmicable´,17,Transmicable
+18 ´Metro´,18,Metro
+19 ´Otro´,19,Otro
+.,.,
+,,
+,,
+P150_1,P150_1,
+1 ´Mayor rapidez´,1,Mayor rapidez
+2 ´Aumento del costo de la gasolina´,2,Aumento del costo de la gasolina
+"3 ´Cambio del lugar de trabajo, estudio o residencia´",3,"Cambio del lugar de trabajo, estudio o residencia"
+4 ´Por motivos económicos´,4,Por motivos económicos
+5 ´Por exigencia laboral´,5,Por exigencia laboral
+6 ´Por los cambios en la medida de Pico y Placa´,6,Por los cambios en la medida de Pico y Placa
+7 ´Por el desarrollo de las grandes obras de infraestructura de la ciudad´,7,Por el desarrollo de las grandes obras de infraestructura de la ciudad
+8 ´Por razones de seguridad´,8,Por razones de seguridad
+9 ´Por condiciones de salud´,9,Por condiciones de salud
+99 ´Otro´,99,Otro
+.,.,
+,,
+,,
+P151,P151,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,
+,,
+,,
+P152,P152,
+1 ´Empeoró mucho´,1,Empeoró mucho
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´Mejoró mucho´,5,Mejoró mucho
+.,.,
+,,
+,,
+P153_1 P153_2 P153_3 P153_4 P153_5 P153_6 P153_7 P153_8 P153_9 P153_10,P153_1 P153_2 P153_3 P153_4 P153_5 P153_6 P153_7 P153_8 P153_9 P153_10,
+1 ´1´,1,1
+2 ´2´,2,2
+3 ´3´,3,3
+4 ´4´,4,4
+5 ´5´,5,5
+99 ´Ns Nr´,99,Ns Nr
+.,.,
+,,
+,,
+P800,P800,
+1 ´Hombre ´,1,Hombre 
+2 ´Mujer´,2,Mujer
+3 ´Otro´,3,Otro
+.,.,
+,,
+,,
+P802,P802,
+1 ´Ninguno´,1,Ninguno
+2 ´Primaria´,2,Primaria
+3 ´Bachillerato´,3,Bachillerato
+4 ´Técnico Tecnólogo´,4,Técnico Tecnólogo
+5 ´Profesional´,5,Profesional
+6 ´Posgrado´,6,Posgrado
+.,.,
+,,
+,,
+P803,P803,
+1 ´Ama de casa´,1,Ama de casa
+2 ´Desempleado´,2,Desempleado
+3 ´Estudiante´,3,Estudiante
+4 ´Pensionado´,4,Pensionado
+5 ´Trabajador Asalariado´,5,Trabajador Asalariado
+6 ´Independiente´,6,Independiente
+7 ´Otro´,7,Otro
+.,.,
+,,
+,,
+P907,P907,
+1 ´Si´,1,Si
+2 ´No´,2,No
+.,.,

@@ -1,0 +1,20 @@
+SUBRED,NOR,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10
+,,,,,,,,,,
+Cuenta de CONDUCTA A SEGUIR,Etiquetas de columna,,,,,,,,,
+Etiquetas de fila,ALCALDIA LOCAL,CanalGESA,CanalVSA,CanalVSP,ISEC,ORIENDIST,ORIENT. A PROG. O ACC.SP,OTRANODIST,RefSalCo,Total general
+NOR - Asent_Ileg_O_Inseg_Jurid,1,,,,,,,,,1
+NOR - Cons_SPA_Exp_SPA,,2,2,2,2,,2,,1,11
+NOR - Defic_Serv_Púb,,,1,,,,,,,1
+NOR - Emerg_Desast,,,2,,,,,,,2
+NOR - Infra_Vial_Riesgo_Acc,,3,,,,2,,1,,6
+NOR - Inseg_Entorn_Viol,2,1,,,2,2,,,,7
+NOR - Invasión_Espac_Pub,1,10,1,,1,,,,1,14
+NOR - Man_Inad_Resid_Sól,,33,3,1,34,,,,,71
+NOR - Manip_Inadec_Alim_Vía_Pub,,2,,,,,,,,2
+NOR - NoAseg_Barr_Quej_SS,,,,,,,,,2,2
+NOR - Otro_tipo_de_PCO,,3,2,2,68,1,4,,1,81
+NOR - Otros_PCO_Sal_Amb,,4,,2,7,,,,,13
+NOR - Rel_Pers_Habit_Calle,,4,,2,1,1,,1,2,11
+NOR - Ries_Emer_Desas,,,,,,,,,1,1
+NOR - Ten_Inad_Masc_Zoo,,18,,5,8,,,,2,33
+Total general,4,80,11,14,123,6,6,2,10,256

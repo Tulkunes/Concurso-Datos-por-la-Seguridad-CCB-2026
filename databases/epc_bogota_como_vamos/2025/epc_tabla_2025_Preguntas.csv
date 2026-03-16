@@ -1,0 +1,161 @@
+Id,Id.1
+Saludo,"Buenos días/ tardes/ noches, mi nombre es (ENC: MENCIONE SU NOMBRE) y trabajo con SIGMADOS, empresa dedicada a conocer la opinión de las personas mediante diferentes encuestas. En esta ocasión fuimos contratados por  el programa BOGOTÁ COMO VAMOS  como vamos para la aplicación de una encuesta  sobre percepción de la calidad de vida de los habitantes de la ciudad. La duración aproximada de la encuesta es de 30 minutos; ¿le gustaría participar en este estudio?"
+Aut_1,Autoriza el tratamiento de sus datos de contacto? 
+Aut_2,"Autoriza la entrega de sus respuestas, que serán usadas solo con fines estadísticos "
+Localidad,Localidad
+Zona,Zona
+DMO_1,DMO_1: ¿Cuál fue su sexo al nacer? 
+DMO_3_1,DMO_3: ¿Cuántos años cumplidos tiene usted? 
+DMO_3_2,DMO_3 Rango de edad
+DMO_4_1,DMO_4: Por favor dígame ¿con cuál estrato le llega el servicio de energía eléctrica donde usted reside? 
+DMO_4_2,DMO_4_2: Estrato
+GOB_1,"GOB_1: Ahora quisiera saber si en su opinión, las cosas en Bogotá, en general, ¿van por buen camino o por mal camino? "
+GOB_2,"GOB_2: Usted personalmente, ¿qué tan orgulloso(a) se siente de Bogotá ahora, en una escala de 1 a 5, donde 1 es nada orgulloso y 5 es muy orgulloso? "
+GOB_3,"GOB_3: ¿Qué tan satisfecho(a) se siente usted con Bogotá como un lugar para vivir, usando estas opciones? Puede utilizar cualquier número de la escala"
+ECO_1,ECO_1: En Bogotá es fácil encontrar trabajo.
+ECO_2,ECO_2: Se puede ser optimista sobre la situación futura de la economía de Bogotá.
+ECO_3,ECO_3: En Bogotá es fácil emprender con éxito una actividad económica independiente.
+ECO_4_1,"ECO_4: Si en el último año ha enfrentado alguna de estas barreras para encontrar trabajo, ¿cuáles han sido las tres más difíciles de superar? "
+ECO_4_2,"ECO_4: Si en el último año ha enfrentado alguna de estas barreras para encontrar trabajo, ¿cuáles han sido las tres más difíciles de superar? "
+ECO_4_3,"ECO_4: Si en el último año ha enfrentado alguna de estas barreras para encontrar trabajo, ¿cuáles han sido las tres más difíciles de superar? "
+ECO_4_4,ECO_4: Otro
+HOG_1,"HOG_1: Durante el último año, la situación económica de su hogar…  "
+HOG_4,"HOG_4: Teniendo en cuenta sus actividades el último mes, en promedio, cuántas horas al día dedica a tareas de cuidado no remunerado? (por ejemplo, cuidar de personas menores, mayores o con discapacidad, tareas domésticas como lavar ropa, preparar y comprar alimentos para el hogar, recoger medicamentos de otras personas, acompañar tareas escolares, entre otras)  "
+FIN_1,"FIN_1: Si en el último año accedió a algún tipo de préstamo, ¿de dónde obtuvo la mayoría del dinero prestado? "
+FIN_1_2,FIN_1_2: Otra
+FIN_3,"FIN_3: ¿Qué tanto confía en los servicios financieros digitales? (pagos, transferencias, ahorros e inversiones en plataformas digitales)  "
+CTI_1_1,CTI_1: ¿Cuáles son los tres medios principales que usted utiliza para informarse de cualquier tema? 
+CTI_1_2,CTI_1: ¿Cuáles son los tres medios principales que usted utiliza para informarse de cualquier tema? 
+CTI_1_3,CTI_1: ¿Cuáles son los tres medios principales que usted utiliza para informarse de cualquier tema? 
+CTI_1_4,CTI_1: Otra cual
+CTI_2_1,"CTI_2: En el último mes, ¿cuáles han sido los tres usos que más les ha dado a las herramientas de inteligencia artificial como ChatGPT, Perplexity, Gemini, Copilot, Claude, entre otros? "
+CTI_2_2,"CTI_2: En el último mes, ¿cuáles han sido los tres usos que más les ha dado a las herramientas de inteligencia artificial como ChatGPT, Perplexity, Gemini, Copilot, Claude, entre otros? "
+CTI_2_3,"CTI_2: En el último mes, ¿cuáles han sido los tres usos que más les ha dado a las herramientas de inteligencia artificial como ChatGPT, Perplexity, Gemini, Copilot, Claude, entre otros? "
+CTI_3,CTI_3: ¿Qué tanto confía en los resultados brindados por las herramientas de inteligencia artificial que utiliza? 
+CTI_4,CTI_4: La inteligencia artificial me hará más productivo en mi trabajo en el futuro
+CTI_5,CTI_5: La inteligencia artificial me dificultará conseguir trabajo en el futuro
+VUL_1,VUL_1: ¿Podría decirme si usted se considera pobre? 
+EDU_1_1,"EDU_1: En el último año, ¿cuáles han sido las barreras principales que su hogar ha tenido para acceder a la educación? "
+EDU_1_2,"EDU_1: En el último año, ¿cuáles han sido las barreras principales que su hogar ha tenido para acceder a la educación? "
+EDU_1_3,"EDU_1: En el último año, ¿cuáles han sido las barreras principales que su hogar ha tenido para acceder a la educación? "
+EDU_1_4,EDU_1: Otra
+EDU_3,EDU_3: Seleccione la opción que corresponda sobre el tipo de colegio al que asisten los miembros del hogar. 
+EDU_4,EDU_4: Desempeño de los profesores
+EDU_5,EDU_5: Infraestructura física
+EDU_6,EDU_6: Infraestructura tecnológica
+EDU_7,EDU_7: Material de apoyo para la enseñanza
+EDU_8,EDU_8: Plan de Alimentación Escolar (PAE) 
+EDU_9,EDU_9: Procesos académicos (procesos de enseñanza y aprendizaje o Investigación científica)
+EDU_10,EDU_10: Transporte escolar
+EDU_11,EDU_11: Acoso Escolar (Bullying)
+SAL_1,"SAL_1: Si utilizó algún servicio de salud en el último año, ¿qué tan satisfecho(a) estuvo en general con el servicio recibido?  "
+SAL_3,"SAL_3: ¿Considera usted que durante el último año su estado de salud física ha sido bueno, regular o malo? "
+SAL_4,SAL_4: ¿Y cómo considera que fue su estado de salud mental?
+SAL_7,"SAL_7: En el último mes, ¿usted o algún miembro de su hogar tuvo que comer menos de tres comidas diarias porque no había suficientes alimentos? "
+SAL_9_1,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+SAL_9_2,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+SAL_9_3,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+SAL_9_4,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+SAL_9_5,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+SAL_9_6,SAL_9: ¿Cuáles de los siguientes derechos sexuales conoce? 
+BOG_1,"BOG_1: En una escala de 1 a 5 donde 1 es muy Mala y 5 Muy Buena. En el último año, la alimentación de los niños y las niñas menores de 6 años en su hogar fue...  "
+BOG_2,BOG_2: ¿El niño o niños menores de 6 años asistieron a controles de crecimiento y desarrollo en el último año? 
+BOG_3,"BOG_3: En una escala de 1 a 5 donde 1 es muy Insatisfecho y 5 Muy satisfecho, ¿Qué tan satisfecho está usted en general con los servicios de salud a la primera infancia (controles prenatales, vacunación, pediatría, crecimiento y desarrollo, etc.) en el último año?  "
+CUL_1,CUL_1: Actividades recreativas o deportivas
+CUL_2,CUL_2: Actividades culturales
+CUL_3,CUL_3: ¿Cuántos libros ha leído en el último año? 
+SEG_1,"SEG_1: En una escala de 1 a 5, donde 1 es nada seguro(a) y 5 es muy seguro(a) ¿Qué tan seguro se siente en Bogotá?  "
+SEG_2,SEG_2: ¿Y qué tan seguro se siente en su barrio?  
+SEG_3_1,SEG_3: ¿Cuáles son los tres principales problemas de seguridad en su barrio? 
+SEG_3_2,SEG_3: ¿Cuáles son los tres principales problemas de seguridad en su barrio? 
+SEG_3_3,SEG_3: ¿Cuáles son los tres principales problemas de seguridad en su barrio? 
+SEG_4,SEG_4: ¿Ha sido víctima de algún delito en el último año? 
+SEG_5,SEG_5: ¿Denunció este delito?  
+SEG_6_1,SEG_6: ¿Cuál fue la razón principal por la que no denunció? 
+SEG_6_2,SEG_6: Otra
+MOV_1,"MOV_1: Usted percibe que, en general sus trayectos habituales en el último año, ¿toman el mismo tiempo, más tiempo, o menos tiempo que el año pasado? "
+MOV_2,MOV_2: ¿Qué medio de transporte usa usted principalmente para desplazarse en sus actividades habituales? 
+MOV_3,MOV_3: ¿Su [automóvil/motocicleta/bicicleta] es eléctrico?
+MOV_4,MOV_4: ¿Qué tan satisfecho(a) está con el medio de transporte que utiliza principalmente?  
+MOV_13_1,MOV_5: ¿Con cuáles de los siguientes elementos se encuentra más insatisfecho en [sistema masivo de transporte de la ciudad]? 
+MOV_13_2,MOV_5: ¿Con cuáles de los siguientes elementos se encuentra más insatisfecho en [sistema masivo de transporte de la ciudad]? 
+MOV_13_3,MOV_5: ¿Con cuáles de los siguientes elementos se encuentra más insatisfecho en [sistema masivo de transporte de la ciudad]? 
+MOV_13_4,MOV_5: Otro
+BOG_4,"BOG_4: En una escala de 1 a 5 donde 1 significa “Muy pesimista” y 5 “Muy optimista”, ¿qué tan optimista se siente frente a la construcción de la Primera Línea de Metro de Bogotá?  "
+BOG_5_1,BOG_5: ¿Seleccione las tres frases que mejor describen cómo la construcción del metro le ha afectado o le beneficiará? 
+BOG_5_2,BOG_5: ¿Seleccione las tres frases que mejor describen cómo la construcción del metro le ha afectado o le beneficiará? 
+BOG_5_3,BOG_5: ¿Seleccione las tres frases que mejor describen cómo la construcción del metro le ha afectado o le beneficiará? 
+BOG_5_4,BOG_5: Otro
+MOV_5,MOV_5: Estado de andenes
+MOV_6,MOV_6: Estado de las vías vehiculares de la ciudad
+MOV_7,MOV_7: Estado de bicicarriles [omitir si la ciudad no tiene bicicarriles]
+ENT_1_1,ENT_1: ¿Usted vive en una vivienda? 
+ENT_1_2,ENT_1: Otra
+ENT_2_1,ENT_2: ¿Por qué no vive en vivienda propia? 
+ENT_2_2,ENT_2: Otra
+SER_1,SER_1: Agua
+SER_2,SER_2: Alcantarillado
+SER_3,SER_3: Energía eléctrica
+SER_4,SER_4: Aseo y recolección de basuras
+SER_5,SER_5: Gas domiciliario
+SER_6,SER_6: Internet
+ENT_4,"ENT_4: Las plazas, parques o zonas verdes de Bogotá"
+AMB_1,AMB_1: Calidad del aire
+AMB_2,"AMB_2: Calidad del agua (ríos, quebradas, humedales, mares, ciénagas, bahías, caños, etc.)"
+AMB_3,AMB_3: Ruido de la ciudad
+DMC_1_1,"DMC_1: Durante el último año, ¿ha participado en algunos de estos espacios de participación, promovidos por el Estado (gobierno local u otras entidades públicas), presencial o virtualmente"
+DMC_1_2,"DMC_1: Durante el último año, ¿ha participado en algunos de estos espacios de participación, promovidos por el Estado (gobierno local u otras entidades públicas), presencial o virtualmente"
+DMC_1_3,"DMC_1: Durante el último año, ¿ha participado en algunos de estos espacios de participación, promovidos por el Estado (gobierno local u otras entidades públicas), presencial o virtualmente"
+DMC_1_5,DMC_1: Otro
+DMC_2_1,"DMC_2: Si SÍ participó en alguno de los espacios promovidos por el Estado, indique la razón principal de su participación ciudadana: "
+DMC_2_2,DMC_2: Otro
+DMC_3_1,"DMC_3: Si NO participó en algún espacio, promovido por el gobierno o la ciudadanía, indique la razón principal:"
+DMC_3_2,DMC_3: Otro
+DMC_4_1,"DMC_4: Durante el último año, ¿ha participado en algunos de los siguientes espacios de participación promovidos por la comunidad u organizaciones ciudadanas, presencial o virtualmente? "
+DMC_4_2,"DMC_4: Durante el último año, ¿ha participado en algunos de los siguientes espacios de participación promovidos por la comunidad u organizaciones ciudadanas, presencial o virtualmente? "
+DMC_4_3,"DMC_4: Durante el último año, ¿ha participado en algunos de los siguientes espacios de participación promovidos por la comunidad u organizaciones ciudadanas, presencial o virtualmente? "
+DMC_4_4,DMC_4: Otro
+DMC_5_1,"DMC_5: Si SÍ participó en alguno de los espacios promovidos por la comunidad, indique cuál fue la razón principal para hacerlo:  "
+DMC_5_2,DMC_5: Otro
+DMC_6_1,"DMC_6: Si NO participó en algún espacio no institucional promovidos por la comunidad y organizaciones ciudadanas, indique la principal razón:  "
+DMC_6_2,DMC_6: Otro
+CON_1,"CON_1: Usando las opciones de esta tarjeta, ¿qué tanto cree que ha cambiado el nivel de corrupción en Bogotá. en el último año? "
+CON_4,CON_4: Alcaldía
+CON_5,CON_5: Concejo local
+CON_6,CON_6: Congreso de la República
+CON_7,CON_7: Gobierno Nacional (presidencia)
+CCC_1,CCC_1: Cumplimiento de las normas de convivencia
+CCC_2,CCC_2: Cuidado y uso de los espacios públicos:
+CCC_3,CCC_3: Respeto por las normas ambientales:
+CCC_4,CCC_4: Cumplimiento por las normas básicas de tránsito:
+CCC_16,CCC_16: Infringir las normas y señales de tránsito:
+CCC_17,CCC_17: Portar armas blancas:
+CCC_18,CCC_18: Dañar el espacio público:
+CCC_19,CCC_19: No pagar impuestos:
+CCC_20,"CCC_20: Arrojar basura, desperdicios o escombros en vía pública:"
+CCC_21,CCC_21: Poner música a alto volumen:
+CCC_22,CCC_22: Incumplir con obligaciones de créditos con bancos:
+GES_1_1,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_1_2,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_1_3,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_1_4,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_1_5,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_1_6,GES_1: En orden de importancia ¿cuáles serían los temas principales a los que debería prestarle más atención la administración de [ciudad/territorio]? 
+GES_2,GES_2: ¿Qué tan satisfecho está usted con la forma como la Alcaldía invierte los recursos públicos de Bogotá?  
+GOB_8,"GOB_8: El gobierno de Bogotá está adelantando acciones que contribuyen a la transparencia de la información (garantía del derecho de acceso a la información pública, entrega de información en lenguaje claro, publica información de contratación pública y presupuesto en datos abiertos, entre otros)."
+GOB_9,"GOB_9: El gobierno de Bogotá genera espacios de interacción y diálogo con la ciudadanía (promueve la participación en la formulación de políticas y permite la petición de cuentas permanente sobre la gestión, entre otros)."
+GOB_10,GOB_10: El gobierno de su ciudad responde efectivamente a las necesidades y solicitudes de la ciudadanía (realiza mejora de trámites y adecúa permanentemente los canales de servicio al ciudadano).
+JUS_1,"JUS_1: Si requirió del sistema de justicia en el último año, ¿qué tan satisfecho está con el sistema de justicia en Colombia? (por ejemplo: Juzgado, Defensoría del Pueblo, Fiscalía, entre otros)  "
+GOB_4,GOB_4: Ahora vamos a hablar específicamente del Alcalde Carlos Fernando Galán  ¿Quisiera saber si la imagen que usted tiene de él es favorable o desfavorable? 
+GOB_5,GOB_5: Alcalde Carlos Fernando Galán 
+GOB_6,GOB_6: Concejo de Bogotá
+GOB_7,GOB_7: Congreso
+GCV_1,"GCV_1: ¿Usted conoce, ha oído hablar, o ha visto algo de Bogotá Cómo Vamos? "
+GCV_2_1,GCV_2: ¿Y cómo se enteró del programa Como Vamos? 
+GCV_2_2,GCV_2: ¿Y cómo se enteró del programa Como Vamos? 
+GCV_2_3,GCV_2: ¿Y cómo se enteró del programa Como Vamos? 
+GCV_2_4,GCV_2: Otro
+GCV_3_1,GCV_3: ¿De qué manera hace uso de los productos del programa Cómo Vamos? 
+GCV_3_2,GCV_3: ¿De qué manera hace uso de los productos del programa Cómo Vamos? 
+GCV_3_3,GCV_3: Otro
+index,Id

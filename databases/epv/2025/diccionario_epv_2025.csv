@@ -1,0 +1,1699 @@
+Variable Name,Question Text / Label,Variable Type,Value Labels,Notas
+Localidad,Localidad,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+Sector,Sector,text,,
+Seccion,Sección,text,,
+Manzana,Manzana,text,,
+Vivien_vacia,Vivienda vacía,select_one,"0: 
+1: 
+2: 
+3: 
+4: 
+5: 
+6: 
+7: 
+8: 
+9: 
+10: 
+11: 
+12:",
+No_Apta,"Persona NO apta (Menor de Edad, No es Residente Habitual, No tiene capacidad responder)",select_one,"0: 
+1: 
+2: 
+3: 
+4: 
+5: 
+6: 
+7: 
+8: 
+9: 
+10: 
+11: 
+12:",
+No_Interesada,Persona NO interesada,select_one,"0: 
+1: 
+2: 
+3: 
+4: 
+5: 
+6: 
+7: 
+8: 
+9: 
+10: 
+11: 
+12:",
+Predio_No ,"Otro (Predio no residencial/inexistente, no habitado)",select_one,"0: 
+1: 
+2: 
+3: 
+4: 
+5: 
+6: 
+7: 
+8: 
+9: 
+10: 
+11: 
+12:",
+Abandono,Abandono,select_one,"0: 
+1: 
+2: 
+3: 
+4: 
+5: 
+6: 
+7: 
+8: 
+9: 
+10: 
+11: 
+12:",
+acepta_enc,**¿Podría usted dedicarme unos minutos para responder algunas preguntas?**,select_one,"1: Si
+2: No",
+Nom_En,Nombres,text,,
+Telefono_En,Teléfono de contacto,text,,
+Direc_En,Dirección,text,,
+Ema_En,Email,text,,
+Barr_En,Barrio,text,,
+A1,A1. ¿Usted se identifica como?,select_one,"1: Hombre
+2: Mujer
+3: Otro",
+A2,A2. Edad exacta,integer,,
+A3,A3. ¿Cuál es el máximo nivel educativo alcanzado?,select_one,"1: Ninguno
+2: Preescolar
+3: Primaria (1 a 5)
+4: Secundaria (1 a 9)
+5: Bachillerato académico o técnico
+6: Normalista
+7: Técnico profesional o Tecnológica
+8: Universitario (profesional)
+9: Especialización
+10: Maestría
+11: Doctorado
+12: Otro
+99: NS/NR",
+A4,"A4. De acuerdo con la factura de energía, ¿cuál es el **estrato socioeconómico** de esta vivienda?",select_one,"1: Estrato 1
+2: Estrato 2
+3: Estrato 3
+4: Estrato 4
+5: Estrato 5
+6: Estrato 6",
+A5,A5. Su lugar de vivienda es,select_one,"1: Propia, de su propiedad o algun familiar, EN PROCESO DE PAGO (Prestamo, Leasing, etc.)
+2: Propia, de su propiedad o algun familiar PAGADA
+3: Arrendada o Alquilada (Arriendo mensual o contrato formal)
+4: Otro tipo de tenencia
+5: Paga diario (alquiler por días)
+6: Inquilinato
+96: Otro, ¿Cuál?",
+A5_96,¿Cuál?,text,,
+A6,A6. ¿En qué actividad ocupa la mayor parte del tiempo?,select_one,"1: Trabajando (empleado, independiente, cuenta propia, emprendedor, etc)
+2: Desempleado
+3: Estudiando
+4: Actividades de ocio y/o recreación
+5: Oficios del hogar no remunerados
+6: Buscando trabajo
+7: Incapacitado Permanente para Trabajar
+96: Otro
+99: No sabe
+991: No responde",
+A6_96,¿Cuál?,text,,
+A7,A7. ¿En qué localidad pasa usted la mayor parte del tiempo?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+AX,"AX. En una escala de 1 a 5, donde 1 es Muy débiles y 5 es muy fuertes, ¿Qué tan fuerte considera que son sus habilidades para el uso de herramientas digitales?",select_one,"1: Muy Débiles
+2: 
+3: 
+4: 
+5: Muy Fuertes",
+P102,P102. El barrio en el que usted habita es…,select_one,"1: Seguro
+2: Inseguro",P102. La vereda en el que usted habita es…
+P106,P106. Con respecto a la ciudad de Bogotá en comparación con el año anterior ¿Usted cree que la **inseguridad** en lo corrido de este año 2025 …,select_one,"1: Ha disminuido
+2: Sigue igual
+3: Ha aumentado","P106. Con respecto a la zona urbana de Bogotá en comparación con el año anterior ¿Usted cree que la inseguridad en lo corrido de este año 2025 … 
+4: No tengo informacion"
+P106A,"P106.A Con respecto a su vereda, centro poblado, o en relación con la zona donde habita, en comparación con el año anterior ¿Usted cree que la **inseguridad** en lo corrido de este año 2025 … ",select_one,"1: Ha disminuido
+2: Sigue igual
+3: Ha aumentado",SOLO SUMAPAZ
+P109,"P109. Respecto a la ciudad de Bogotá, ¿Cuál es el sitio del espacio público que usted considera **más inseguro**?",select_one,"1: Calles
+2: Paraderos
+3: Parques
+4: Potreros
+5: Puentes peatonales
+6: Puentes vehiculares
+7: Semáforos
+14: Ciclo vías
+15: Ciclo rutas","P109.  Respecto a la zona urbana de Bogotá, ¿Cuál es el sitio del espacio público que usted considera más inseguro? "
+P109A,"P109.A Respecto a su vereda, centro poblado, o en relación con la zona donde habita, ¿cuál es el sitio del espacio público que usted considera más inseguro? ",text,,SOLO SUMAPAZ
+P110_1,1. Calles,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_2,2. Paraderos,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_3,3. Parques/Escenarios deportivos,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_4,4. Potreros,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_5,5. Puentes peatonales,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_6,6. Puentes vehiculares,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_7,7. Semáforos,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_14,14. Ciclovías de los domingos y festivos,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_15,15. Ciclo rutas (carriles exclusivos para bicicleta),select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_16,16. Centros comerciales,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_17,17. Calles con actividad económica y comercial activa/ restaurantes,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_18,18. Calles predominantemente residenciales,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_19,19. Zonas industriales,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_20,20. Entornos de colegios o jardines,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_21,21. Entornos de universidades e instituciones de educación superior,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P110_22,22. Rios o canales en la ciudad,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P111,"P111. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. **¿Usted considera que el Sistema de Transmilenio es…? **",select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro",
+P112,"P112. En cuanto a los siguientes aspectos, ¿Cuáles son las tres principales razones por las que considera que el sistema de Transmilenio es inseguro o muy inseguro?",select_multiple (agrupador),,
+  - P112_1,"1. Estaciones, portales, paraderos o buses muy llenos",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_2,2. Presencia de habitantes de calle,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_3,"3. Presencia de vendedores ambulantes, cantantes, personas pidiendo dinero, etc.",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_4,4. Actividades ilegales alrededor de las estaciones,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_5,5. Espacios abandonados o deteriorados cerca de las estaciones,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_6,6. Colados,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_7,"7. Peleas, riñas o intolerancias al interior de la estación y los buses",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_8,"8. Protestas, bloqueos, vandalismo",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_9,9. Falta de presencia policial o de personal de seguridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_10,"10. Estaciones deterioradas (dañadas, vandalizadas, con poca iluminación o sin puertas)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_11,"11. Hurtos (atraco, cosquilleo, raponazo)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_12,"12. Acoso sexual, manoseos, piropos, miradas o actos obscenos",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_13,"13. Puentes peatonales de acceso a estaciones o portales en mal estado, poco iluminados y sin personal de vigilancia",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_14,14. Ausencia de cámaras,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P112_15,15. Falta de iluminación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+S_P116,P116. ¿Durante el 2025 con qué frecuencia uso los servicios del sistema de Transmilenio cuando estuvo en la zona urbana de Bogotá? ,select_one,"1: Nunca lo uso
+2: Alguna vez en el último semestre
+3: De vez en cuando en el mes
+4: Algunos días de la semana
+5: Todos los días",SOLO SUMAPAZ
+P116_1,1. Buses troncales (van por carriles exclusivos de Transmilenio).,select_one,"1: Nunca lo uso
+2: Alguna vez en el último semestre
+3: De vez en cuando en el mes
+4: Algunos días de la semana
+5: Todos los días",NO REALIZADO EN SUMAPAZ
+P116_2,"2. Buses del SITP (Urbano, Alimentador, Complementario y Especiales. No van por el carril exclusivo)",select_one,"1: Nunca lo uso
+2: Alguna vez en el último semestre
+3: De vez en cuando en el mes
+4: Algunos días de la semana
+5: Todos los días",NO REALIZADO EN SUMAPAZ
+P116_3,"3. Servicio DUAL, Buses que transitan calles y también carriles exclusivos",select_one,"1: Nunca lo uso
+2: Alguna vez en el último semestre
+3: De vez en cuando en el mes
+4: Algunos días de la semana
+5: Todos los días",NO REALIZADO EN SUMAPAZ
+P116_4,4. Transmicable,select_one,"1: Nunca lo uso
+2: Alguna vez en el último semestre
+3: De vez en cuando en el mes
+4: Algunos días de la semana
+5: Todos los días",NO REALIZADO EN SUMAPAZ
+P116_Estaciones_que_mas,116.1 Mencione las estaciones que más frecuenta:,text,,
+P113_1,1. Estaciones y portales de Transmilenio,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_2,2. Buses troncales (van por carriles exclusivos de Transmilenio).,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_3,"3. Buses del SITP (Urbano, Alimentador, Complementario y Especiales. No van por el carril exclusivo)",select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_4,4. Paraderos del SITP en la calle,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_5,"5. Servicio DUAL, Buses que transitan calles y también carriles exclusivos",select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_6,"6. Túneles peatonales en portales o estaciones del sistema Transmilenio (Ricaurte, Jiménez, Aguas)",select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_7,7. Transmicable,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_8,8. Puentes peatonales para acceder a estaciones,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: No tengo suficiente conocimiento para opinar",NO REALIZADO EN SUMAPAZ
+P113_9,9. Otro aspecto que desee calificar,select_one,"1: Muy Inseguro
+2: 
+3: 
+4: 
+5: Muy Seguro
+99: Ninguno",NO REALIZADO EN SUMAPAZ
+P113_9_89,¿Cuál?,text,,
+P114,"P114. **Frente al acoso sexual en el Sistema Transmilenio (buses, paraderos, portales, estaciones)**, En la escala de 1 a 5, donde 1 es nada frecuente y 5 muy frecuente, **qué tan frecuente considera que esto pasa:**",select_one,"1: Nada Frecuente
+2: 
+3: 
+4: 
+5: Muy Frecuente",NO REALIZADO EN SUMAPAZ
+P114_1,"P114.1. **Frente al acoso sexual en el Sistema Transmilenio (buses, paraderos, portales, estaciones)**, En la escala de 1 a 5, donde 1 es nada preocupante y 5 muy preocupante, **qué tanto le preocupa este fenómeno:**",select_one,"1: Nada Preocupante
+2: 
+3: 
+4: 
+5: Muy Preocupante",NO REALIZADO EN SUMAPAZ
+P114_2,P114.2.¿Usted ha sido **víctima de acoso sexual** en el Sistema Transmilenio?,select_one,"1: Si
+2: No",
+P115,"P115. En una escala de 1 a 5 donde 1 es Muy insuficiente y 5 es Muy suficiente, **qué tan suficiente considera la presencia de personal que garantiza seguridad (incluyendo policía, personal de Transmilenio u otro personal de la alcaldía) en el sistema:**",select_one,"1: Muy Insuficiente
+2: 
+3: 
+4: 
+5: Muy Suficiente",NO REALIZADO EN SUMAPAZ
+P117,"P117. De las siguientes modalidades delictivas, **¿Cuáles son las tres que más le preocupan? **",select_multiple (agrupador),,
+  - P117_1,"1. Hurto a personas (Atraco, cosquilleo, raponazo, fraude, engaño, estafa, paseo millonario, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_2,2. Hurto a residencias,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_3,3. Homicidio,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_4,4. Lesiones personales,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_5,5. Hurto de vehículos (o alguna de sus partes),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_7,7. Venta de drogas,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_8,8. Violencia intrafamiliar,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_12,12. Secuestro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_17,17. Violencia sexual,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_18,18. Delitos electrónicos (Ciber crimen),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_19,19. Extorsión,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_20,20. Hurto a establecimientos comerciales,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_21,"21, Vandalismo",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_22,22. Terrorismo,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_23,23. Trata de personas,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_24,"24. Violencias contra la mujer (física, psicológica o económica)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_25,25. Desaparición forzada,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_26,26. Desplazamiento forzado intraurbano,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_27,27. Amenazas,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_28,28. Feminicidio (asesinato a mujeres por ser mujer),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_29,29. Bloqueos (Obstrucción a vías públicas que afecten el orden público),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P117_30,30. Abigeato (Robo de ganado),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P121,"P121. **En el 2025 ¿Usted fue testigo de un delito sin ser víctima?** (verlo de manera presencial, sin incluir videos o contenidos de delitos en televisión o redes sociales)",select_one,"1: Si
+2: No",
+P121_1,P121.1 ¿Cuantas veces fue testigo sin ser víctima en lo que va corrido del 2025?,integer,,
+P128,P128. Con relación a la seguridad en Bogotá **¿Cuáles diría usted que son las tres principales fuentes de información que le permite formarse una opinión sobre los temas de seguridad en la ciudad?**,select_multiple (agrupador),,"P128. Con relación a la seguridad de Bogotá, tanto en la zona rural como en la urbana ¿Cuáles diría usted que son las tres principales fuentes de información que le permite formarse una opinión sobre los temas de seguridad?"
+  - P128_1,Experiencia personal,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_2,Experiencias familiares,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_3,Comentarios de la gente (voz a voz),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_4,"Redes sociales (Facebook, grupos de WhatsApp, TikTok, Instagram, Telegram)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_5,Noticieros de Televisión,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_6,Revistas (impresas o digitales),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_7,Radio,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_8,Periódicos (impresos o digitales),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P128_9,"Páginas oficiales en internet (Alcaldía, Fiscalía, Policía, Medicina Legal)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P128_1,"P128.1. ¿Con qué frecuencia usted ve contenido violento (como atracos, agresiones, peleas, amenazas, asesinatos) relacionado con Bogotá en redes sociales?",select_one,"1: Nunca
+2: Rara vez
+3: A Veces
+4: Frecuentemente
+5: Muy Frecuentemente","P128.1. ¿Con qué frecuencia usted ve contenido violento (como atracos, agresiones, peleas, amenazas, asesinatos) relacionado con Bogotá (zona urbana y zona rural) en redes sociales?"
+P203,"P203. En el 2025, ¿Usted fue víctima de algún delito?",select_one,"1: Si
+2: No",
+P203_1,P203.1. ¿Cuantas veces fue víctima en lo que va corrido del 2025?,integer,,
+P204_R1,"**En el 2025, ¿Fue víctima de:** 1. Hurto a personas (Atraco, cosquilleo, raponazo, paseo millonario, etc)?",select_one,"1: Si
+2: No",
+P214_R1,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R1,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R1_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R1_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R1_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_2R1,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R1,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R1_96,¿Cuál?,text,,
+P204_3R1,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_1_1_1,1. Fleteo,select_one,"1: Sí
+2: No",
+P204_1_1_2,2. Paseo millonario,select_one,"1: Sí
+2: No",
+P204_1_1_3,3. Raponazo,select_one,"1: Sí
+2: No",
+P204_1_1_4,4. Engaño-Estafa,select_one,"1: Sí
+2: No",
+P204_1_1_5,5. No sabe,select_one,"1: Sí
+2: No",
+P204_1_1_6,6. Sin darse cuenta,select_one,"1: Sí
+2: No",
+P204_1_1_7,7. Atraco,select_one,"1: Sí
+2: No",
+P204_1_1_8,8. Cosquilleo,select_one,"1: Sí
+2: No",
+P204_1_1_9,9. Otro,select_one,"1: Sí
+2: No",
+P204_1_1_9_96,¿Cuál?,text,,
+P208_1,1. Billetera,select_one,"1: Sí
+2: No",
+P208_2,2. Celular,select_one,"1: Sí
+2: No",
+P208_3,3. Dinero,select_one,"1: Sí
+2: No",
+P208_4,4. Documentos,select_one,"1: Sí
+2: No",
+P208_5,5. Tablet-Computador,select_one,"1: Sí
+2: No",
+P208_6,Otro,select_one,"1: Sí
+2: No",
+P207,P207. ¿Qué elemento (s) utilizó el agresor?,select_one,"1: Arma blanca (cuchillo, navaja)
+2: Arma de fuego
+3: Elementos contundentes (palos, piedras, sogas)
+4: Fuerza
+99: No sabe
+98: Ninguna
+96: Otra",
+P204_R2,"**En el 2025, ¿Fue víctima de:** 2. Hurto a residencias?",select_one,"1: Si
+2: No",
+P214_R2,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R2,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R3,"**En el 2025, ¿Fue víctima de:** 3. Lesiones personales?",select_one,"1: Si
+2: No",
+P214_R3,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_2R3,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R3,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R3_96,¿Cuál?,text,,
+P204_3R3,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R4,"**En el 2025, ¿Fue víctima de:** 4. Hurto de vehículos (o alguna de sus partes)?",select_one,"1: Si
+2: No",
+P214_R4,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R4,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R6,"**En el 2025, ¿Fue víctima de:** 6. Violencia intrafamiliar?",select_one,"1: Si
+2: No",
+P214_R6,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R6,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R13,"**En el 2025, ¿Fue víctima de:** 13. Vandalismo (en su contra, no en contra del transporte público)?",select_one,"1: Si
+2: No",
+P214_R13,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_2R13,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R13,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R13_96,¿Cuál?,text,,
+P204_3R13,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R19,"**En el 2025, ¿Fue víctima de: ** 19. Violencia sexual?",select_one,"1: Si
+2: No",
+P214_R19,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R19,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R19_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R19_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R19_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_2R19,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R19,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R19_96,¿Cuál?,text,,
+P204_3R19,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R8,"**En el 2025, ¿Fue víctima de: ** 8. Robo de bicicleta?",select_one,"1: Si
+2: No",
+P214_R8,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R8,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R20,"**En el 2025, ¿Fue víctima de: ** 20. Delitos Cibernéticos (por mensaje de texto, por correo, robo de identidad por internet,suplantación)?",select_one,"1: Si
+2: No",
+P214_R20,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_20_1_1,"1. Recepción de mensajes de texto (SMS), simulando ser parte de una entidad para hurtar información privada.",select_one,"1: Sí
+2: No",
+P204_20_1_2,2. Recepción de llamada telefónica para estafar y/o obtener datos personales o bancarios.,select_one,"1: Sí
+2: No",
+P204_20_1_3,3. Recepción de correos electrónicos para robar información confidencial,select_one,"1: Sí
+2: No",
+P204_20_1_4,"4. Recepción de softwares maliciosos que llega a través de links en redes sociales, SMS, y correos electrónicos para espiar información confidencial",select_one,"1: Sí
+2: No",
+P204_20_1_5,5. Secuestro de datos,select_one,"1: Sí
+2: No",
+P204_R21,"**En el 2025, ¿Fue víctima de: ** 21. Secuestro**",select_one,"1: Si
+2: No",
+P214_R21,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R21,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R22,"**En el 2025, ¿Fue víctima de: ** 22. Extorsión?",select_one,"1: Si
+2: No",
+P214_R22,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R22,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R22_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R22_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R22_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_2R22,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R22,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R22_96,¿Cuál?,text,,
+P204_3R22,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_22_1_1,1. Directo (una persona se acercó y lo(a) extorsionó),select_one,"1: Sí
+2: No",
+P204_22_1_2,2. Telefónico,select_one,"1: Sí
+2: No",
+P204_22_1_3,3. Por redes sociales,select_one,"1: Sí
+2: No",
+P204_22_1_4,4. Por cartas,select_one,"1: Sí
+2: No",
+P204_22_1_5,Otra,select_one,"1: Sí
+2: No",
+P204_22_1_5_96,¿Cuál?,text,,
+P204_22_2,"P204.22.2. Con respecto a la extorsión, usted:",select_one,"2: Accedió a la extorsión y pagó
+3: No hizo nada y continuaron intimidándolo(a)
+4: No hizo nada y no volvieron a comunicarse",
+P204_22_3,P204.22.3. ¿La extorsión de la que fue víctima sucedió en un negocio o empresa de su propiedad o con el cual tiene alguna relación laboral?,select_one,"1: Sí, me extorsionaron en el negocio en el que trabajo y/o es de mi propiedad.
+2: No, la extorsión no tenía que ver con un negocio, o empresa.",
+P204_R23,"**En el 2025, ¿Fue víctima de: ** 23. Hurto a establecimientos comerciales?",select_one,"1: Si
+2: No",
+P214_R23,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R23,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R23_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R23_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R23_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_3R23,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R24,"**En el 2025, ¿Fue víctima de: ** 24.Terrorismo?",select_one,"1: Si
+2: No",
+P214_R24,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R24,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R25,"**En el 2025, ¿Fue víctima de: ** 25. Trata de personas?",select_one,"1: Si
+2: No",
+P214_R25,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R25,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R26,"**En el 2025, ¿Fue víctima de: ** 26. Violencia contra la mujer (física, psicológica o económica)?",select_one,"1: Si
+2: No",
+P214_R26,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R26,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R26_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R26_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R26_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_2R26,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R26,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R26_96,¿Cuál?,text,,
+P204_R27,"**En el 2025, ¿Fue víctima de: ** 27. Desaparición forzada?",select_one,"1: Si
+2: No",
+P214_R27,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R27,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R28,"**En el 2025, ¿Fue víctima de: ** 28. Desplazamiento forzado intraurbano?",select_one,"1: Si
+2: No",
+P214_R28,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R28,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R29,"**En el 2025, ¿Fue víctima de: ** 29. Amenazas?",select_one,"1: Si
+2: No",
+P214_R29,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_1R29,"P204.1. Este delito del que fue víctima se realizó de manera virtual o telefónica (por redes sociales, celular o teléfono) o presencial",select_multiple (agrupador),,
+  - P204_1R29_1,"Virtual (redes sociales, páginas web, etc)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R29_2,Telefónica (por medio de llamada a celular o teléfono),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P204_1R29_3,Presencial,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P204_2R29,"P204.2. Este delito del que fue víctima, ¿fue en el transporte público?",select_one,"1: Si
+2: No",
+P204_2_1R29,"P204.2.1 Este delito del que fue víctima en el transporte público, ¿fue dentro del sistema de Transmilenio o en otro (taxi, bus intermunicipal)?",select_one,"1: Sistema de Transmilenio (estación, troncal, portal, alimentador, SITP o Transmicable)
+2: Taxi
+3: Aplicaciones de transporte (Uber, Didi, Yango) (carro o moto)
+4: Bus intermunicipal
+5: Bicitaxis u otros medios informales
+96: Otro",
+P204_2_1R29_96,¿Cuál?,text,,
+P204_3R29,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P204_R30,"**En el 2025, ¿Fue víctima de: ** 30. Robo de patineta?",select_one,"1: Si
+2: No",
+P214_R30,P214. Ante esta situación usted ¿Denunció el hecho delictivo?,select_one,"1: Si
+2: No",
+P204_3R30,P204.3. ¿En qué localidad sucedió el delito?,select_one,"1: 1. Usaquén
+2: 2. Chapinero
+3: 3. Santa Fe
+4: 4. San Cristóbal
+5: 5. Usme
+6: 6. Tunjuelito
+7: 7. Bosa
+8: 8. Kennedy
+9: 9. Fontibón
+10: 10. Engativá
+11: 11. Suba
+12: 12. Barrios Unidos
+13: 13. Teusaquillo
+14: 14. Los Mártires
+15: 15. Antonio Nariño
+16: 16. Puente Aranda
+17: 17. La Candelaria
+18: 18. Rafael Uribe Uribe
+19: 19. Ciudad Bolívar
+20: 20. Sumapaz",
+P215,"P215. En una escala de 1 a 5, donde 1 es muy difícil y 5 muy fácil, ¿qué tan fácil fue el proceso de denuncia?",select_one,"1: Muy difícil
+2: 
+3: 
+4: 
+5: Muy fácil",
+P215_1,P215.1. ¿Ante cuál o cuáles entidades o medios puso la denuncia?,select_multiple (agrupador),,
+  - P215_1_1,Policía (estación o CAI),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_2,Fiscalía,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_3,Casa de Justicia,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_4,Comisaría de Familia,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_6,En la página web “A denunciar”,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_7,Línea 123,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_8,AIDE (Asistencia integral a la Denuncia),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_9,"A través de sus redes sociales (Instagram, X, Facebook, Tiktok)",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_1_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P215_1_96,¿Cuál?,text,,
+P215_2,P215.2.¿Por qué no denunció?,select_multiple (agrupador),,
+  - P215_2_1,"Porque considero que, tras denunciar, las autoridades no hacen nada.",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_2,Porque es difícil denunciar,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_3,No sé cómo se denuncia,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_4,Porque no confío en las autoridades para denunciar,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_5,"Como tengo que dar mi nombre, me da miedo la retaliación si denuncio",binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_6,No tengo tiempo,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_7,No considero que sea importante,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_8,Me siento revictimizado si denuncio,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_2_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P215_2_96,¿Cuál?,text,,
+P215_3,P215.3. ¿Por qué sí denunció?,select_multiple (agrupador),,
+  - P215_3_1,Por que considero que es responsable hacerlo,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_2,Requiero la denuncia para un trámite (seguros - reposición),binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_3,Tengo expectativas de recuperar lo hurtado,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_4,Porque confío en las autoridades para denunciar,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_6,Tuve orientación institucional para denunciar,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_7,Considero que es un proceso fácil,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P215_3_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P215_3_96,¿Cuál?,text,,
+P230,"P230. En el **2025**, ¿algún miembro de su hogar (excluyéndose a usted mismo) fue víctima de algún delito?",select_one,"1: Sí
+2: No
+99: No sabe",
+P233,"P233. En el **2025**, ¿Usted afrontó alguna situación que afectó su convivencia? (Como riñas, reuniones ruidosas de noche, arrojar basura a un sitio público, entre otros)",select_one,"1: Sí
+2: No",
+P234_1,1. Arrojar basuras en sitio público,select_one,"1: Sí
+2: No",
+P235_1,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_1_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_1_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_1_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_1_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_1_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_1_96,¿Cuál?,text,,
+P234_2,2. Reuniones ruidosas,select_one,"1: Sí
+2: No",
+P235_2,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_2_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_2_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_2_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_2_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_2_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_2_96,¿Cuál?,text,,
+P234_3,4. Problemas relacionados con los vecinos,select_one,"1: Sí
+2: No",
+P235_3,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_3_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_3_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_3_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_3_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_3_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_3_96,¿Cuál?,text,,
+P234_4,5. Violencia intrafamiliar,select_one,"1: Sí
+2: No",
+P235_4,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_4_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_4_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_4_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_4_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_4_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_4_96,¿Cuál?,text,,
+P234_6,6. Incumplimiento al pago de arriendo,select_one,"1: Sí
+2: No",
+P235_6,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_6_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_6_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_6_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_6_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_6_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_6_96,¿Cuál?,text,,
+P234_11,11. Consumo de drogas en el espacio público,select_one,"1: Sí
+2: No",
+P235_11,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_11_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_11_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_11_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_11_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_11_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_11_96,¿Cuál?,text,,
+P234_14,14. Riñas o peleas,select_one,"1: Sí
+2: No",
+P235_14,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_14_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_14_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_14_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_14_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_14_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_14_96,¿Cuál?,text,,
+P234_17,17. Consumo de licor en el espacio público,select_one,"1: Sí
+2: No",
+P235_17,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_17_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_17_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_17_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_17_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_17_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_17_96,¿Cuál?,text,,
+P234_18,18. Irrespeto por la autoridad,select_one,"1: Sí
+2: No",
+P235_18,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_18_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_18_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_18_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_18_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_18_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_18_96,¿Cuál?,text,,
+P234_19,19. Abuso de la autoridad,select_one,"1: Sí
+2: No",
+P235_19,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_19_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_19_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_19_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_19_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_19_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_19_96,¿Cuál?,text,,
+P234_20,20. No recoger heces de las mascotas,select_one,"1: Sí
+2: No",
+P235_20,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_20_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_20_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_20_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_20_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_20_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_20_96,¿Cuál?,text,,
+P234_21,21. Necesidades fisiológicas en el espacio público,select_one,"1: Sí
+2: No",
+P235_21,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_21_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_21_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_21_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_21_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_21_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_21_96,¿Cuál?,text,,
+P234_22,22. Agresiones verbales,select_one,"1: Sí
+2: No",
+P235_22,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_22_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_22_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_22_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_22_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_22_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_22_96,¿Cuál?,text,,
+P234_23,23. Infracciones urbanísticas,select_one,"1: Sí
+2: No",
+P235_23,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_23_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_23_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_23_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_23_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_23_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_23_96,¿Cuál?,text,,
+P234_24,24. Discriminación a causa de pertenencia étnica,select_one,"1: Sí
+2: No",
+P235_24,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_24_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_24_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_24_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_24_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_24_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_24_96,¿Cuál?,text,,
+P234_25,25. Discriminación a causa de orientación sexual,select_one,"1: Sí
+2: No",
+P235_25,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_25_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_25_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_25_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_25_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_25_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_25_96,¿Cuál?,text,,
+P234_26,26. Discriminación a causa de apariencia física,select_one,"1: Sí
+2: No",
+P235_26,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_26_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_26_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_26_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_26_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_26_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_26_96,¿Cuál?,text,,
+P234_27,27. Discriminación a causa de credo religioso,select_one,"1: Sí
+2: No",
+P235_27,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_27_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_27_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_27_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_27_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_27_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_27_96,¿Cuál?,text,,
+P234_28,"28. Piropos, silbidos, comentarios sexuales, miradas obscenas",select_one,"1: Sí
+2: No",
+P235_28,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_28_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_28_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_28_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_28_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_28_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_28_96,¿Cuál?,text,,
+P234_29,"29. Manoseos, pellizcos, palmadas",select_one,"1: Sí
+2: No",
+P235_29,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_29_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_29_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_29_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_29_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_29_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_29_96,¿Cuál?,text,,
+P234_30,30. Invasión del espacio público (Ocupación indebida del espacio público),select_one,"1: Sí
+2: No",
+P235_30,"P235. En general, cuando usted tiene este problema, ¿qué hace?",select_multiple (agrupador),,
+  - P235_30_1,Intenta acudir o acude a una autoridad,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_30_2,Recurre a algún miembro de la comunidad si está presente para que solucione,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_30_3,Usted interviene para solucionar la situación,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_30_4,No hace nada.,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+  - P235_30_96,Otro,binary (0/1),"0: No seleccionado
+1: Seleccionado",
+P235_30_96,¿Cuál?,text,,
+P102_1,"P102.1. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. El barrio en el que usted habita es …",select_one,"1: Muy inseguro
+2: 
+3: 
+4: 
+5: Muy seguro","P102.1. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. La vereda en el que usted habita es …
+(INDUCIDA, ÚNICA RESPUESTA)"
+P103_1,"P103.1. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. Usted considera que Bogotá es …",select_one,"1: Muy inseguro
+2: 
+3: 
+4: 
+5: Muy seguro","P103.1. En una escala de 1 a 5, donde 1 es muy inseguro y 5 es muy seguro. Usted considera que la zona urbana de Bogotá es …"
+P449_A,Alcaldía Local,select_one,"1: Muy Mala
+2: 
+3: 
+4: 
+5: Muy Buena
+99: No tengo suficiente relación para formar una opinión.",
+P449_B,Entidades o institutos del distrito,select_one,"1: Muy Mala
+2: 
+3: 
+4: 
+5: Muy Buena
+99: No tengo suficiente relación para formar una opinión.",
+P449_1,P449.1: Indique 1 o 2 entidades con la que tenga más relacionamiento y por las cuales está dando la anterior calificación:,text,,
+P305,"P305. En este año 2025, ¿Usted ha llamado al número de atención de emergencia 123?",select_one,"1: Si
+2: No",
+P305_2,"P305.2. ¿Su llamada al 123, estuvo relacionada con un delito o un problema de convivencia en su barrio o comunidad?",select_one,"1: Con un delito
+2: Con situaciones de convivencia
+3: Con una emergencia médica.
+4: Con una emergencia relacionada con desastres naturales o situaciones accidentales tipo incendios, derrumbes, inundaciones, entre otras.
+5: Ninguno
+96: Otro",
+P305_2_96,¿Cuál?,text,,
+P308,"P308. En una escala 1 a 5, donde 1 es muy mala y 5 es muy buena, ¿Cómo califica la última atención que le brindaron en la llamada?",select_one,"1: Muy Mala
+2: 
+3: 
+4: 
+5: Muy Buena",
+P450_1,1. Los jueces liberan a personas que deberían estar recluidas en una cárcel o centro penitenciario.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_2,2. Las penas que imponen los jueces son muy cortas.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_3,3. Las penas que imponen los jueces son muy largas.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_4,4. En muchos casos la justicia no llega a condenar a las personas culpables.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_5,5. Los tiempos en que la justicia llega a decisiones finales son largos.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_6,6. Quienes pagan penas dentro de cárceles o centros penitenciarios pueden resocializarse.,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_7,7. El sistema penal tradicional logra reparar el daño a las víctimas,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_8,8. El castigo es necesario para mantener el orden social,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P450_9,9. El sistema de justicia no funciona sin castigos ejemplarizantes al infractor,select_one,"1: Completamente en desacuerdo
+2: 
+3: 
+4: 
+5: Totalmente De acuerdo
+99: NS/NR",
+P451_1,1. Frentes Locales de Seguridad,select_one,"1: Si
+2: No",
+P451_2,2. Juntas Zonales de Seguridad,select_one,"1: Si
+2: No",
+P451_3,3. Sesiones de la Junta Administradora local donde traten temas de seguridad,select_one,"1: Si
+2: No",
+P451_4,4. Reuniones con vecinos con participación de funcionarios de alcaldía local o distrital,select_one,"1: Si
+2: No",
+P451_5,5. Grupos de WhatsApp de vecinos,select_one,"1: Si
+2: No",
+P451_6,6. Otro,select_one,"1: Si
+2: No",
+P451_6_86,¿Cuál?,text,,
+P452_1,1. Cuando es la única manera de alcanzar un objetivo,select_one,"1: Si
+2: No",
+P452_2,2. Cuando es la única forma de ayudarle a un familiar o amigo,select_one,"1: Si
+2: No",
+P452_3,3. Cuando se lucha contra una ley o régimen injusto,select_one,"1: Si
+2: No",
+P452_4,4. Por provecho económico,select_one,"1: Si
+2: No",
+P452_5,5. Cuando la creencia religiosa lo permite o exige,select_one,"1: Si
+2: No",
+P452_6,6. Para responder ante una ofensa,select_one,"1: Si
+2: No",
+P452_7,7. Cuando se tiene certeza de que no habrá un castigo,select_one,"1: Si
+2: No",
+P452_8,8. Cuando otras personas lo hacen y les ha ido bien.,select_one,"1: Si
+2: No",
+P452_9,9. Cuando es lo acostumbrado,select_one,"1: Si
+2: No",
+P452_10,10. Para defender las propiedades o bienes propios,select_one,"1: Si
+2: No",
+P452_11,11. Para pagar un favor.,select_one,"1: Si
+2: No",
+P452_12,12. Otro,select_one,"1: Si
+2: No",
+P452_13,13. En ninguna circunstancia justifico el uso de la violencia,select_one,"1: Si
+2: No",
+P453,"P453. Ha escuchado o sabe si en su barrio hay grupos, bandas o combos que ejercen actividades ilegales.",select_one,"1: Si
+2: No",NO REALIZADO EN SUMAPAZ
+P454_1,1. La venta de productos en el espacio público,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_2,2. La venta de bebidas alcohólicas,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_3,"3. La venta de productos en centros comerciales, locales y establecimientos",select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_4,"4. La operación de mototaxis, bicitaxis como medios de transporte local",select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_5,5. La venta/ consumo de drogas,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_7,7. El funcionamiento de la policía,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_8,8. La actividad de autoridades diferentes a la policía,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_9,9. La prostitución,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_10,10. La realización de eventos culturales o comunitarios del barrio,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_11,11. Quién puede entrar o transitar por algunas partes del barrio,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_12,12. La extorsión a comerciantes,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_13,13. Actividades de contrabando,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_14,14. Construcción de edificaciones o vías,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_15,"15. Elecciones de autoridades como alcaldes, concejo, presidencia, etc.",select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P454_16,16. La solución de conflictos entre habitantes,select_one,"1: Sí
+2: No
+3: No sé
+4: No quiero responder",NO REALIZADO EN SUMAPAZ
+P401_1,"P401.1. En una escala de 1 a 5 donde 1 es pésimo y 5 es excelente, ¿Cómo califica el servicio prestado por la Policía?",select_one,"1: Pésimo
+2: 
+3: 
+4: 
+5: Excelente","P401.1. En una escala de 1 a 5 donde 1 es pésimo y 5 es excelente, de manera general ¿Cómo califica la gestión del corregidor? "
+P405,P405. ¿Usted sabe a cuál cuadrante de Bogotá pertenece su hogar?,select_one,"1: Si sabe
+2: No sabe",P405. ¿Usted sabe a cuál corregimiento pertenece su hogar? 
+P407_1,1. Ha visto al policía del cuadrante,select_one,"1: Si
+2: No",1. Ha visto al corregidor 
+P407_2,2. Ha interactuado con el policía de su cuadrante,select_one,"1: Si
+2: No",2. Ha interactuado con el corregidor 
+P407_3,3. Usted conoce el número de celular de la Policía del cuadrante,select_one,"1: Si
+2: No",3. Usted conoce el número de celular del corregidor
+P407_1_P,P407.1. ¿Con qué frecuencia ve usted al policía del cuadrante?,select_one,"1: Todos los días
+2: Algunos días de la semana
+3: De vez en cuando en el mes
+4: Alguna vez en el último semestre
+5: Nunca",P407.1. ¿Con qué frecuencia ve usted al corregidor? 
+P412_1,1. Saludo amable,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P412_2,2. Contacto visual,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P412_3,3. Comunicación no verbal,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P412_4,4. Amabilidad en el trato,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P412_5,5. Entendimiento de la necesidad,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P412_6,6. Disposición para ayudarlo,select_one,"1: Muy mala
+2: 
+3: 
+4: 
+5: Muy buena",
+P417,"P417. En el **2025**, ¿Usted acudió a la Policía?",select_one,"1: Si
+2: No","P417. En el 2025, ¿Usted solicitó la intervención o apoyo del corregidor?"
+P421,"P421. En una escala de 1 a 5, donde 1 es pésimo y 5 es excelente, ¿Cómo se sintió con la atención prestada?",select_one,"1: Pésimo
+2: 
+3: 
+4: 
+5: Excelente",
+P444,P444. ¿Usted conoce el Código Nacional de Policía y Convivencia?,select_one,"1: Si
+2: No",
+P444_1,"P444.1. En una escala de 1 a 5, donde 1 es ""nada respetado"" y 5 es ""totalmente respetado"", ¿en qué medida considera usted que la gente en general respeta el Código Nacional de Policía y Convivencia?",select_one,"1: Nada
+2: 
+3: 
+4: 
+5: Totalmente",
+P444_2,"P444.2. En una escala de 1 a 5 donde 1 Muy mal y 5 es Muy Bien, ¿Cómo calificaría su conocimiento sobre el Código Nacional de Policía y Convivencia?",select_one,"1: 1. Muy mal
+2: 
+3: 
+4: 
+5: 5. Muy bien",
+P500,"P500. ¿Usted tiene un negocio, empresa o establecimiento de comercio",select_one,"1: Si
+2: No",
+P501,"P501. ¿Este negocio, empresa o establecimiento de comercio tiene matricula mercantil?",select_one,"1: Si
+2: No",
+Tratamiento_P98,¿Autoriza el tratamiento de sus datos personales?,select_one,"1: Si
+2: No",
+Capture_gps,**Capture las coordenadas GPS**,geopoint,,

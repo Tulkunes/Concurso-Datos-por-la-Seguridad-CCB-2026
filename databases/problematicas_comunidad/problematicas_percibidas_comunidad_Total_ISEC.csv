@@ -1,0 +1,41 @@
+SUBRED,(Todas),Unnamed: 2
+,,
+Cuenta de CONDUCTA A SEGUIR,Etiquetas de columna,
+Etiquetas de fila,ISEC,Total general
+NOR - Cons_SPA_Exp_SPA,2,2
+NOR - Inseg_Entorn_Viol,2,2
+NOR - Invasión_Espac_Pub,1,1
+NOR - Man_Inad_Resid_Sól,34,34
+NOR - Otro_tipo_de_PCO,68,68
+NOR - Otros_PCO_Sal_Amb,7,7
+NOR - Rel_Pers_Habit_Calle,1,1
+NOR - Ten_Inad_Masc_Zoo,8,8
+SOC - Cons_SPA_Exp_SPA,1,1
+SOC - Defic_Serv_Púb,2,2
+SOC - Infra_Vial_Riesgo_Acc,5,5
+SOC - Inseg_Entorn_Viol,1,1
+SOC - Invasión_Espac_Pub,2,2
+SOC - Man_Inad_Resid_Sól,2,2
+SOC - Otro_tipo_de_PCO,4,4
+SOC - Otros_PCO,1,1
+SOC - Otros_PCO_Sal_Amb,3,3
+SOC - Rel_Pers_Habit_Calle,3,3
+SOC - Ten_Inad_Masc_Zoo,5,5
+SUR - Asent_Ileg_o_Inseg_Jurid,1,1
+SUR - Cons_SPA_Exp_SPA,1,1
+SUR - Inseg_Entorn_Viol,2,2
+SUR - Invasión_Espac_Pub,1,1
+SUR - Man_Inad_Resid_Sól,2,2
+SUR - Manip_Inadec_Alim_Vía_Pub,1,1
+SUR - NoAseg_Barr_Quej_SS,2,2
+SUR - Otro_tipo_de_PCO,17,17
+SUR - Otros_PCO_Sal_Amb,2,2
+COR - Defic_Serv_Púb,1,1
+COR - Rel_Pers_Habit_Calle,1,1
+COR - Inseg_Entorn_Viol,6,6
+COR - Ten_Inad_Masc_Zoo,1,1
+COR - Infra_Vial_Riesgo_Acc,4,4
+COR - Parq_Zon_Verd_Mal_Ausent,1,1
+COR - Emerg_Desast,2,2
+COR - Otros_PCO_Sal_Amb,1,1
+Total general,198,198

@@ -1,0 +1,46 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15,Unnamed: 16,Unnamed: 17,Unnamed: 18,Unnamed: 19,Unnamed: 20,Unnamed: 21,Unnamed: 22,Unnamed: 23,Unnamed: 24,Unnamed: 25
+,,,,,,,,,,,,,,,,,,,,,,,,,
+Encuesta de Convivencia y Seguridad Ciudadana,,,,,,,,,,Índice,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+"Cuadro 10
+Hurto a residencias
+Hogares (en miles) que sufrieron hurto a residencias al menos una vez durante el año 2023, caracterización
+Total nacional, cabeceras, centro poblado y rural disperso, total 28 ciudades y total 13 ciudades
+2023",,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+Hurto a residencias,,,,,,,,,,,,,,,,,,,,,,,,,
+ Caracterización,Total nacional,,,,,Cabeceras,,,,,Centro poblado y rural disperso,,,,,Total 28 ciudades,,,,,Total 13 ciudades,,,,
+,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.
+Tipo de vivienda,,,,,,,,,,,,,,,,,,,,,,,,,
+   Casa,156.837,68.661,5.053,61.861,75.461,130.574,67.299,5.845,59.589,75.01,26.263,76.342,11.508,59.123,93.561,74.285,62.194,6.016,54.86,69.527,55.599,63.407,6.261,55.626,71.187
+   Apartamento,60.81,26.622,12.617,20.039,33.205,58.113,29.952,13.048,22.292,37.612,2.697,7.84,71.719,0,18.86,39.823,33.341,10.983,26.164,40.518,29.612,33.77,12.097,25.763,41.776
+   Otro tipo de vivienda,10.775,4.717,35.967,1.392,8.043,5.333,2.749,45.318,0.307,5.19,5.442,15.819,50.039,0.304,31.333,5.333,4.465,43.531,0.655,8.275,2.476,2.824,57.881,0,6.027
+Hora,,,,,,,,,,,,,,,,,,,,,,,,,
+   Entre las 12:00am y las 5:59am,57.138,25.014,12.044,19.109,30.919,52.149,26.878,12.409,20.341,33.415,4.989,14.503,35.178,4.503,24.502,33.277,27.861,11.752,21.444,34.278,25.545,29.132,13.042,21.685,36.579
+   Entre las 06:00am y las11:59am,28.398,12.432,20.017,7.555,17.31,23.073,11.892,21.006,6.996,16.788,5.324,15.477,53.72,0,31.774,19.692,16.486,19.741,10.107,22.866,14.864,16.951,23.602,9.11,24.793
+   Entre las 12:00pm y las 5:59pm,50.908,22.287,12.676,16.749,27.824,40.945,21.104,13.354,15.58,26.627,9.962,28.959,32.651,10.427,47.492,26.738,22.386,14.845,15.872,28.899,20.032,22.845,16.745,15.347,30.342
+   Entre las 06:00pm y las 11:59pm,71.89,31.472,12.46,23.786,39.158,66.904,34.483,12.203,26.235,42.73,4.986,14.495,39.291,3.332,25.657,30.052,25.16,15.327,17.602,32.719,21.088,24.049,18.685,15.242,32.856
+"   No sabe, no responde",20.089,8.795,19.919,5.361,12.228,10.95,5.644,25.174,2.859,8.428,9.139,26.566,27.897,12.04,41.091,9.682,8.106,24.349,4.238,11.975,6.159,7.023,27.189,3.281,10.766
+Modalidad,,,,,,,,,,,,,,,,,,,,,,,,,
+"   Manipulación o violencia de cerradura, puerta o ventana",74.992,32.831,10.284,26.213,39.448,67.458,34.768,10.582,27.557,41.979,7.535,21.903,32.307,8.033,35.772,43.571,36.479,11.167,28.495,44.464,28.953,33.019,14.038,23.934,42.104
+   Descuido (factor de oportunidad),43.907,19.222,16.199,13.119,25.325,32.059,16.524,20.109,10.011,23.036,11.848,34.439,26.942,16.253,52.625,16.257,13.611,16.871,9.11,18.112,11.232,12.809,16.686,8.62,16.998
+"   Saltar tapia, muro, terraza o tejado",65.824,28.817,13.319,21.294,36.339,57.286,29.526,15.439,20.591,38.461,8.537,24.817,28.851,10.783,38.85,28.563,23.914,13.558,17.559,30.268,21.159,24.13,14.672,17.191,31.069
+   Otra modalidad,43.699,19.131,15.799,13.207,25.055,37.218,19.182,17.773,12.5,25.864,6.482,18.841,30.913,7.425,30.257,31.05,25.996,15.844,17.923,34.069,26.343,30.042,16.591,20.273,39.811
+Uso de arma,29.534,12.93,22.323,7.273,18.587,26.48,13.648,25.266,6.889,20.407,3.054,8.878,48.768,0.392,17.364,18.996,15.904,18.881,10.018,21.79,16.585,18.914,19.65,11.63,26.199
+Denuncia,60.533,26.501,14.005,19.226,33.775,55.727,28.722,14.634,20.484,36.961,4.806,13.971,49.429,0.436,27.507,35.837,30.004,12.322,22.757,37.25,31.034,35.392,12.636,26.626,44.158
+No Denuncia,167.889,73.499,5.05,66.225,80.774,138.294,71.278,5.897,63.039,79.516,29.595,86.029,8.027,72.493,99.564,83.605,69.996,5.282,62.75,77.243,56.653,64.608,6.922,55.842,73.374
+Número de veces que le ocurrió el delito a un hogar,,,,,,,,,,,,,,,,,,,,,,,,,
+   Una vez,174.499,76.393,4.468,69.703,83.083,149.513,77.06,4.97,69.553,84.567,24.986,72.631,11.874,55.727,89.535,87.242,73.042,4.997,65.887,80.196,64.003,72.99,5.905,64.543,81.438
+   Entre dos y cuatro veces,51.811,22.682,14.819,16.094,29.27,42.967,22.145,17.15,14.701,29.59,8.844,25.708,32.069,9.549,41.867,30.658,25.668,14.054,18.597,32.738,22.856,26.065,16.482,17.645,34.485
+   Cinco veces y más,2.113,0.925,45.197,0.106,1.744,1.542,0.795,49.87,0.018,1.571,0.571,1.661,97.759,0,4.843,1.542,1.291,49.187,0.046,2.535,0.828,0.945,39.924,0.205,1.684
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+Fuente: DANE - Encuesta de Convivencia y Seguridad Ciudadana 2024,,,,,,,,,,,,,,,,,,,,,,,,,
+Nota: Datos expandidos con proyecciones de población con base en el CNPV 2018,,,,,,,,,,,,,,,,,,,,,,,,,
+Nota: Resultados en miles. La diferencia en la sumatoria de variables obedece al sistema de aproximación de dígitos.,,,,,,,,,,,,,,,,,,,,,,,,,
+Nota: Los datos en 0 corresponde a menos de mil personas.,,,,,,,,,,,,,,,,,,,,,,,,,
+"Nota: Otro tipo de vivienda incluye los cuarto(s), las viviendas indígenas, carpas, tiendas, vagones, embarcaciones, refugios naturales, etc.",,,,,,,,,,,,,,,,,,,,,,,,,
+"Nota: Otra modalidad incluye abuso de confianza, amenaza o uso de la fuerza, suplantación de autoridad o engaño, otro, y no sabe, no responde.",,,,,,,,,,,,,,,,,,,,,,,,,
+"Nota: Los coeficientes de variación estimados -CVE- permiten evaluar la precisión de las estimaciones.
+Se pueden considerar excelentes si están entre 0 y 5%, buenos si están entre 5% y 10% , aceptables entre 10% y 15%. Cuando  un cve  supera el 15%  se recomienda usar la estimación con fines descriptivos (tendencia no niveles) ya que esta no es muy precisa.",,,,,,,,,,,,,,,,,,,,,,,,,
+Actualizado el 20 de noviembre de 2025,,,,,,,,,,,,,,,,,,,,,,,,,

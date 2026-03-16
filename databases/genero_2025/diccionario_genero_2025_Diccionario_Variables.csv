@@ -1,0 +1,322 @@
+VARIABLE,PREGUNTA,ATRIBUTO
+NUMERO,NUMERO,
+SUJETO,SUJETO,
+A0,A.0. Usted vive en este hogar,
+P0,P0. ¿Puedo comenzar?,
+LOCALIDAD,LOCALIDAD,
+SECTOR,SECTOR,
+SECCIÓN,SECCIÓN,
+MANZANA,MANZANA,
+EDAD,EDAD,
+RANGO,Rango de edad,
+GENERO,Usted se identifica como,
+NSE,N.S.E.,
+A4,A4. ¿En qué actividad ocupó la mayor parte del tiempo la semana pasada?,
+A5,A5. ¿Es usted el o la jefe de este hogar?,
+A6,A6. ¿Cuál es el máximo nivel educativo alcanzado?,
+A7_O1,"A7. En términos de su educación superior, ¿qué estudió?",
+A7_O2,,
+A7_O3,,
+A7_3,"A7.3 En los últimos 10 años de su vida, ¿usted tiene o ha tenido experiencia de al menos 2 años, así no sean continuos trabajando en negocios o empresas de 3 o más empleados?",
+A8_1,A8.1. ¿Cuál es el número de personas que viven permanentemente en su hogar (incluido usted mismo y sin incluir mascotas)?,
+A8_2,A8.2. ¿Tiene animales de compañía/mascotas que vivan dentro de su hogar?,
+A8_2_1_1,A8.2.1. ¿Cuál es la mascota con la que convive?,
+A8_2_1_2,,
+A8_2_1_3,,
+A8_2_1_4,,
+A8_2_1_OTRO,,
+A9_1_A,A.9.1. ¿Dónde nació?,País
+A9_1_B,,Ciudad/Municipio
+P1,P1. ¿Tiene personas que dependan económicamente de usted?,
+P2_A_1,P2. Las personas dependientes son: (Respuesta múltiple por atributo),Primera infancia (0 – 5 años)
+P2_A_2,,
+P2_A_3,,
+P2_B_1,,Infancia (6 -11 años) 
+P2_B_2,,
+P2_B_3,,
+P2_C_1,,Adolescentes (12 a 17 años)
+P2_C_2,,
+P2_C_3,,
+P2_D_1,,Jóvenes (18 - 28 años)
+P2_D_2,,
+P2_D_3,,
+P2_E_1,,Adultos (entre los 29 - 59 años)
+P2_E_2,,
+P2_E_3,,
+P2_F_1,,Adultos mayores (60 años o más)
+P2_F_2,,
+P2_F_3,,
+P3,P3. ¿Tiene hijos (así no viva con ellos)?,
+P3_1,P3.1. ¿Cuántos hijos tiene?,
+P4, P4. ¿Usted vive con su pareja o compañero(a) permanente?,
+P5_A,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Preparación de comidas para las personas del hogar
+P5_1_A_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_A_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_B,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,"Lavado, secado, planchado y guardado de la ropa de las personas del hogar"
+P5_1_B_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_B_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_C,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,"Aseo, arreglo y acomodación de los muebles del hogar"
+P5_1_C_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_C_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_D,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,"Reparaciones o mantenimiento de elementos del hogar (incluye electrodomésticos, vehículos, etc.)"
+P5_1_D_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_D_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_E,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Compras y administración de bienes para el hogar
+P5_1_E_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_E_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_F,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Actividades de cuidado de niñas o niños menores
+P5_1_F_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_F_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_G,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Actividades de cuidado de adultos
+P5_1_G_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_G_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_H,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Actividades de cuidado de adultos mayores 
+P5_1_H_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_H_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_I,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Actividades de cuidado de personas con discapacidad o con necesidades especiales. 
+P5_1_I_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_I_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_J,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,Actividades de voluntariado para otras personas que no pertenecen al hogar.
+P5_1_J_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_J_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P5_K,P5. ¿Dedica tiempo semanalmente a las siguientes actividades de cuidado en el hogar sin que le paguen por ello (incluyendo fines de semana)?,"Traslado de personas del hogar de un lugar a otro (hijos al colegio, traslados al médico, etc.)"
+P5_1_K_D,P5.1 ¿Cuantos días a la semana (incluyendo fines de semana) dedica tiempo para esta actividad?,
+P5_1_K_H,P5.2 ¿En promedio cuantas horas al día dedica a esta actividad?,
+P6,"P6. En relación con las tareas de cuidado del hogar, ¿considera que usted?",
+P7_A,P7. Frente a las actividades de cuidado: ,Han dificultado progresar en mi vida profesional o laboral 
+P7_B,,Me han dificultado en algún momento de la vida ingresar a algún trabajo o cargo 
+P9,P9. ¿Qué posición describe mejor sus últimos años de experiencia laboral?,
+P10,P10. ¿Usted cuenta con teletrabajo/trabajo remoto/híbrido o flexibilidad de horarios?,
+P10_1,P10.1 ¿Tener flexibilidad en los horarios o teletrabajo facilita o facilitaba sus labores de cuidado en el hogar?,
+P11,"P11.En una escala de 1 a 10, donde 1 es nada probable y 10 es muy probable, ¿Qué tan probable es que usted aplique a un trabajo que le llame la atención, aunque no cumpla con LA MAYORÍA de los requisitos?",
+P12_1,P12. ¿Cuáles han sido los principales canales por medio del cual ha conseguido empleo?,
+P12_2,,
+P12_3,,
+P12_4,,
+P12_5,,
+P12_6,,
+P12_7,,
+P12_8,,
+P12_9,,
+P12_10,,
+P12_OTRO,,
+P14_A,P14. Por favor responda SÍ o NO a las siguientes preguntas:,"Durante un proceso de selección o vinculación a un trabajo, ¿le han pedido o aplicado una prueba de embarazo o le han preguntado si está embarazada? "
+P14_B,,¿Alguna vez durante una entrevista de trabajo le preguntaron si tiene hijos o si tiene planes de ser mamá o papá? 
+P14_C,,¿Alguna vez durante una entrevista de trabajo le preguntaron si las actividades de cuidado que usted debe realizar en su hogar sin remuneración podrían ser un impedimento para su desempeño laboral? 
+P14_D,,"¿Alguna vez ha sentido que no fue contratado/a por razones asociadas a su género, orientación sexual, identidad de género u otra condición personal?"
+P15,P15. Cuando en una entrevista de trabajo le preguntan su expectativa salarial ¿usted…?,
+P16,P16. ¿Cómo se pactó su salario en la empresa / negocio o con la persona donde trabaja actualmente o donde trabajó la última vez?,
+P16_OTRO,,
+P17_1,"P17. En su último trabajo, ¿usted negoció alguna de las siguientes condiciones ___ ?",
+P17_2,,
+P17_3,,
+P17_4,,
+P17_5,,
+P17_6,,
+P17_7,,
+P17_8,,
+P17_9,,
+P20,"P20. En una escala de 1 a 5, donde 1 es poco frecuente y 5 muy frecuente, ¿Qué tan frecuente es su participación en la toma de decisiones económicas del hogar?",
+P21,"P21. En los últimos 12 meses, ¿ha participado en algún espacio para discutir o tomar decisiones con sus vecinos de barrio, conjunto residencial o de la ciudad en general?",
+P23,P23. ¿Conoce cómo participar en los diferentes espacios de participación del barrio o ciudad?,
+P24,"P24. En una escala de 1 a 5 donde 1 es muy difícil y 5 muy fácil, ¿qué tan fácil es para las mujeres ser líderes en espacios de participación?",
+P25,P25. ¿Tiene o ha tenido cuenta de ahorros o corriente en una entidad bancaria?,
+P26_A,"P26. En una escala de 1 a 5, donde 1 es poco frecuente y 5 es muy frecuente, ¿qué tan frecuente es que usted utilice los siguientes métodos de pago?",Efectivo
+P26_B,,"Transacciones bancarias o plataformas de pago (consignaciones, transferencias en línea, por QR, o PSE)"
+P26_C,,Tarjetas de crédito
+P26_D,,Tarjeta débito
+P26_E,,"Billeteras virtuales (Nequi, Daviplata, Dale, etc)"
+P27,P27. ¿Ha tenido reportes negativos en centrales de riesgo?,
+P28,P28. ¿Ha solicitado algún crédito/pedido prestado en los últimos 5 años?,
+P29,P29. ¿Le han negado créditos en los últimos 5 años?,
+P30_1,P30. ¿A quién le ha pedido prestado?,
+P30_2,,
+P30_3,,
+P30_4,,
+P30_5,,
+P30_6,,
+P30_7,,
+P30_OTRO,,
+P31_1,P31. ¿Cuáles son los dos principales destinos o usos que usted le da a los créditos o préstamos que ha solicitado?,
+P31_2,,
+P31_3,,
+P31_4,,
+P31_5,,
+P31_6,,
+P31_7,,
+P31_8,,
+P31_9,,
+P31_10,,
+P31_11,,
+P31_OTRO,,
+P32,"P32. En una escala de 1 a 5 donde 1 es no comprendo y 5 comprendo muy bien, ¿qué tan familiarizado está usted con los conceptos de tasas de interés, cuotas de los créditos, plazos de los créditos y demás terminología que se usa en los prestamos?",
+P33_A,"P33. En una escala de 1 a 5 donde 1 es poco frecuente y 5 es muy frecuente, ¿con qué frecuencia usa las siguientes herramientas digitales?",Correo electrónico
+P33_B,,WhatsApp u otras aplicaciones de mensajes
+P33_C,,"Redes sociales tipo Facebook, Instagram, Tik tok , X(twitter)"
+P33_D,,LinkedIn
+P33_E,,YouTube u otras aplicaciones de video
+P33_F,,Aplicaciones para pedir domicilios
+P33_G,,Aplicaciones para transporte
+P33_H,,"Plataformas de negocios como Amazon, MercadoLibre, Temu, Booking, etc."
+P33_I,,Páginas WEB generales
+P33_J,,Computador
+P33_K,,Celular
+P33_L,,Internet
+P33_M,,"Herramientas de inteligencia artificial (chatGPT, Gemini y similares)"
+P33_N,,Aplicaciones de bancos o entidades financieras
+P33_O,,"Programas tipo excel, word, power point, etc."
+P33_P,,Aplicaciones de mapas
+P33_Q,,Aplicaciones para películas o videos y música
+P33_R,,Videojuegos
+P34_A,"P34. En una escala de 1 a 5 donde 1 es muy difícil y 5 es muy fácil, ¿Qué tanto se le facilita el uso de las siguientes herramientas?",Correo electrónico
+P34_B,,WhatsApp u otras aplicaciones de mensajes
+P34_C,,"Redes sociales tipo Facebook, Instagram, Tik tok , X(twitter)"
+P34_D,,LinkedIn
+P34_E,,YouTube u otras aplicaciones de video
+P34_F,,Aplicaciones para pedir domicilios
+P34_G,,Aplicaciones para transporte
+P34_H,,"Plataformas de negocios como Amazon, MercadoLibre, Temu, Booking, etc."
+P34_I,,Páginas WEB generales
+P34_J,,Computador
+P34_K,,Celular
+P34_L,,Internet
+P34_M,,"Herramientas de inteligencia artificial (chatGPT, Gemini y similares)"
+P34_N,,Aplicaciones de bancos o entidades financieras
+P34_O,,"Programas tipo excel, word, power point, etc."
+P34_P,,Aplicaciones de mapas
+P34_Q,,Aplicaciones para películas o videos y música
+P34_R,,Videojuegos
+P35_A,"P35. Con quién suele asociar cada uno de los siguientes conceptos: ¿con los hombres, con las mujeres o con ambos por igual?",Autoridad
+P35_B,,Amabilidad
+P35_C,,Liderazgo
+P35_D,,Empatía
+P35_E,,Sabiduría
+P35_F,,Familia
+P35_G,,Orden
+P35_H,,Disciplina
+P35_I,,Agresividad
+P35_J,,Sensibilidad
+P35_K,,Histeria
+P35_L,,Deporte
+P35_M,,Arte
+P35_N,,Danza
+P35_O,,Protección
+P35_P,,Proveedor
+P35_Q,,Cuidado
+P35_R,,Carros
+P35_S,,Crianza 
+P35_T,,Videojuegos
+P35_U,,Programación
+P35_V,,Lavado de ropa
+P35_W,,Llevar las cuentas
+P35_X,,Emociones
+P35_Y,,Estrés
+P35_Z,,Rabia/Ira
+P35_AA,,Política
+P35_AB,,Trabajar bajo presión
+P35_AC,,Color rosado
+P35_AD,,Color azul
+P35_AE,,Conflictividad
+P35_AF,,Negociación
+P35_AG,,Belleza
+P35_AH,,Creatividad
+P35_AI,,Expresar ideas
+P35_AJ,,Competitividad 
+P35_AK,,Fuerza
+P35_AL,,Ambición
+P35_AM,,Racionalidad
+P35_AN,,Educación
+P35_AO,,Innovación
+P35_AP,,Reparación 
+P35_AQ,,Tecnología
+P35_AR,,Ingeniería
+P35_AS,,Celos
+P35_AT,,Dialogo 
+P35_AU,,Resolución de conflictos 
+P35_AV,,Cocinar
+P35_AW,,Limpieza
+P35_AX,,Jefe
+P35_AY,,Presidente
+P35_AZ,,Junta directiva
+P36,"P36. Ha experimentado sentimientos de ansiedad, nerviosismo o tensión en los últimos seis meses",
+P37,"P37. Presenta dificultades para dormir (dormir poco, despertarse frecuentemente o no sentirse descansado) en los últimos seis meses",
+P38,P38. Durante los últimos seis meses ha sentido que no puede con todas sus responsabilidades diarias,
+P39,"P39. En los últimos seis meses ha sentido tristeza profunda, desesperanza o falta de interés por las actividades que normalmente disfruta",
+P40,"P40. ¿Ha buscado recientemente apoyo emocional o psicológico, ya sea profesional o de una persona de confianza?",
+P41_1,P41. ¿Por qué no ha buscado este tipo de ayuda?,
+P41_2,,
+P41_3,,
+P41_4,,
+P41_5,,
+P41_6,,
+P41_7,,
+P41_8,,
+P41_OTRO,,
+P42,P42. ¿Usted utiliza métodos de planificación familiar y anticonceptivos?,
+P43,P43. ¿Quién debería utilizar métodos anticonceptivos en una relación de pareja?,
+P45_A,"P45. Frente a las cotizaciones a salud, pensión y riesgos laborales: (Respuesta única por atributo) ",Por mi trabajo soy cotizante a pensión
+P45_B,,Por mi trabajo soy cotizante a Salud
+P45_C,,Por mi trabajo soy cotizante a riesgos laborales
+P45_D,,Estoy pensionado(a)
+P45_1,P45.1 ¿Cómo obtiene atención en salud?,
+P45_1_OTRA,,
+P46,"P46. ¿Qué tan frecuente paga o asiste a citas de medicina alternativa, como homeopatía, acupunturistas o curanderos, etc.?",
+P48_A,"P48. De 1 a 5 donde, 1 es nada confiable y 5 es muy confiable, ¿qué tanto confía en los siguientes tipos de personas para que sean su red de apoyo en diversas situaciones?",Vecinos/as
+P48_B,,Amigos/as
+P48_C,,Familia
+P48_D,,Compañeros/as del trabajo o conocidos
+P48_E,,Autoridades (instituciones públicas)
+P48_F,,Organizaciones religiosas
+P49,"P49. En una escala de 1 a 5 donde 1 es insuficiente y 5 es suficiente, ¿qué tan suficiente cree que es su red de apoyo en Bogotá?",
+P50_1,P50. Mencione los 3 tipos de apoyo que considera más urgentes para fortalecer en su barrio o comunidad,
+P50_2,,
+P50_3,,
+P50_4,,
+P50_5,,
+P50_6,,
+P50_7,,
+P50_8,,
+P50_9,,
+P50_10,,
+P50_11,,
+P50_OTRA,,
+P51_1,"P51. En relación con casos o situaciones de violencia basada en género, ¿Cuáles de los siguientes espacios institucionales de atención conoce, o ha oído hablar?",
+P51_2,,
+P51_3,,
+P51_4,,
+P51_5,,
+P51_6,,
+P51_7,,
+P51_8,,
+P51_9,,
+P51_90,,
+P52,P52. ¿Conoce o ha participado de los servicios de la manzana de cuidado?,
+P55,P55. ¿Alguna vez ha sentido temor por su seguridad física o emocional en su entorno de amigos o familia?,
+P56,P56. ¿Se ha sentido irrespetado(a) en la calle o transporte público con comentarios inapropiados relacionados con el hecho de ser_____?,
+P57,P57. ¿Alguna vez ha sido agredido(a) física o verbalmente con el hecho de ser_____?,
+P58,P58. ¿Ha denunciado alguna vez una situación de violencia ante alguna institución?,
+P58_1,P58.1. En una escala de 1 a 5 donde 1 es poco satisfecho(a) y 5 es muy satisfecho(a) ¿qué tan satisfecho(a) está con el proceso de su denuncia?,
+P58_2_1,P58.2. ¿Por qué no ha hecho este tipo de denuncias?,
+P58_2_2,,
+P58_2_3,,
+P58_2_4,,
+P58_2_5,,
+P58_2_6,,
+P58_2_7,,
+P58_2_8,,
+P58_2_OTRA,,
+P59,"P59. En la escala de 1 a 5 donde 1 es poco probable y 5 es muy probable, ¿Qué tan probable es que usted denuncie alguna situación en la que conozca que una mujer es víctima de violencia?",
+P59_1,"P59.1 En la escala de 1 a 5 donde 1 es poco probable y 5 es muy probable, ¿Qué tan probable es que usted denuncie alguna situación en la que conozca que un hombre es víctima de violencia?",
+P60_1,P60. ¿De qué manera ha usado sus redes sociales frente a situaciones de violencia?,
+P60_2,,
+P60_3,,
+P60_4,,
+P61,P61. ¿Ha requerido apoyo psicológico para situaciones de violencias relacionadas con el hecho de ser_____?,
+P62,"P62. En una escala de 1 a 5 donde 1 es poco frecuente y 5 es muy frecuente, ¿Qué tan frecuente considera que es el acoso sexual a menores en su comunidad?",
+P63,P63. ¿Alguna vez ha sido víctima de un intento de feminicidio?,
+P90,P90. ¿Autoriza el tratamiento de sus datos personales? ,
+NOMBRE,NOMBRE,
+TELEFONO,TELEFONO,
+DIRECCION,DIRECCION,
+BARRIO,BARRIO,
+GEOLOCALIZACIÓN,GEOLOCALIZACIÓN,

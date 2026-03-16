@@ -1,0 +1,62 @@
+SUBRED,(Todas),Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5
+,,,,,
+Cuenta de SEGUIMIENTO A PCO CON ISEC,Etiquetas de columna,,,,
+Etiquetas de fila,Se Realizo Articulacion ,Finalizada ,No Aplica,(en blanco),Total general
+NOR - Asent_Ileg_O_Inseg_Jurid,,,1,,1
+NOR - Cons_SPA_Exp_SPA,,2,9,,11
+NOR - Defic_Serv_Púb,,,1,,1
+NOR - Emerg_Desast,,,2,,2
+NOR - Infra_Vial_Riesgo_Acc,,,6,,6
+NOR - Inseg_Entorn_Viol,,2,5,,7
+NOR - Invasión_Espac_Pub,,1,13,,14
+NOR - Man_Inad_Resid_Sól,,34,37,,71
+NOR - Manip_Inadec_Alim_Vía_Pub,,,2,,2
+NOR - NoAseg_Barr_Quej_SS,,,2,,2
+NOR - Otro_tipo_de_PCO,,68,13,,81
+NOR - Otros_PCO_Sal_Amb,,7,6,,13
+NOR - Rel_Pers_Habit_Calle,,1,10,,11
+NOR - Ries_Emer_Desas,,,1,,1
+NOR - Ten_Inad_Masc_Zoo,,8,25,,33
+SOC - Cons_SPA_Exp_SPA,,1,22,,23
+SOC - Defic_Serv_Púb,,2,3,,5
+SOC - Emerg_Desast,,,2,,2
+SOC - Infra_Vial_Riesgo_Acc,,5,26,,31
+SOC - Inseg_Entorn_Viol,,1,15,,16
+SOC - Invasión_Espac_Pub,,2,18,,20
+SOC - Man_Inad_Resid_Sól,,2,35,,37
+SOC - NoAseg_Barr_Quej_SS,,,2,,2
+SOC - Otro_tipo_de_PCO,2,1,7,,10
+SOC - Otros_PCO,,1,,,1
+SOC - Otros_PCO_Sal_Amb,1,2,13,,16
+SOC - Rel_Pers_Habit_Calle,,3,9,,12
+SOC - Ten_Inad_Masc_Zoo,,5,8,,13
+SUR - Asent_Ileg_o_Inseg_Jurid,,1,1,,2
+SUR - Cons_SPA_Exp_SPA,,1,5,,6
+SUR - Defic_Serv_Púb,,,15,,15
+SUR - Infra_Vial_Riesgo_Acc,,,26,,26
+SUR - Inseg_Entorn_Viol,,2,11,,13
+SUR - Invasión_Espac_Pub,,1,13,,14
+SUR - Man_Inad_Resid_Sól,,2,39,,41
+SUR - Manip_Inadec_Alim_Vía_Pub,,1,1,,2
+SUR - NoAseg_Barr_Quej_SS,,2,5,,7
+SUR - Otro_tipo_de_PCO,,17,27,,44
+SUR - Otros_PCO_Sal_Amb,,2,8,,10
+SUR - Parq_Zon_Verd_Mal_Ausent,,,1,,1
+SUR - Rel_Pers_Habit_Calle,,,4,,4
+SUR - Ries_Conta_Fuen_Agua,,,2,,2
+SUR - Ries_Emer_Desas,,,1,,1
+SUR - Ten_Inad_Masc_Zoo,,,33,,33
+COR - Defic_Serv_Púb,,8,15,,23
+COR - Rel_Pers_Habit_Calle,,7,18,,25
+COR - Cons_SPA_Exp_SPA,,2,15,,17
+COR - Inseg_Entorn_Viol,,12,20,,32
+COR - Ten_Inad_Masc_Zoo,,9,46,,55
+COR - Infra_Vial_Riesgo_Acc,,14,30,,44
+COR - Man_Inad_Resid_Sól,,9,37,,46
+COR - Invasión_Espac_Pub,,5,19,,24
+COR - Parq_Zon_Verd_Mal_Ausent,,3,3,,6
+COR - Emerg_Desast,,3,13,,16
+COR - Manip_Inadec_Alim_Vía_Pub,,1,1,,2
+COR - Otros_PCO_Sal_Amb,,1,6,,7
+COR - Asent_Ileg_o_Inseg_Jurid,,,1,,1
+Total general,3,251,709,,963

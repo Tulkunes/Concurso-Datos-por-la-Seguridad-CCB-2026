@@ -1,0 +1,63 @@
+SUBRED,(Todas),Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13
+,,,,,,,,,,,,,
+Cuenta de FUENTE ó UI,Etiquetas de columna,,,,,,,,,,,,
+Etiquetas de fila,Anónim,CIUDADANO,Fundación,Fundación/ONG,GruCo,JAC ,LÍDER,Otra,Otra UI,SC/VSP,SDIS/IE,(en blanco),Total general
+NOR - Asent_Ileg_O_Inseg_Jurid,,,,,,1,,,,,,,1
+NOR - Cons_SPA_Exp_SPA,,3,,3,,4,1,,,,,,11
+NOR - Defic_Serv_Púb,,,,,,1,,,,,,,1
+NOR - Emerg_Desast,,,,,,2,,,,,,,2
+NOR - Infra_Vial_Riesgo_Acc,,4,,,,2,,,,,,,6
+NOR - Inseg_Entorn_Viol,,1,,,1,4,,,1,,,,7
+NOR - Invasión_Espac_Pub,,2,,,,12,,,,,,,14
+NOR - Man_Inad_Resid_Sól,1,31,,3,2,23,,,2,,9,,71
+NOR - Manip_Inadec_Alim_Vía_Pub,,,,,,2,,,,,,,2
+NOR - NoAseg_Barr_Quej_SS,,1,,1,,,,,,,,,2
+NOR - Otro_tipo_de_PCO,,21,,16,8,25,1,,4,,6,,81
+NOR - Otros_PCO_Sal_Amb,,3,,1,,6,1,,1,,1,,13
+NOR - Rel_Pers_Habit_Calle,,2,,1,,8,,,,,,,11
+NOR - Ries_Emer_Desas,,,,,,1,,,,,,,1
+NOR - Ten_Inad_Masc_Zoo,,10,,,2,19,1,,,1,,,33
+SOC - Cons_SPA_Exp_SPA,5,4,3,,,5,,,8,,,,25
+SOC - Defic_Serv_Púb,1,,,,,2,,,2,,,,5
+SOC - Emerg_Desast,,2,,,,1,,,,,,,3
+SOC - Infra_Vial_Riesgo_Acc,12,12,1,,,6,,,9,,,,40
+SOC - Inseg_Entorn_Viol,7,4,1,,,3,,,5,,,,20
+SOC - Invasión_Espac_Pub,12,11,,,,5,,,3,,,,31
+SOC - Man_Inad_Resid_Sól,10,33,,,,9,,,9,,,,61
+SOC - NoAseg_Barr_Quej_SS,,,,,,1,,,3,,,,4
+SOC - Otro_tipo_de_PCO,4,,,,,1,,,5,,,,10
+SOC - Otros_PCO,1,,,,,,,,,,,,1
+SOC - Otros_PCO_Sal_Amb,8,4,,,,5,,,2,,,,19
+SOC - Rel_Pers_Habit_Calle,4,2,,,,2,,,7,,,,15
+SOC - Ten_Inad_Masc_Zoo,4,3,,,,9,,,3,,,,19
+SUR - Asent_Ileg_o_Inseg_Jurid,1,,,,,,1,,,,,,2
+SUR - Cons_SPA_Exp_SPA,1,,,,1,3,,,,,1,,6
+SUR - Defic_Serv_Púb,4,,,,2,9,,,,,,,15
+SUR - Infra_Vial_Riesgo_Acc,9,,,,1,16,,,,,,,26
+SUR - Inseg_Entorn_Viol,6,,,,,6,1,,,,,,13
+SUR - Invasión_Espac_Pub,3,,,,1,8,1,1,,,,,14
+SUR - Man_Inad_Resid_Sól,5,,,1,2,24,2,2,3,,2,,41
+SUR - Manip_Inadec_Alim_Vía_Pub,1,,,,,1,,,,,,,2
+SUR - NoAseg_Barr_Quej_SS,1,,,,,5,1,,,,,,7
+SUR - Otro_tipo_de_PCO,10,3,,4,2,14,3,5,1,,2,,44
+SUR - Otros_PCO_Sal_Amb,3,,,,1,5,1,,,,,,10
+SUR - Parq_Zon_Verd_Mal_Ausent,,,,,,,1,,,,,,1
+SUR - Rel_Pers_Habit_Calle,1,,,,,3,,,,,,,4
+SUR - Ries_Conta_Fuen_Agua,,,,,,2,,,,,,,2
+SUR - Ries_Emer_Desas,,,,,,1,,,,,,,1
+SUR - Ten_Inad_Masc_Zoo,3,,,,2,25,,2,1,,,,33
+(en blanco),,,,,,,,,,,,,
+COR - Defic_Serv_Púb,,,,,,18,4,,1,,,,23
+COR - Rel_Pers_Habit_Calle,,3,1,,2,15,2,,2,,,,25
+COR - Cons_SPA_Exp_SPA,1,,,,,12,2,,1,,1,,17
+COR - Inseg_Entorn_Viol,2,1,2,,4,20,1,,,1,1,,32
+COR - Ten_Inad_Masc_Zoo,3,7,1,,3,34,2,,3,,2,,55
+COR - Infra_Vial_Riesgo_Acc,,4,1,,2,31,5,,,,1,,44
+COR - Man_Inad_Resid_Sól,,2,2,,2,30,9,,1,,,,46
+COR - Invasión_Espac_Pub,,1,1,,1,16,3,,1,,1,,24
+COR - Parq_Zon_Verd_Mal_Ausent,,2,,,,4,,,,,,,6
+COR - Emerg_Desast,,1,,,,13,1,,1,,,,16
+COR - Manip_Inadec_Alim_Vía_Pub,,,,,,2,,,,,,,2
+COR - Otros_PCO_Sal_Amb,,1,1,,,4,2,,,,,,8
+COR - Asent_Ileg_o_Inseg_Jurid,,,,,,1,,,,,,,1
+Total general,123,178,14,30,39,481,46,10,79,2,27,,1029

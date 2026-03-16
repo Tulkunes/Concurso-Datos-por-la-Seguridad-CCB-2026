@@ -1,0 +1,49 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15
+,,,,,,,,,,,,,,,
+Encuesta de Convivencia y Seguridad Ciudadana,,,,,,,,Índice,,,,,,,
+,,,,,,,,,,,,,,,
+"Cuadro 31
+Incidentes de seguridad digital
+Población de 15 años y más (en miles de personas) que han tenido algún incidente de seguridad digital durante el año 2023, caracterización
+Total nacional, cabeceras, centro poblado y rural disperso
+2023",,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Incidentes de seguridad digital,,,,,,,,,,,,,,,
+ Caracterización,Total nacional,,,,,Cabeceras,,,,,Centro poblado y rural disperso,,,,
+,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.,Total,%,cve,Lim.Inf.,Lim.Sup.
+Sexo,,,,,,,,,,,,,,,
+   Hombres,395.647,2.45,8.633,2.035,2.864,372.499,2.874,8.967,2.369,3.379,23.148,0.726,20.969,0.428,1.024
+   Mujeres,436.928,2.528,6.185,2.221,2.834,397.608,2.775,6.3,2.432,3.117,39.32,1.331,24.589,0.689,1.972
+Edad,,,,,,,,,,,,,,,
+   15 a 24 años,125.261,1.742,10.576,1.381,2.103,109.749,1.989,11.452,1.542,2.435,15.512,0.927,28.963,0.401,1.453
+   25 a 54 años,561.961,2.927,7.038,2.523,3.33,523.063,3.314,7.228,2.845,3.784,38.898,1.138,24.564,0.59,1.685
+   55 años y más,145.353,2.064,10.054,1.657,2.471,137.295,2.292,10.36,1.827,2.758,8.058,0.766,40.203,0.162,1.37
+Denuncia,276.046,33.156,6.482,28.943,37.368,258.737,33.598,6.585,29.261,37.934,17.309,27.708,31.963,10.35,45.067
+No Denuncia,556.529,66.844,3.215,62.632,71.057,511.37,66.402,3.332,62.066,70.739,45.159,72.292,12.251,54.933,89.65
+Tipo de incidente,,,,,,,,,,,,,,,
+   Ciberacoso,116.253,13.963,12.103,10.651,17.275,102.615,13.325,11.636,10.286,16.364,13.637,21.831,50.613,0.174,43.487
+   Hackeo de correo electrónico (email) o redes sociales,276.638,33.227,5.807,29.445,37.009,259.029,33.636,5.939,29.72,37.551,17.609,28.188,24.254,14.788,41.589
+   Robo o suplantación de identidad,160.565,19.285,9.646,15.639,22.931,151.085,19.619,9.974,15.784,23.454,9.479,15.175,46.566,1.325,29.025
+   Software malicioso (malware),101.701,12.215,11.1,9.558,14.873,89.089,11.568,11.698,8.916,14.221,12.612,20.189,33.437,6.958,33.42
+   Bloqueo de información (ransomware),27.798,3.339,17.953,2.164,4.514,25.734,3.342,18.871,2.106,4.578,2.064,3.305,57.251,0,7.013
+   Fraude bancario por medios electrónicos,269.981,32.427,6.249,28.456,36.399,261.408,33.944,6.178,29.834,38.055,8.573,13.724,39.492,3.101,24.347
+   Otro tipo de incidente,38.244,4.593,26.024,2.25,6.936,33.622,4.366,29.154,1.871,6.861,4.622,7.399,46.606,0.64,14.157
+Efectos negativos del incidente,,,,,,,,,,,,,,,
+   Su reputación se vio afectada,49.085,5.896,15.33,4.124,7.667,43.212,5.611,15.62,3.893,7.329,5.874,9.403,56.28,0,19.775
+   Se le ha bloqueado o restringido el uso de sus redes,44.034,5.289,15.847,3.646,6.932,38.831,5.042,16.888,3.373,6.711,5.203,8.329,48.643,0.388,16.27
+   Su información personal fue publicada sin su autorización,25.123,3.018,20.224,1.821,4.214,24.673,3.204,20.535,1.914,4.493,0.45,0.721,75.345,0,1.786
+   Su privacidad fue expuesta a la opinión pública,28.898,3.471,22.472,1.942,5,26.837,3.485,23.558,1.876,5.094,2.062,3.3,68.812,0,7.751
+"   Tuvo conflictos personales con su familia, amigos o conocidos",44.97,5.401,22.479,3.022,7.781,44.809,5.819,22.444,3.259,8.378,0.161,0.257,101.66,0,0.769
+   Tuvo conflictos de trabajo,18.845,2.263,31.215,0.879,3.648,18.717,2.43,31.49,0.93,3.931,0.128,0.205,102.093,0,0.614
+   Tuvo problemas legales,28.267,3.395,36.304,0.979,5.811,19.564,2.54,34.468,0.824,4.257,8.704,13.933,82.647,0,36.503
+   Otro,6.261,0.752,34.661,0.241,1.263,5.277,0.685,39.417,0.156,1.215,0.984,1.576,65.257,0,3.591
+   No tuvo ningún efecto negativo debido a este incidente,634.829,76.249,2.498,72.516,79.982,594.777,77.233,2.409,73.586,80.88,40.052,64.116,14.964,45.312,82.921
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Fuente: DANE - Encuesta de Convivencia y Seguridad Ciudadana 2024,,,,,,,,,,,,,,,
+Nota: Datos expandidos con proyecciones de población con base en el CNPV 2018,,,,,,,,,,,,,,,
+Nota: Resultados en miles. La diferencia en la sumatoria de variables obedece al sistema de aproximación de dígitos.,,,,,,,,,,,,,,,
+Nota: Los datos en 0 corresponde a menos de mil personas.,,,,,,,,,,,,,,,
+"Nota: Los coeficientes de variación estimados -CVE- permiten evaluar la precisión de las estimaciones.
+Se pueden considerar excelentes si están entre 0 y 5%, buenos si están entre 5% y 10% , aceptables entre 10% y 15%. Cuando  un cve  supera el 15%  se recomienda usar la estimación con fines descriptivos (tendencia no niveles) ya que esta no es muy precisa.",,,,,,,,,,,,,,,
+Actualizado el 20 de noviembre de 2025,,,,,,,,,,,,,,,
